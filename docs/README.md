@@ -5,10 +5,10 @@ decide what to read before opening the paper index or the product notes.
 
 ## Read first
 
-1. [`agent-memory-survey.md`](agent-memory-survey.md) — living maintainer survey
-   and the current synthesis of the field.
-2. [`taxonomy.md`](taxonomy.md) — shared vocabulary for classifying agent memory
-   systems and papers.
+1. Start with the [taxonomy](taxonomy.md) for the vocabulary of memory systems,
+   then compare the perspectives in the [external survey index](meta-surveys.md).
+2. The maintainers’ [living survey](agent-memory-survey.md) is a draft. Sections 1
+   and 2 are outlines. Sections 3 and 4 cover evaluation and design observations.
 3. [`research-radar.md`](research-radar.md) — workflow for turning papers,
    products, and benchmark evidence into ResearchItems, ImpactReports,
    experiments, and ADRs.

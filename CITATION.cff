@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: awesome-agent-memory
-message: "If you reference this curated list in academic work, please cite it as below."
+message: "When citing this catalog, include the Git commit or release tag you consulted."
 type: dataset
 authors:
   - name: "Snseam"
@@ -8,11 +8,13 @@ authors:
 repository-code: "https://github.com/Snseam/awesome-agent-memory"
 url: "https://github.com/Snseam/awesome-agent-memory"
 abstract: >-
-  A curated, decision-driven reading list and living survey of research on
-  long-term memory for LLM agents. Indexes 989 unique papers from 9
-  cross-referenced sibling awesome-lists, with 534 locally archived PDFs and
-  deep notes mapped to a generic agent-memory-kernel module taxonomy.
-  Maintained as the public knowledge base for the Ymem agent memory kernel.
+  A research guide to long-term memory in LLM agents, covering papers,
+  documented product interfaces and benchmark protocols. The paper index
+  began with 989 entries deduplicated across nine lists in May 2026 and
+  includes later manual additions. The November 22, 2026 catalog snapshot
+  contains 534 archived PDFs, 7 full paper notes and 119 preliminary paper
+  notes. These categories overlap. Benchmark records identify who reported
+  a result and distinguish vendor claims from independent reproductions.
 keywords:
   - agent-memory
   - long-term-memory
@@ -24,5 +26,3 @@ keywords:
   - awesome-list
   - survey
 license: Apache-2.0
-date-released: "2026-05-20"
-version: "0.5"
