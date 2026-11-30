@@ -146,3 +146,7 @@ Sources: [v0.31.2 release](https://github.com/getzep/graphiti/releases/tag/v0.31
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-24 · v0.32.1
+
+替代 v0.32.0 的发布记录列出 UUID 操作的 group 检查、同一图的并发摄取及移除 Kuzu driver。维护方称 v0.32.1 本身没有功能代码变化。（product_behavior）[发布记录](https://github.com/getzep/graphiti/releases/tag/v0.32.1)

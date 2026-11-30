@@ -314,3 +314,12 @@ Hy-Memory / MIRIX。
 
 > 本仓发起方 Ymem 在这张图里的位置(对照 A1 的 Mem0 / Letta / Graphiti),
 > 见 [`ymem-binding/relevance-index.md`](ymem-binding/relevance-index.md) §"Ymem 在产品全景里的位置"。
+
+## 2026-11-30 版本行为更新
+
+- 2026-11-24 · [Supermemory](../products/supermemory.md) Hermes memory scoping。Hermes 支持按个人、聊天或整个 bot 设定记忆范围。维护方称新设置默认按人隔离，已有 bot 沿用共享记忆。 [发布记录](https://supermemory.ai/changelog/2026-11-24-improvements-and-fixes/)
+- 2026-11-24 · [Graphiti](../products/graphiti.md) v0.32.1。替代 v0.32.0 的发布记录列出 UUID 操作的 group 检查、同一图的并发摄取及移除 Kuzu driver。维护方称 v0.32.1 本身没有功能代码变化。 [发布记录](https://github.com/getzep/graphiti/releases/tag/v0.32.1)
+- 2026-11-24 · [OpenViking](../products/openviking.md) v0.5.6。维护方称 session commit 等待已接收的记忆批次持久化后再确认队列消息。MCP 检索增加标签筛选。 [发布记录](https://github.com/volcengine/OpenViking/releases/tag/v0.5.6)
+- 2026-11-24 · [Hindsight](../products/hindsight.md) v1.3.0。维护方称重提取保留事实最初的 retain 日期，MCP 客户端初始化时收到各 bank 的说明。 [发布记录](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)
+- 2026-11-25 · [EverOS](../products/everos.md) v1.8.0。对已接收的记忆写入默认保存原始输入日志，维护方记录默认保留 30 天，并说明会话删除与 scope purge。 [发布记录](https://github.com/EverMind-AI/EverOS/releases/tag/v1.8.0)
+- 2026-11-26 · [Cognee](../products/cognee.md) v1.6.11。维护方记录 Granola 摄取、新的默认本地嵌入模型与 BROAD 检索从 async event loop 移出。 [发布记录](https://github.com/topoteretes/cognee/releases/tag/v1.6.11)

@@ -177,3 +177,7 @@ and [same-content retain overlap fix, PR #6433](https://github.com/vectorize-io/
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-24 · v1.3.0
+
+维护方称重提取保留事实最初的 retain 日期，MCP 客户端初始化时收到各 bank 的说明。（product_behavior）[发布记录](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)

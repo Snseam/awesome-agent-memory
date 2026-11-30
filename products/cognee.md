@@ -93,3 +93,7 @@ OSS 部分在 GitHub(`topoteretes/cognee`,约 17.1k stars at fetch time),
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-26 · v1.6.11
+
+维护方记录 Granola 摄取、新的默认本地嵌入模型与 BROAD 检索从 async event loop 移出。（product_behavior）[发布记录](https://github.com/topoteretes/cognee/releases/tag/v1.6.11)
