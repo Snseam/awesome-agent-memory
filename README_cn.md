@@ -59,10 +59,10 @@
 
 | 板块 | 当前覆盖 | 入口 | 适合用来 |
 |---|---:|---|---|
-| 论文索引 | 989 篇抓取论文 + 截至 2026-11-18 的手工 radar 新增 | [`papers/index.md`](papers/index.md) | 搜索 agent-memory 论文和发现线索；989 是 2026-05 抓取基线。 |
+| 论文索引 | 989 篇抓取论文 + 截至 2026-11-30 的手工 radar 新增 | [`papers/index.md`](papers/index.md) | 搜索 agent-memory 论文和发现线索；989 是 2026-05 抓取基线。 |
 | 论文 stub | 988 个 stub | [`papers/stubs/`](papers/stubs/) | 跟踪已覆盖但尚未 full 阅读的论文。 |
 | 本地 PDF | 534 个文件 | [`papers/pdfs/`](papers/pdfs/) | 复读来源和审计论文笔记。 |
-| full / seed 论文笔记 | 7 个 full + 119 个 seed | [`papers/`](papers/) | 区分较完整的来源分析与初步笔记；引用前检查具体证据与缺口。 |
+| full / seed 论文笔记 | 7 个 full + 124 个 seed | [`papers/`](papers/) | 区分较完整的来源分析与初步笔记；引用前检查具体证据与缺口。 |
 | 记忆产品笔记 | 46 个笔记 | [`products/`](products/) | 对比 memory layer、memory SDK、managed memory 和带记忆的 agent 产品。 |
 | 产品来源存档 | 45 份来源记录 | [`products/archives/`](products/archives/) | 追溯有日期的产品证据；包含摘要和快照，并非全部为完整页面副本。 |
 | Benchmark 目录 | 45 个 catalog 行 | [`benchmarks/index.md`](benchmarks/index.md) | 理解 memory benchmark、stub-backed 候选行及其 claims 来源。 |
@@ -89,7 +89,7 @@
 | 目标 | 先读这些 |
 |---|---|
 | 快速理解领域 | [`docs/agent-memory-survey.md`](docs/agent-memory-survey.md)，再读 [`docs/taxonomy.md`](docs/taxonomy.md) |
-| 阅读最新研究 | [11 月研究与 PR 整合](docs/memory-radar-2026-11-18.md) · [按日期查来源](docs/signals.md) |
+| 阅读最新研究 | [11 月 30 日雷达](docs/memory-radar-2026-11-30.md) · [11 月研究与 PR 整合](docs/memory-radar-2026-11-18.md) · [按日期查来源](docs/signals.md) |
 | 找相关论文 | [`papers/index.md`](papers/index.md)，再看 [`papers/`](papers/) 下的 full note |
 | 比较记忆产品 | [`docs/products-landscape.md`](docs/products-landscape.md)、[`docs/product-memory-architectures.md`](docs/product-memory-architectures.md)、[`docs/product-architecture-diagrams.md`](docs/product-architecture-diagrams.md) |
 | 查看投稿的收录或暂缓理由 | [11 月 22 日社区 issue 审校](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) · [产品发现日志](docs/product-discovery-log.md) |
@@ -206,7 +206,7 @@ flowchart LR
 
 | 路径 | 用途 |
 |---|---|
-| [`papers/`](papers/) | 7 个 full 论文笔记、119 个 seed 笔记和主索引 [`index.md`](papers/index.md)。 |
+| [`papers/`](papers/) | 7 个 full 论文笔记、124 个 seed 笔记和主索引 [`index.md`](papers/index.md)。 |
 | [`papers/stubs/`](papers/stubs/) | 988 个尚未 full 阅读论文的生成 stub。 |
 | [`papers/pdfs/`](papers/pdfs/) | 534 个本地 PDF；各自来源的再分发条款仍适用，详见下方存档策略。 |
 | [`papers/_scrape/`](papers/_scrape/) | 可复现产物：抓取脚本和 dedup JSON。 |

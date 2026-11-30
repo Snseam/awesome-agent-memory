@@ -63,10 +63,10 @@ number of independently validated papers, products or experiments.
 
 | Area | Current coverage | Entry point | Use it when you need to |
 |---|---:|---|---|
-| Paper index | 989 scraped papers + manual radar additions through 2026-11-18 | [`papers/index.md`](papers/index.md) | Searchable entry point for agent-memory papers; the 989 count is the 2026-05 scrape baseline. |
+| Paper index | 989 scraped papers + manual radar additions through 2026-11-30 | [`papers/index.md`](papers/index.md) | Searchable entry point for agent-memory papers; the 989 count is the 2026-05 scrape baseline. |
 | Paper stubs | 988 stubs | [`papers/stubs/`](papers/stubs/) | Track papers that are covered but not yet fully read. |
 | Local PDFs | 534 files | [`papers/pdfs/`](papers/pdfs/) | Re-read sources and audit paper notes. |
-| Full / seed paper notes | 7 full + 119 seed | [`papers/`](papers/) | Distinguish fuller source analysis from preliminary notes; inspect each note's evidence and gaps. |
+| Full / seed paper notes | 7 full + 124 seed | [`papers/`](papers/) | Distinguish fuller source analysis from preliminary notes; inspect each note's evidence and gaps. |
 | Memory product notes | 46 notes | [`products/`](products/) | Compare memory layers, memory SDKs, managed memory, and memory-enabled agents. |
 | Product source archives | 45 source records | [`products/archives/`](products/archives/) | Trace dated product evidence; entries include summaries and snapshots, not exclusively full page copies. |
 | Benchmark catalog | 45 catalog rows | [`benchmarks/index.md`](benchmarks/index.md) | First-class benchmark records plus stub-backed candidate rows and a usage-claim ledger. |
@@ -96,7 +96,7 @@ Start with the path that matches your question:
 | Goal | Read these first |
 |---|---|
 | Get the field overview | [`docs/agent-memory-survey.md`](docs/agent-memory-survey.md), then [`docs/taxonomy.md`](docs/taxonomy.md) |
-| Read the latest source refresh | [November research and PR consolidation](docs/memory-radar-2026-11-18.md) · [Dated signals](docs/signals.md) |
+| Read the latest source refresh | [November 30 weekly radar](docs/memory-radar-2026-11-30.md) · [November research and PR consolidation](docs/memory-radar-2026-11-18.md) · [Dated signals](docs/signals.md) |
 | Find relevant papers | [`papers/index.md`](papers/index.md), then full notes under [`papers/`](papers/) |
 | Compare memory products | [`docs/products-landscape.md`](docs/products-landscape.md), [`docs/product-memory-architectures.md`](docs/product-memory-architectures.md), [`docs/product-architecture-diagrams.md`](docs/product-architecture-diagrams.md) |
 | Check why a submission was included or deferred | [November 22 community issue decisions](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) · [Product discovery log](docs/product-discovery-log.md) |
@@ -218,7 +218,7 @@ flowchart LR
 
 | Path | Purpose |
 |---|---|
-| [`papers/`](papers/) | 7 full paper notes, 119 seed notes, and the master [`index.md`](papers/index.md). |
+| [`papers/`](papers/) | 7 full paper notes, 124 seed notes, and the master [`index.md`](papers/index.md). |
 | [`papers/stubs/`](papers/stubs/) | 988 generated stubs for papers not yet fully read. |
 | [`papers/pdfs/`](papers/pdfs/) | 534 archived PDFs; each source's redistribution terms apply. See the archival policy below. |
 | [`papers/_scrape/`](papers/_scrape/) | Reproducibility artifacts: scrape script and dedup JSON. |

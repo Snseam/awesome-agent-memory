@@ -19,6 +19,14 @@ removed.
 - By year: 2026=388, 2025=309, 2024=129, 2023=72, 2022=6, 2021=4, 2020=3, 2018=2, 2017=1, undated=75
 - By source-count: 6 sources=6, 5 sources=18, 4 sources=32, 3 sources=66, 2 sources=127, 1 sources=740
 
+## 2026-11-30 weekly radar
+
+- [Leto: Utility-Centric Agent Memory](leto-utility-centric-memory.md) — 2026-11-24 · [arXiv](https://arxiv.org/abs/2611.33005)
+- [SAG-Mem-1.0 Technical Report](sag-mem.md) — 2026-11-24 · [arXiv](https://arxiv.org/abs/2611.33124)
+- [Composing Independently Distilled Memory and Retrieval Policies for Long-Term Agents](independently-distilled-memory-retrieval.md) — 2026-11-23 · [arXiv](https://arxiv.org/abs/2611.30230)
+- [Failure Broadens, Success Sharpens: Continual Adaptation of Tool-Use Agents Across Diverse Tasks with Dual-Polarity Memory](dualpm.md) — 2026-11-25 · [arXiv](https://arxiv.org/abs/2611.33612)
+- [HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants](home-memory-harness.md) — 2026-11-25 · [arXiv](https://arxiv.org/abs/2611.34624)
+
 ## 2026-11-18 research refresh
 
 These six seed notes cover procedural experience, memory maintenance and task-conditioned retrieval.
