@@ -90,3 +90,7 @@ license,仍活跃更新。
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-24 · Hermes memory scoping
+
+Hermes 支持按个人、聊天或整个 bot 设定记忆范围。维护方称新设置默认按人隔离，已有 bot 沿用共享记忆。（product_behavior）[发布记录](https://supermemory.ai/changelog/2026-11-24-improvements-and-fixes/)

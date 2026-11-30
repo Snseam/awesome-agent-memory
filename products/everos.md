@@ -77,3 +77,7 @@ EverOS 是当前产品入口,EverMind 是厂商品牌。
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-25 · v1.8.0
+
+对已接收的记忆写入默认保存原始输入日志，维护方记录默认保留 30 天，并说明会话删除与 scope purge。（product_behavior）[发布记录](https://github.com/EverMind-AI/EverOS/releases/tag/v1.8.0)

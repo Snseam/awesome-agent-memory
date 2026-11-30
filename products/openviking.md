@@ -114,3 +114,7 @@ Sources: [v0.5.2 release](https://github.com/volcengine/OpenViking/releases/tag/
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-24 · v0.5.6
+
+维护方称 session commit 等待已接收的记忆批次持久化后再确认队列消息。MCP 检索增加标签筛选。（product_behavior）[发布记录](https://github.com/volcengine/OpenViking/releases/tag/v0.5.6)
