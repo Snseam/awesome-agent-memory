@@ -12,7 +12,7 @@ memory_modules:
   - dream-consolidator
   - memorydiff-generator
 status: full
-last_revised: 2026-11-18
+last_revised: 2026-12-14
 archive: archives/zep-overview.md
 ---
 
@@ -42,8 +42,8 @@ healthcare 等行业的预置 entity schema 模板。
 
 ## 3. 关键技术选择
 
-- **存储**:Graphiti 作 OSS 内核,可后端 Neo4j 5.26+ / FalkorDB / Kuzu /
-  Amazon Neptune;hosted Zep 上托管该栈
+- **存储**:[Graphiti](graphiti.md) 是开源内核，支持 Neo4j、FalkorDB、Amazon Neptune 等后端。
+  Graphiti 0.32 系列已移除 Kuzu 驱动。托管版的后端配置需单独核实。
 - **记忆 unit**:entity node + fact edge(带 valid-time 区间);episode 作为
   ground-truth 原始入口
 - **检索**:hybrid — 向量语义 + BM25 + graph traversal 三路融合
@@ -162,3 +162,16 @@ domain × audience 表:
 ## 3.5 2026-11 Agent Skills refresh
 
 Zep announced general availability of Agent Skills on November 4. The same changelog records a separate Context MCP fix for allowed groups on an Okta org authorization server: Zep requests the groups scope when the identity provider supports it. These are vendor-documented product behaviors. [Zep changelog, November 4](https://help.getzep.com/changelog/2026/11/4)
+
+## 3.6 2026-11-30 policy and SDK refresh
+
+The November 30 changelog makes typed content policies available to all Enterprise
+accounts, replacing per-account enablement and typed-rule private preview. The
+Python, TypeScript and Go v4 SDKs 4.2.0 expose batch-item errors, episode
+`wait_status`/`expired_at`, ingestion candidate outcomes and typed policy fields.
+The dashboard also supports member approval of candidate Agent Skills, including
+manual approval. These are product-behavior updates recovered during the
+December 14 review, not a December release or independent evidence of policy
+effectiveness. The general changelog warns that some announced features may
+still be rolling out. [Zep changelog,
+November 30](https://help.getzep.com/v4/changelog/2026/11/30)

@@ -12,7 +12,7 @@ memory_modules:
   - parser-chunker
   - memorydiff-generator
 status: full
-last_revised: 2026-10-26
+last_revised: 2026-11-30
 archive: archives/graphiti-overview.md
 ---
 
@@ -39,7 +39,8 @@ Graphiti 的核心抽象是把 fact 看作"在某段时间内成立的陈述",�
 时刻是真的什么"两种查询。
 
 API 是 Python 库(`pip install graphiti-core`),后端可插:Neo4j 5.26+,
-FalkorDB 1.1.2+,Kuzu 0.11.2+,Amazon Neptune(配合 OpenSearch Serverless)。
+FalkorDB 1.1.2+、Amazon Neptune（配合 OpenSearch Serverless）等。
+[0.32 系列发布说明](https://github.com/getzep/graphiti/releases/tag/v0.32.1)记录了 Kuzu 驱动的移除和嵌入式 Relate 驱动的加入。
 
 ## 3. 关键技术选择
 
@@ -146,3 +147,7 @@ Sources: [v0.31.2 release](https://github.com/getzep/graphiti/releases/tag/v0.31
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-11-24 · v0.32.1
+
+替代 v0.32.0 的发布记录列出 UUID 操作的 group 检查、同一图的并发摄取及移除 Kuzu driver。维护方称 v0.32.1 本身没有功能代码变化。（product_behavior）[发布记录](https://github.com/getzep/graphiti/releases/tag/v0.32.1)

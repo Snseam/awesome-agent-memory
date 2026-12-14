@@ -11,7 +11,7 @@ evidence_level: medium (open-source library, blog claims need independent benchm
 code_available: yes
 license: Apache 2.0
 status: seed
-last_revised: 2026-10-26
+last_revised: 2026-12-14
 ---
 
 # Mem0
@@ -175,6 +175,18 @@ restore: `reference_date` supplies a relative-time reference for retrieval, and
 history is not a documented approval or rollback contract.
 
 > 来源:https://mem0.ai/blog/managing-time-in-ai-memory
+
+## 2026-12 Platform search defaults
+
+The December 4 Platform changelog changes default `search` behavior: it hides
+superseded memories and replaces a superseded hit with its latest active version.
+Applications can include superseded history with `latest_only=false`. Default
+`get` behavior is unchanged and still includes superseded memories marked as
+history. These are vendor-documented hosted Platform semantics, not evidence of
+OSS parity or independently verified correction/retrieval quality. Tests of
+current-state recall should distinguish search from historical record access.
+[Platform changelog, December 4](https://docs.mem0.ai/changelog/platform);
+[Dream read behavior](https://docs.mem0.ai/platform/features/dream).
 
 ## Notes
 

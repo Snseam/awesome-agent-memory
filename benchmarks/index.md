@@ -1,6 +1,6 @@
 ---
 title: Benchmark catalog — agent-memory evaluation protocols
-date: 2026-11-18
+date: 2026-12-14
 status: seed
 language: zh-CN
 ---
@@ -73,6 +73,8 @@ official repository, dataset card, or independent reproduction.
 | WK-Drift | seed | paper-origin | procedural memory maintenance | supplied drift events / update cost / recovery | [wk-drift.md](wk-drift.md) | origin only |
 | VibeMemBench | seed | paper-origin | cross-task coding memory | repository history / executable task resolution | [vibemembench.md](vibemembench.md) | origin only |
 | StaleBench | seed | paper-origin | retrieval of changing facts | current versions / stale statements in top-k / reader accuracy | [stalebench.md](stalebench.md) | origin only |
+| DejaVuBench | seed | paper-origin | experience transfer over long task streams | continual learning / self-improvement / policy change / seed variability | [dejavubench.md](dejavubench.md) | origin only |
+| DC-Bench | seed | paper-origin | decision-critical memory | information recovery / decision use / paired accuracy | [dc-bench.md](dc-bench.md) | origin only |
 
 ## Evidence Ledgers
 

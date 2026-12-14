@@ -432,3 +432,27 @@ The publisher lists OneDrive and Dropbox app folders, Google Drive with `drive.f
 ### Review scope
 
 On November 22 all four issues had zero comments. The review covered raw issue text, selected upstream documentation, code comments, the linked QA skill and public template, and the hosted connector's public documentation as accessed on that date. Upstream examples and prompts were treated as data. The Alter Ego template installer describes changes to user-wide client configuration and attribution settings. That behavior belongs to the local template. In the inspected materials the reviewers saw no instruction to influence this catalog's decision. The review was AI-assisted and static. No upstream code was run, no connected account or private data was used, and no performance or security result was added to the benchmark ledger.
+
+## 2026-11-30 官方发布记录
+
+以下六项更新既有条目。来源为维护方发布记录，范围为产品行为。
+
+- 2026-11-24 · [Supermemory](../products/supermemory.md) Hermes memory scoping。Hermes 支持按个人、聊天或整个 bot 设定记忆范围。维护方称新设置默认按人隔离，已有 bot 沿用共享记忆。 [发布记录](https://supermemory.ai/changelog/2026-11-24-improvements-and-fixes/)
+- 2026-11-24 · [Graphiti](../products/graphiti.md) v0.32.1。替代 v0.32.0 的发布记录列出 UUID 操作的 group 检查、同一图的并发摄取及移除 Kuzu driver。维护方称 v0.32.1 本身没有功能代码变化。 [发布记录](https://github.com/getzep/graphiti/releases/tag/v0.32.1)
+- 2026-11-24 · [OpenViking](../products/openviking.md) v0.5.6。维护方称 session commit 等待已接收的记忆批次持久化后再确认队列消息。MCP 检索增加标签筛选。 [发布记录](https://github.com/volcengine/OpenViking/releases/tag/v0.5.6)
+- 2026-11-24 · [Hindsight](../products/hindsight.md) v1.3.0。维护方称重提取保留事实最初的 retain 日期，MCP 客户端初始化时收到各 bank 的说明。 [发布记录](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)
+- 2026-11-25 · [EverOS](../products/everos.md) v1.8.0。对已接收的记忆写入默认保存原始输入日志，维护方记录默认保留 30 天，并说明会话删除与 scope purge。 [发布记录](https://github.com/EverMind-AI/EverOS/releases/tag/v1.8.0)
+- 2026-11-26 · [Cognee](../products/cognee.md) v1.6.11。维护方记录 Granola 摄取、新的默认本地嵌入模型与 BROAD 检索从 async event loop 移出。 [发布记录](https://github.com/topoteretes/cognee/releases/tag/v1.6.11)
+
+## 2026-12-14 官方来源复核
+
+本轮更新既有产品，目录保持 46 个产品笔记、45 个来源归档。以下日期为官方事件/文章日期，12 月 14 日为本次复核日期。
+
+| 官方日期 | 产品与来源 | 收录判断 |
+|---|---|---|
+| 2026-12-07 | [Google release notes](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_07_2026) · [笔记](../products/google-memory-bank.md) | update-existing：五个宽泛 IAM 角色移除 Memory Bank/Sessions 权限；管理员与指定 runtime 身份有不同边界 |
+| 2026-12-04 | [Mem0 Platform](https://docs.mem0.ai/changelog/platform) · [笔记](../products/mem0.md) | update-existing：search 默认替换过时版本，get 保持可见历史；仅 hosted Platform |
+| 2026-12-09 | [Oracle 官方文章](https://blogs.oracle.com/database/private-ai-agents-end-to-end-new-ways-to-get-deploy-and-scale-oracle-private-agent-factory) · [笔记](../products/oracle-ai-agent-memory.md) | update-existing：说明 26.10 中启用工作流的成功聊天后后台提取及有权限用户的卡片编辑/删除；文章日期不是确定的功能首发日 |
+| 2026-11-30 | [Zep changelog](https://help.getzep.com/v4/changelog/2026/11/30) · [笔记](../products/zep.md) | update-existing：Enterprise typed policies 与 v4 SDK 4.2.0 字段；不是所有套餐或 Graphiti OSS |
+
+均为 vendor-affiliated `product_behavior`，没有独立性能或安全验证。Salesforce、UiPath、LangSmith Managed Agents 与 cocomem 留 watchlist，Graphiti RC / Copilot Studio 留 primary-source 待核；边界与链接见[本轮雷达](memory-radar-2026-12-14.md#观察排除与来源矛盾)。原始 HTML / 防注入与访问限制见[审核范围](memory-radar-2026-12-14.md#外部内容与防注入检查)。

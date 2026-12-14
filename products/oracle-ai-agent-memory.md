@@ -11,7 +11,7 @@ memory_modules:
   - retriever-reranker
   - policy-privacy
 status: seed
-last_revised: 2026-10-12
+last_revised: 2026-12-14
 archive: archives/oracle-ai-agent-memory-overview.md
 ---
 
@@ -66,6 +66,18 @@ project-scoped long-term memory uses `memory_subject_id` plus per-conversation
 `store_only`, and `none`. This appears in OCI Generative AI rather than the
 Oracle AI Database Agent Memory docs, so this note treats it as an Oracle
 managed-memory family signal rather than a fully merged product surface.
+
+## 3.4 2026-12 Private Agent Factory workflow memory
+
+Oracle's December 9 post describes workflow integration in Private Agent Factory
+26.10: when enabled, Agent Memory extracts durable memories in the background
+after successful chats. Workflow builders can guide what is saved, and authorized
+users can edit or delete memory cards through Inspect Memory. This is a
+vendor-documented integration behavior, not independent validation of extraction,
+deletion, access control or deployment isolation. The dated official blog was
+readable through web retrieval on December 14; direct raw HTTP retrieval returned
+403, so hidden raw content was not inspected. [Oracle announcement,
+December 9](https://blogs.oracle.com/database/private-ai-agents-end-to-end-new-ways-to-get-deploy-and-scale-oracle-private-agent-factory)
 
 ## 4. 决策相关性 / Decision relevance
 

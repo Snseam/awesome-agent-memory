@@ -12,7 +12,7 @@ memory_modules:
   - retriever-reranker
   - policy-privacy
 status: seed
-last_revised: 2026-11-18
+last_revised: 2026-12-14
 archive: archives/google-memory-bank-overview.md
 ---
 
@@ -99,3 +99,15 @@ memory。该更新只支持"Memory Bank 提供可配置托管 memory 与 runtime
 ## 3.4 2026-11 release-note refresh
 
 The November 6 console update lets administrators create standalone banks, filter records by scope and inspect revision history. The console can edit or delete unstructured memories and inspect structured profiles and their underlying facts. Generation settings, schema configuration, expiration and revision-history retention have separate controls. The embedding model is configurable before the first memory is stored. [Google Cloud release notes, November 6](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#November_06_2026)
+
+## 3.5 2026-12 memory access permissions
+
+The December 7 release notes remove memory, revision, session and session-event
+permissions from broad Agent Platform User, Editor, Viewer, Express User and
+Express Admin roles. The Administrator role retains them. Agent Runtime agents
+using Agent Identity or the default service agent are unaffected. Other affected
+principals, including user accounts and custom service accounts, need dedicated
+Memory Bank/Session roles or a custom role containing the required permissions.
+This changes the documented access contract; it does not establish independently
+tested isolation or security effectiveness. [Google Cloud release notes,
+December 7](https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes#December_07_2026)

@@ -192,7 +192,7 @@ flowchart LR
     Extract["LLM extraction"]
     Nodes["Entities / communities"]
     Edges["Facts / relationships with validity windows"]
-    Backend["Graph backend: Neo4j / Neptune / FalkorDB / Kuzu"]
+    Backend["Graphiti 0.32 · Neo4j / Neptune / FalkorDB / Relate"]
     Query["Temporal + semantic + keyword + graph query"]
     Results["Edges / nodes / context"]
     Agent["Agent / MCP client"]
