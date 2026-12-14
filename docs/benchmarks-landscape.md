@@ -15,6 +15,13 @@ language: zh-CN
 做混合总榜,因为 LoCoMo、LongMemEval、ConvoMem、BEAM 等 benchmark 的任务、
 模型、judge 和样本量不可直接平均。
 
+## 12 月新增协议
+
+| 基准 | 观测对象 | 证据边界 |
+|---|---|---|
+| [DejaVuBench](../benchmarks/dejavubench.md) | 跨任务经验迁移与同任务重试 | 摘要级协议；代码和任务仍标为待发布 |
+| [DC-Bench](../benchmarks/dc-bench.md) | 同一观察下，历史差异是否改变正确动作 | 配对恢复/决策指标；作者评测，未独立复现 |
+
 ## A. 分类地图
 
 | 领域 | Benchmark | 主要测什么 | 当前证据状态 |

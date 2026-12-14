@@ -17,6 +17,10 @@ language: zh-CN
 入库/拒绝理由见 [`product-discovery-log.md`](product-discovery-log.md),跨产品
 架构模式见 [`product-memory-architectures.md`](product-memory-architectures.md)。
 
+## 2026-12-14 official-source refresh
+
+Four existing notes now record scoped changes: [Google](../products/google-memory-bank.md) IAM permissions, [Mem0 Platform](../products/mem0.md) search defaults, [Oracle](../products/oracle-ai-agent-memory.md) enabled-workflow extraction, and [Zep](../products/zep.md) Enterprise policies and SDK fields. These are vendor-documented behaviors, not independent quality or security results. Counts remain **46 product notes and 45 source archives**. [Dated decisions and review limits](product-discovery-log.md#2026-12-14-官方来源复核).
+
 ## 2026-11-22 community intake
 
 SoloPup Memory adds source-linked corrections and withdrawal in DeepSeek Harness. Alter Ego adds user-owned file memory for connected assistants. The catalog now has **46 product notes and 45 source archives**. [SoloPup Memory](../products/solopup-memory.md) · [Alter Ego](../products/alter-ego.md) · [Four community issue decisions](product-discovery-log.md#2026-11-22-community-issue-decisions)

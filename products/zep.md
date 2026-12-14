@@ -12,7 +12,7 @@ memory_modules:
   - dream-consolidator
   - memorydiff-generator
 status: full
-last_revised: 2026-11-18
+last_revised: 2026-12-14
 archive: archives/zep-overview.md
 ---
 
@@ -162,3 +162,16 @@ domain × audience 表:
 ## 3.5 2026-11 Agent Skills refresh
 
 Zep announced general availability of Agent Skills on November 4. The same changelog records a separate Context MCP fix for allowed groups on an Okta org authorization server: Zep requests the groups scope when the identity provider supports it. These are vendor-documented product behaviors. [Zep changelog, November 4](https://help.getzep.com/changelog/2026/11/4)
+
+## 3.6 2026-11-30 policy and SDK refresh
+
+The November 30 changelog makes typed content policies available to all Enterprise
+accounts, replacing per-account enablement and typed-rule private preview. The
+Python, TypeScript and Go v4 SDKs 4.2.0 expose batch-item errors, episode
+`wait_status`/`expired_at`, ingestion candidate outcomes and typed policy fields.
+The dashboard also supports member approval of candidate Agent Skills, including
+manual approval. These are product-behavior updates recovered during the
+December 14 review, not a December release or independent evidence of policy
+effectiveness. The general changelog warns that some announced features may
+still be rolling out. [Zep changelog,
+November 30](https://help.getzep.com/v4/changelog/2026/11/30)

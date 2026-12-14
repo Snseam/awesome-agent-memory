@@ -1321,3 +1321,39 @@ events:
       - benchmarks/stalebench.md
       - https://arxiv.org/abs/2611.19752
     extract_confidence: high
+  - event_id: "dejavubench-origin-2026"
+    benchmark_id: "dejavubench"
+    source_kind: "paper"
+    source_id: "benchmarks/dejavubench.md"
+    source_date: "2026-12-07"
+    actor: "DejaVuBench authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "Six task suites; exact task counts require full protocol review. task stream and repeated task attempt"
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "affiliated_eval"
+    comparability_notes: "Code and tasks are announced for future release; exact task counts, judges, licenses and released artifacts were not audited."
+    evidence_refs: ["benchmarks/dejavubench.md", "https://arxiv.org/abs/2612.10884"]
+    extract_confidence: "medium"
+  - event_id: "dc-bench-origin-2026"
+    benchmark_id: "dc-bench"
+    source_kind: "paper"
+    source_id: "benchmarks/dc-bench.md"
+    source_date: "2026-12-01"
+    actor: "DC-Bench authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "800 trajectory pairs across eight domains, per primary abstract. counterfactual trajectory pair"
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "affiliated_eval"
+    comparability_notes: "Project-page code and dataset links were observed but their contents, licenses and executable controls were not audited."
+    evidence_refs: ["benchmarks/dc-bench.md", "https://arxiv.org/abs/2612.01503"]
+    extract_confidence: "medium"
