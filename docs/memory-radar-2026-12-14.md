@@ -6,7 +6,7 @@ evidence_class: maintainer_synthesis_or_inference
 
 # Agent memory 每周雷达 · 2026-12-14
 
-本轮以抓取后的 `origin/main`（`7c5acf1`）建分支，再快进承接尚未合并的 [PR #49](https://github.com/Snseam/awesome-agent-memory/pull/49)（`0ae1c6b`）。下列是相对 #49 的新增，不重复计算其 11 月 30 日成果。#48 的导航改动仍独立待审，未纳入本分支。
+本轮从 `origin/main`（`7c5acf1`）建分支，承接 [PR #49](https://github.com/Snseam/awesome-agent-memory/pull/49)（`0ae1c6b`）的全部提交。下列新增条目均以 #49 为基准，11 月 30 日的成果只计一次。合并审查时一并整合了 [PR #48](https://github.com/Snseam/awesome-agent-memory/pull/48)（`7d9d957`）的双语导航和引用说明，计数采用 12 月 14 日快照。
 
 主检索窗口为 12 月 7–14 日，补查 11 月 30 日至 12 月 7 日：上次调度虽为 12 月 7 日，运行记忆和远端 PR 未提供该次已交付成果。截止本次运行时点，不能视作 12 月 14 日全天覆盖。
 
