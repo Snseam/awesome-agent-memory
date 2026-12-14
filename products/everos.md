@@ -13,7 +13,7 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: seed
-last_revised: 2026-06-11
+last_revised: 2026-11-30
 archive: archives/everos-overview.md
 ---
 

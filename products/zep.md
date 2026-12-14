@@ -42,8 +42,8 @@ healthcare 等行业的预置 entity schema 模板。
 
 ## 3. 关键技术选择
 
-- **存储**:Graphiti 作 OSS 内核,可后端 Neo4j 5.26+ / FalkorDB / Kuzu /
-  Amazon Neptune;hosted Zep 上托管该栈
+- **存储**:[Graphiti](graphiti.md) 是开源内核，支持 Neo4j、FalkorDB、Amazon Neptune 等后端。
+  Graphiti 0.32 系列已移除 Kuzu 驱动。托管版的后端配置需单独核实。
 - **记忆 unit**:entity node + fact edge(带 valid-time 区间);episode 作为
   ground-truth 原始入口
 - **检索**:hybrid — 向量语义 + BM25 + graph traversal 三路融合

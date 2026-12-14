@@ -21,8 +21,8 @@ Radar 动作 enum:`stub` `seed-note` `deep-note` `impact-report` `archive-only`
 | 日期 | 来源 | 类型 | 一句话 | Radar 动作 |
 |---|---|---|---|---|
 | 2026-12-14（复核；原始日期见雷达） | [每周雷达](memory-radar-2026-12-14.md) | paper | 五篇 seed 与 DejaVuBench / DC-Bench 两项 origin-only 协议 | `seed-note` |
-| 2026-12-14（复核；事件为 11-30 至 12-09） | [官方产品来源](product-discovery-log.md#2026-12-14-官方来源复核) | release | Google、Mem0 Platform、Oracle、Zep 的权限、检索和提取行为 | 既有笔记更新 |
-| 2026-11-30 | [产品发布记录](product-discovery-log.md#2026-11-30-官方发布记录) | release | 六个既有产品的官方版本行为 | `seed-note` 更新 |
+| 2026-12-14（复核；事件为 11-30 至 12-09） | [官方产品来源](product-discovery-log.md#2026-12-14-官方来源复核) | release | Google、Mem0 Platform、Oracle、Zep 的权限、检索和提取行为 | `deep-note` 更新 |
+| 2026-11-30 | [产品发布记录](product-discovery-log.md#2026-11-30-官方发布记录) | release | 六个既有产品的官方版本行为 | `deep-note` 更新 |
 | 2026-11-30 | [每周研究雷达](memory-radar-2026-11-30.md) | paper | 记忆效用、词法证据扩展、读写策略兼容性 | 5 个 `seed-note` |
 | 2026-11-22（审校） | [Alter Ego 连接器](https://cloudalterego.cafeboon.com/docs.html) | product | 用户可将规则和项目笔记保存在自己的云盘或 Git 仓库。跨助手复用通过工具调用完成。 | [`seed-note`](../products/alter-ego.md) |
 | 2026-11-22（审校） | [SoloPup Memory 公开 beta](https://github.com/OakcoderX/solopup-memory/releases/tag/v0.26.0-beta.3) | product | DSH 原生插件保留决策的来源和修订关系，并支持在受管理的存储中撤回来源。 | [`seed-note`](../products/solopup-memory.md) |

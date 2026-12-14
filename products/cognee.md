@@ -13,7 +13,7 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: full
-last_revised: 2026-05-19
+last_revised: 2026-11-30
 archive: archives/cognee-overview.md
 ---
 

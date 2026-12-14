@@ -1332,10 +1332,10 @@ events:
     claim_direction: "methodological_only"
     compared_systems: []
     reported_metrics: []
-    experimental_setup: "Six task suites; exact task counts require full protocol review. task stream and repeated task attempt"
+    experimental_setup: "Six suites distinguish transfer across related tasks from repeated attempts on the same task."
     reproduction_status: "not_reproduced"
     evidence_level: "primary_abstract"
-    independence_class: "affiliated_eval"
+    independence_class: survey_only
     comparability_notes: "Code and tasks are announced for future release; exact task counts, judges, licenses and released artifacts were not audited."
     evidence_refs: ["benchmarks/dejavubench.md", "https://arxiv.org/abs/2612.10884"]
     extract_confidence: "medium"
@@ -1350,10 +1350,10 @@ events:
     claim_direction: "methodological_only"
     compared_systems: []
     reported_metrics: []
-    experimental_setup: "800 trajectory pairs across eight domains, per primary abstract. counterfactual trajectory pair"
+    experimental_setup: "800 pairs across eight domains test recovery and action selection with matched tasks and current observations."
     reproduction_status: "not_reproduced"
     evidence_level: "primary_abstract"
-    independence_class: "affiliated_eval"
+    independence_class: survey_only
     comparability_notes: "Project-page code and dataset links were observed but their contents, licenses and executable controls were not audited."
     evidence_refs: ["benchmarks/dc-bench.md", "https://arxiv.org/abs/2612.01503"]
     extract_confidence: "medium"

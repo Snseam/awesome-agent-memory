@@ -2,7 +2,8 @@
 title: "DC-Bench: Does Agent Memory Keep What Decisions Depend On?"
 benchmark_id: "dc-bench"
 name: "DC-Bench"
-aliases: ["DC-Bench"]
+aliases:
+  - DC-Bench
 status: "seed"
 origin_type: "paper_origin"
 origin_source: "https://arxiv.org/abs/2612.01503"

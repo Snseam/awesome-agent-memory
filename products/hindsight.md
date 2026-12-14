@@ -13,7 +13,7 @@ memory_modules:
   - dream-consolidator
   - evaluator-benchmark
 status: seed
-last_revised: 2026-11-18
+last_revised: 2026-11-30
 archive: archives/hindsight-overview.md
 ---
 

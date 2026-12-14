@@ -2,7 +2,8 @@
 title: "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?"
 benchmark_id: "dejavubench"
 name: "DejaVuBench"
-aliases: ["DejaVuBench"]
+aliases:
+  - DejaVuBench
 status: "seed"
 origin_type: "paper_origin"
 origin_source: "https://arxiv.org/abs/2612.10884"

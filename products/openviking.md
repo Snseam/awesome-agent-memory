@@ -11,7 +11,7 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: seed
-last_revised: 2026-10-26
+last_revised: 2026-11-30
 archive: archives/openviking-overview.md
 ---
 
