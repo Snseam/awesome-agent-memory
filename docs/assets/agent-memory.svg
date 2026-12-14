@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" width="1120" height="300" role="img" aria-labelledby="title desc">
+  <title id="title">Awesome Agent Memory</title>
+  <desc id="desc">A golden library drawer with three tabbed index cards, surrounded by a trail of connected stars.</desc>
+  <defs>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#bdf1dd" opacity=".2"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(32)">
+      <path d="M0 0V5" stroke="#743e21" stroke-width="1.3" opacity=".45"/>
+    </pattern>
+    <linearGradient id="sky" x2="1" y2=".2">
+      <stop stop-color="#102b35"/>
+      <stop offset="1" stop-color="#124c4a"/>
+    </linearGradient>
+    <path id="star" d="M0-16C2-4 4-2 16 0 4 2 2 4 0 16-2 4-4 2-16 0-4-2-2-4 0-16Z"/>
+    <path id="card" d="M0 113V13Q0 6 7 6H55L62-5Q64-9 70-9H112Q117-9 120-4L126 6H181Q189 6 189 14V113Z"/>
+  </defs>
+  <rect width="1120" height="300" rx="16" fill="url(#sky)"/>
+  <rect x="5" y="5" width="1110" height="290" rx="14" fill="url(#dots)"/>
+  <g fill="none" stroke="#80cfbb" opacity=".36">
+    <circle cx="895" cy="142" r="182"/>
+    <circle cx="895" cy="142" r="160" stroke-dasharray="2 7"/>
+    <path d="M688 142H1099M895 0V300" stroke-dasharray="3 8"/>
+  </g>
+  <g fill="none" stroke="#99e3c8" stroke-width="2" stroke-linecap="round" stroke-dasharray="2 8">
+    <path d="M587 229C692 229 651 80 757 80S899 251 1030 220Q1090 206 1120 154"/>
+  </g>
+  <g fill="#ffca69">
+    <use href="#star" x="714" y="91"/>
+    <use href="#star" x="1040" y="61"/>
+    <circle cx="644" cy="207" r="5"/>
+    <circle cx="1057" cy="209" r="5"/>
+  </g>
+  <g fill="#a1e6ce">
+    <use href="#star" transform="translate(675 54) scale(.52)"/>
+    <use href="#star" transform="translate(1018 247) scale(.63)"/>
+    <circle cx="1002" cy="31" r="3"/>
+    <circle cx="709" cy="242" r="3"/>
+  </g>
+  <!-- The open drawer and its three staggered index cards. -->
+  <g stroke="#092730" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#092730" opacity=".66" stroke="none" d="M690 226 852 157 1050 198 894 278Z"/>
+    <path fill="#ae582e" d="M750 130 852 85 1039 118 936 171Z"/>
+    <path fill="#ed934e" d="m750 130 102-45v83l-102 51Z"/>
+    <g transform="matrix(1 .19 0 1 837 30)">
+      <use href="#card" fill="#ff8f68"/>
+      <path stroke="#943e32" d="M73 2H107"/>
+    </g>
+    <g transform="matrix(1 .19 0 1 815 49)">
+      <path fill="#80dec5" d="M0 113V13Q0 6 7 6H112L119-5Q121-9 127-9H169Q174-9 177-4L183 6Q189 6 189 14V113Z"/>
+      <path stroke="#236962" d="M130 2H164"/>
+    </g>
+    <g transform="matrix(1 .19 0 1 793 70)">
+      <path fill="#ffe3a4" d="M0 113V13Q0 6 7 6L14-5Q16-9 22-9H64Q69-9 72-4L78 6H181Q189 6 189 14V113Z"/>
+      <path stroke="#a06a3a" d="M25 2H59"/>
+    </g>
+    <g transform="matrix(1 .19 0 1 769 96)">
+      <rect width="189" height="101" rx="7" fill="#fff4d8"/>
+      <path stroke="#bdbb9d" stroke-width="2" d="M17 16H170M17 26H114M17 36H152"/>
+      <circle cx="160" cy="27" r="5" stroke="none" fill="#ed8254"/>
+    </g>
+    <path fill="#e89143" d="M936 166 1039 118V211L936 266Z"/>
+    <path fill="url(#hatch)" stroke="none" d="M943 175 1036 131V207L943 255Z"/>
+    <path fill="#ffc465" d="m750 130 186 36v100l-186-42Z"/>
+    <path stroke="#ffe2a0" stroke-width="4" d="m756 137 174 34"/>
+    <path stroke="#fca24a" stroke-width="4" d="m756 217 174 39"/>
+    <g transform="matrix(1 .21 0 1 798 161)">
+      <rect x="0" y="0" width="92" height="41" rx="5" fill="#c67536"/>
+      <rect x="6" y="6" width="80" height="29" rx="2" fill="#fff2cf" stroke-width="2.5"/>
+      <path d="M22 20H70" stroke-width="3"/>
+      <path d="M29 51V60Q29 64 34 64H58Q63 64 63 60V51" fill="none" stroke-width="6"/>
+    </g>
+  </g>
+  <g transform="translate(64 0)">
+    <g transform="translate(16 72)" stroke="#ffcb72" stroke-width="5.5">
+      <path d="M0-17V17M-17 0H17M-12-12 12 12M12-12-12 12"/>
+    </g>
+    <text x="52" y="81" fill="#a4e8d3" font-family="Verdana,Arial,sans-serif" font-size="25" font-weight="bold" letter-spacing="8">AWESOME</text>
+    <text x="-3" y="179" font-family="Georgia,'Times New Roman',serif" font-size="86" font-weight="bold" letter-spacing="-3" textLength="572" lengthAdjust="spacingAndGlyphs" fill="#fff5df">Agent Memory</text>
+    <path d="M2 225H496" stroke="#86b9ac" stroke-width="1.4"/>
+    <circle cx="2" cy="225" r="4" fill="#9ce1c9"/>
+    <path d="M496 222H523V241L509.5 233 496 241Z" fill="#ff926b"/>
+  </g>
+</svg>

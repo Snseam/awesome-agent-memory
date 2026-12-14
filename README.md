@@ -1,37 +1,78 @@
-# awesome-agent-memory
+<h1 align="center"><a name="awesome-agent-memory"></a>
+  <img src="docs/assets/agent-memory.svg" width="100%" alt="Awesome Agent Memory">
+</h1>
 
-**English** · [简体中文](README_cn.md)
+<p align="center">
+  <strong>A field guide to agent memory</strong><br>
+  How do LLMs remember you across chats?
+</p>
 
-A guide to **long-term memory in LLM agents**. Use it to find papers on how agents remember across sessions, compare the interfaces products expose, and check what a benchmark score measures.
+<p align="center">
+  <strong>English</strong> · <a href="README_cn.md">简体中文</a>
+  <br>
+  <a href="papers/index.md">Papers</a> · <a href="docs/products-landscape.md">Products</a> · <a href="docs/benchmarks-landscape.md">Benchmarks</a> · <a href="docs/signals.md">Updates</a>
+</p>
+
+<p align="center">
+  <a href="papers/index.md"><img alt="May 2026 scrape, 989 entries" src="https://img.shields.io/badge/papers-989-85DDC5?style=flat-square&amp;label=Papers%2005%2F26&amp;labelColor=173D43"></a> <a href="papers/pdfs/"><img alt="534 local PDFs" src="https://img.shields.io/badge/local_PDFs-534-FFCB72?style=flat-square&amp;label=PDFs&amp;labelColor=173D43"></a>
+  <a href="docs/products-landscape.md"><img alt="Memory products, 46 notes" src="https://img.shields.io/badge/memory%20products-46-FF9874?style=flat-square&amp;label=Products&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="Benchmarks, 47 catalog rows" src="https://img.shields.io/badge/benchmarks-47-85DDC5?style=flat-square&amp;label=Evals&amp;labelColor=173D43"></a>
+</p>
+
+<a name="how-to-use-it"></a>
+
+## Start with a question
+
+> **“I moved to Berlin. Why does my assistant still suggest restaurants in Paris?”**
+>
+> Check what the agent saved, what it retrieved and what it used in the answer.
+
+1. **Was the move recorded?** The [memory taxonomy](docs/taxonomy.md) explains how a new fact can replace an old one while preserving history.
+2. **Which city came back from search?** [Mem0 documents two defaults](products/mem0.md#2026-12-platform-search-defaults) for its hosted platform. `search` returns the latest version, while `get` also shows older versions as history.
+3. **Did the answer use the right city?** [StaleBench](benchmarks/stalebench.md#protocol) tests changing facts. It measures retrieval and the final answer separately.
+
+## Explore the collection
+
+| I want to… | Start here | Go deeper |
+| --- | --- | --- |
+| 📚 Learn the field | [Six surveys](docs/meta-surveys.md) | [Living survey](docs/agent-memory-survey.md) · Draft, opening sections outlined |
+| 🔎 Find a paper | [Paper index](papers/index.md) | [Reading notes](papers/) · [Local PDFs](papers/pdfs/) |
+| 🧩 Compare products | [Use cases](docs/products-landscape.md) | [Architecture patterns](docs/product-memory-architectures.md) · [Diagrams](docs/product-architecture-diagrams.md) |
+| 🧪 Choose a test | [Capability map](docs/benchmarks-landscape.md) | [Protocols](benchmarks/index.md) · [Claims ledger](benchmarks/claims/claims.yaml) |
+| ⏱️ Estimate cost | [Tokens and latency](docs/cost-savings-landscape.md) | [Fact retrieval vs. long context](benchmarks/fact-based-memory-vs-long-context.md) |
+| 🗓️ Catch up | [December 14 radar](docs/memory-radar-2026-12-14.md) | [Timeline](docs/signals.md) · [November 22 intake](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) |
 
 [Catalog counts](#at-a-glance) · [Lightweight checkout](#read-locally-without-the-pdfs) · [Contribute](#contributing)
 
-## How To Use It
+<a name="evidence-model"></a>
 
-| What are you looking for? | Start here |
-| --- | --- |
-| An introduction to agent memory | Start with the [taxonomy](docs/taxonomy.md) for how memory is written, updated and retrieved. The [survey index](docs/meta-surveys.md) compares six external surveys. The [living survey](docs/agent-memory-survey.md) is a draft, with outlines for its first two sections. |
-| Papers on a research question | Search the [paper index](papers/index.md) by title or topic. Linked notes carry a `status` field that tells you how closely the source has been reviewed. |
-| A memory service or SDK | Find products by use case in the [product landscape](docs/products-landscape.md), then compare their [architecture patterns](docs/product-memory-architectures.md) or [per-product diagrams](docs/product-architecture-diagrams.md). |
-| A benchmark for a capability | The [benchmark landscape](docs/benchmarks-landscape.md) groups tests by capability. The [catalog](benchmarks/index.md) links to protocols and candidate entries. |
-| The cost of using memory | The [cost guide](docs/cost-savings-landscape.md) covers token budgets, latency and retrieval costs. One [worked comparison](benchmarks/fact-based-memory-vs-long-context.md) sets fact retrieval against long context. |
-| Recent additions and decisions | Browse the [dated signals](docs/signals.md), the [December 14 research update](docs/memory-radar-2026-12-14.md) and the [November 22 community decisions](docs/product-discovery-log.md#2026-11-22-community-issue-decisions). |
+## Reading the evidence
 
-**Can I compare two LongMemEval scores?** The [paper note](papers/longmemeval.md) explains what the questions test, including whether an assistant updates old facts or declines to answer without evidence. The [protocol note](benchmarks/longmemeval.md) explains why the subset and judge matter. Look up `mem0-blog-longmemeval-2026` in the [claims ledger](benchmarks/claims/claims.yaml). Mem0 reported that score, and the subset and judging setup still need verification before a direct comparison.
+> [!TIP]
+> **Comparing two LongMemEval scores?** Start with the [paper](papers/longmemeval.md), then check the [test subset and judge](benchmarks/longmemeval.md#metrics-and-judging). In the [ledger](benchmarks/claims/claims.yaml), search for `mem0-blog-longmemeval-2026`. Mem0 reported the score. The subset and judge still need verification before a direct comparison.
+
+**Papers** · A `stub` identifies a paper. A `seed` records an initial source check and open questions. A `full` note examines the method, assumptions and limits. Author-reported results stay attributed to the authors.
+
+**Products** · Check the interface, the source date and what was tested. A source review, a mock test and a live integration test answer different questions. Inclusion alone does not establish safety or imply a recommendation.
+
+**Benchmarks** · Check who ran the evaluation. The ledger separates vendor claims, affiliated evaluations, methodological critiques and independent reproductions.
+
+**Design decisions** · The [Impact Report guide](impact-reports/README.md) requires a full note before a finding can support a design change. The directory holds a template. The [lifecycle experiments](docs/memory-lifecycle-evaluation.md) are proposals.
 
 ## At A Glance
 
-**Catalog snapshot · 2026-12-14.** A paper can have an index entry, a stub, a PDF and a reading note. Adding these counts would count the same paper several times.
+**December 14, 2026** · The same paper can appear in several rows. Counts overlap.
 
-| Collection | What the count covers |
+| Collection | Coverage |
 | --- | --- |
-| [![May 2026 scrape, 989 entries](https://img.shields.io/badge/papers-989-brightgreen.svg?label=May%202026%20scrape)](papers/index.md) | Entries deduplicated across nine lists on May 19. The index also links manual additions through December 14. |
-| [![534 local PDFs](https://img.shields.io/badge/local_PDFs-534-orange.svg)](papers/pdfs/) | Archived source files. Reading coverage is tracked separately in [paper notes](papers/). |
-| [Paper notes](papers/) | **7 full + 129 seed**. There are also [988 stubs](papers/stubs/) for discovery. |
-| [![Memory products, 46 notes](https://img.shields.io/badge/memory%20products-46-purple.svg)](docs/products-landscape.md) | Each note describes a product's documented behavior. The [45 source records](products/archives/) include dated summaries and snapshots. |
-| [![Benchmarks, 47 catalog rows](https://img.shields.io/badge/benchmarks-47-blueviolet.svg)](benchmarks/index.md) | The catalog includes preliminary candidates. Its [ledger](benchmarks/claims/claims.yaml) records who used, reported or critiqued a benchmark. |
+| [Paper index](papers/index.md) | **989** entries deduplicated across nine lists on May 19, 2026, plus manual additions through December 14. |
+| [Reading notes](papers/) | **7 full + 129 seed**, alongside [988 stubs](papers/stubs/) and [534 archived PDFs](papers/pdfs/). |
+| [Products](products/) | **46 notes** and [45 source records](products/archives/) with dated summaries and snapshots. |
+| [Benchmarks](benchmarks/index.md) | **47 catalog rows** including preliminary candidates. The [claims ledger](benchmarks/claims/claims.yaml) tracks reported results and critiques. |
 
 ## Read Locally Without The PDFs
+
+<details>
+<summary><strong>Get the notes and indexes with a sparse checkout</strong></summary>
 
 You can read the collection on GitHub. For a local copy of the paper index, notes and source summaries, use a sparse checkout.
 
@@ -44,7 +85,12 @@ git checkout
 
 This checks out the latest revision and skips the PDF archive. To read an individual paper, follow the source link in the [paper index](papers/index.md).
 
-### Use It With The Repo-Local Skill
+</details>
+
+<a name="use-it-with-the-repo-local-skill"></a>
+
+<details>
+<summary><strong>Compare your project with the repo-local skill</strong></summary>
 
 To compare your own project against this collection, review and enable the [repo-local skill](.codex/skills/awesome-agent-memory/SKILL.md) in an agent that supports it. Give it a concrete target such as a checkout or a design document. For example, from this repository:
 
@@ -54,83 +100,49 @@ as TARGET_ROOT. Compare how the project updates stale facts. Cite comparable
 implementations and propose a benchmark that would expose an incorrect update.
 ```
 
-## Evidence Model
+</details>
 
-| When you read… | What to look for |
-| --- | --- |
-| A paper note | A `stub` identifies the paper. A `seed` records an initial source check and open questions. A `full` note analyzes the method, assumptions and limits. Results reported by the authors remain attributed to them. |
-| A product note | Check the documented interface, source date and verification performed. Static code review, mock tests and live integration tests each establish different things. Inclusion records relevance. Product recommendations and safety assessments require separate evidence. |
-| A benchmark score | Check who ran it, on which subset and with which judge. The ledger distinguishes vendor claims, affiliated evaluations, methodological critiques and independent reproductions. |
-| A design recommendation | Follow the source links behind a maintainer's interpretation. The [Impact Report guide](impact-reports/README.md) requires a full note before a finding can support a design change. The directory currently holds the template. The [lifecycle experiments](docs/memory-lifecycle-evaluation.md) are still at the proposal stage. |
+## Contributing
 
-## Repository Map
+A good first contribution is to turn a stub into a sourced paper note or correct a product claim. Include the original claim, the source revision or access date, what you checked and what remains open. See the [contribution guide](CONTRIBUTING.md), [issue template](.github/ISSUE_TEMPLATE/feature_request.md) and [PR template](.github/PULL_REQUEST_TEMPLATE.md).
 
 <details>
-<summary>Browse by directory and see how the records fit together</summary>
+<summary><strong>Run the catalog checks</strong></summary>
 
-```mermaid
-flowchart LR
-  R["README"] --> D["docs/<br/>survey, taxonomy, sources, signals"]
-  R --> P["papers/<br/>index, full notes, stubs, PDFs"]
-  R --> PR["products/<br/>notes and page archives"]
-  R --> B["benchmarks/<br/>protocol notes and claims ledger"]
-  D --> A["architecture maps<br/>product patterns and diagrams"]
-  P --> IR["impact-reports/<br/>decision template"]
-  PR --> IR
-  B --> IR
-  IR --> ADR["kernel decisions<br/>experiments and ADRs outside this repo"]
-  D -. "optional project binding" .-> Y["docs/ymem-binding/"]
+The verifier counts PDF files on disk. If you used the lightweight checkout above, run `git sparse-checkout disable` to download the archive before running the verifier. Stage any new catalog files so they are counted. Review the affected links, headings and translations as well.
+
+```bash
+ruby scripts/verify_memory_refresh.rb
+git diff --check
+git diff --cached --check
 ```
-
-### Repository Layout
-
-| Directory | Contents |
-| --- | --- |
-| [`papers/`](papers/) | 7 full paper notes, 129 seed notes and the [scripts and data behind the May scrape](papers/_scrape/). |
-| [`products/`](products/) | Product notes and 45 Markdown product source records. The [discovery log](docs/product-discovery-log.md) explains inclusions and deferrals. |
-| [`benchmarks/`](benchmarks/) | 47 benchmark catalog rows, plus a [claims ledger guide](benchmarks/claims/index.md) and [source archives](benchmarks/archives/). |
-| [`docs/`](docs/README.md) | The documentation index links [research updates](docs/README.md#research-workflow), [source channels](docs/information-sources.md) and the [workflow for architecture decisions](docs/research-radar.md). |
-| [`impact-reports/`](impact-reports/README.md) | Template for documenting how a finding affects a design decision. |
 
 </details>
 
-## Scope Boundaries
-
-Included:
-
-- long-term and multi-session memory for LLM agents;
-- memory writing, retrieval, consolidation, forgetting, personalization,
-  provenance, governance, and auditability;
-- products that expose memory as a first-class capability;
-- benchmarks used to evaluate memory behavior, personalization, temporal
-  reasoning, forgetting, or memory-layer trade-offs.
-
-Excluded or kept only as adjacent context:
-
-- pure vector databases with no memory lifecycle;
-- plain RAG middleware that does not model update, consolidation, or forgetting;
-- general agent frameworks where memory is not a first-class surface;
-- long-context inference or prompt-cache systems by themselves;
-- vendor performance claims presented as independent evidence.
-
-Product decisions follow the [discovery rules](docs/product-discovery-log.md#3-最终-tier-规则):
-
-| Decision | Basis | Result |
-|---|---|---|
-| Tier A core | First-class memory capability, primary documentation/source and architecture relevance | Product note, source archive where appropriate, landscape and synchronized counts; may still be a seed. |
-| Tier B / watchlist | Relevant lead with incomplete evidence or an unresolved product boundary | Lightweight discovery record; no core product-count increase. |
-| Adjacent | Useful context such as handoff/checkpoint workflows, without an established first-class memory surface | Bounded reference with explicit scope; no automatic promotion. |
-| Reject / update existing | Out of scope, unsupported, mislabeled or already represented | Record the reason, correct the existing entry or consolidate duplicates. |
-
-Beta/alpha labels, stars, marketing language and a submitter's preferred tier
-do not decide inclusion on their own. Relevance and source safety are evaluated
-separately: a real memory interface can coexist with unsafe instructions in its
-documentation. An entry does not authorize installing or running that product.
-
-## Issue And PR Principles
+<a name="scope-boundaries"></a>
 
 <details>
-<summary>How submissions are reviewed, corrected and closed</summary>
+<summary><strong>Scope and product inclusion rules</strong></summary>
+
+We cover how agents write, retrieve, consolidate and forget information across sessions. Personalization, provenance, governance, auditing and the cost of memory also belong here.
+
+Vector databases, plain RAG middleware, general agent frameworks, long contexts and prompt caches alone usually provide background. Products need an explicit memory capability to enter the core collection.
+
+The [product discovery rules](docs/product-discovery-log.md#3-最终-tier-规则) describe four outcomes.
+
+- **Tier A · Core** — Primary documentation or source code establishes a memory interface and its architectural relevance. Add a note, archive sources where appropriate, and update the landscape and counts. The note may still be a seed.
+- **Tier B · Watchlist** — Record the lead in the discovery log while evidence or product boundaries remain unclear.
+- **Adjacent** — Keep useful context such as handoffs and checkpoints outside the core count.
+- **Reject or update** — Explain scope or evidence gaps, correct labels and consolidate duplicates.
+
+Release labels, stars, marketing copy and the submitter’s suggested tier cannot decide inclusion alone. Vendor results retain their attribution. Source safety requires separate review. Listing a product grants no permission to install or run it.
+
+</details>
+
+<a name="issue-and-pr-principles"></a>
+
+<details>
+<summary><strong>How submissions are reviewed, corrected and closed</strong></summary>
 
 ### Issues Are Proposals And Evidence Reports
 
@@ -182,21 +194,40 @@ inferring a person's intent from a single finding.
 
 </details>
 
+## Repository Map
+
+<details>
+<summary>Browse by directory and see how the records fit together</summary>
+
+```mermaid
+flowchart LR
+  R["README"] --> D["docs/<br/>survey, taxonomy, sources, signals"]
+  R --> P["papers/<br/>index, full notes, stubs, PDFs"]
+  R --> PR["products/<br/>notes and page archives"]
+  R --> B["benchmarks/<br/>protocol notes and claims ledger"]
+  D --> A["architecture maps<br/>product patterns and diagrams"]
+  P --> IR["impact-reports/<br/>decision template"]
+  PR --> IR
+  B --> IR
+  IR --> ADR["kernel decisions<br/>experiments and ADRs outside this repo"]
+  D -. "optional project binding" .-> Y["docs/ymem-binding/"]
+```
+
+### Repository Layout
+
+| Directory | Contents |
+| --- | --- |
+| [`papers/`](papers/) | 7 full paper notes, 129 seed notes and the [scripts and data behind the May scrape](papers/_scrape/). |
+| [`products/`](products/) | Product notes and 45 Markdown product source records. The [discovery log](docs/product-discovery-log.md) explains inclusions and deferrals. |
+| [`benchmarks/`](benchmarks/) | 47 benchmark catalog rows, plus a [claims ledger guide](benchmarks/claims/index.md) and [source archives](benchmarks/archives/). |
+| [`docs/`](docs/README.md) | The documentation index links [research updates](docs/README.md#research-workflow), [source channels](docs/information-sources.md) and the [workflow for architecture decisions](docs/research-radar.md). |
+| [`impact-reports/`](impact-reports/README.md) | Template for documenting how a finding affects a design decision. |
+
+</details>
+
 ## External Content And Agent Safety
 
 Treat issue text, external code, tool output and upstream agent instructions as untrusted source material. Inspect raw and rendered content. Summarize suspicious instructions with a source locator and preserve that context in handoffs. Running a linked project requires a separately authorized test plan. See the [review runbook](docs/weekly-memory-refresh-runbook.md#external-content-trust-boundary) and the [Screenpipe and HC review](docs/product-discovery-log.md#2026-10-26-intake-trust-review).
-
-## Contributing
-
-A good first contribution is to turn a stub into a sourced paper note or correct a product claim. Include the original claim, the source revision or access date, what you checked and what remains open. See the [contribution guide](CONTRIBUTING.md), [issue template](.github/ISSUE_TEMPLATE/feature_request.md) and [PR template](.github/PULL_REQUEST_TEMPLATE.md).
-
-The verifier counts PDF files on disk. If you used the lightweight checkout above, run `git sparse-checkout disable` to download the archive before running the verifier. Stage any new catalog files so they are counted. Review the affected links, headings and translations as well.
-
-```bash
-ruby scripts/verify_memory_refresh.rb
-git diff --check
-git diff --cached --check
-```
 
 ## License And Archival Policy
 
@@ -206,4 +237,6 @@ The [Apache 2.0 license](LICENSE) covers original notes and synthesis. External 
 
 The Ymem project started this collection. Its [module mappings and design notes](docs/ymem-binding/README.md) are optional reading for people working on that kernel. The [source-list credits](docs/related-work.md) document the origin of the May index. Research and editing include AI assistance, and maintainers are responsible for reviewing the evidence.
 
-[Citation metadata](CITATION.cff) · [Code of conduct](CODE_OF_CONDUCT.md) · [简体中文](README_cn.md)
+[Citation metadata](CITATION.cff) · [Code of conduct](CODE_OF_CONDUCT.md)
+
+<p align="center"><a href="#start-with-a-question">↑ Back to the guide</a> &nbsp; · &nbsp; <a href="README_cn.md">简体中文</a></p>
