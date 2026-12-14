@@ -1,37 +1,78 @@
-# awesome-agent-memory
+<h1 align="center"><a name="awesome-agent-memory"></a>
+  <img src="docs/assets/agent-memory.svg" width="100%" alt="Awesome Agent Memory">
+</h1>
 
-**简体中文** · [English](README.md)
+<p align="center">
+  <strong>智能体长期记忆指南</strong><br>
+  开启新对话后，大模型还记得你吗？
+</p>
 
-一份关于 **LLM 智能体长期记忆**的研究与工程资料库。你可以在这里查找有关跨会话记忆和更新的论文，比较不同产品开放的记忆接口，也可以核对一项评测分数究竟测了什么。
+<p align="center">
+  <a href="README.md">English</a> · <strong>简体中文</strong>
+  <br>
+  <a href="papers/index.md">论文</a> · <a href="docs/products-landscape.md">产品</a> · <a href="docs/benchmarks-landscape.md">评测</a> · <a href="docs/signals.md">动态</a>
+</p>
+
+<p align="center">
+  <a href="papers/index.md"><img alt="2026 年 5 月抓取基线，989 条" src="https://img.shields.io/badge/papers-989-85DDC5?style=flat-square&amp;label=26%E5%B9%B45%E6%9C%88%E8%AE%BA%E6%96%87&amp;labelColor=173D43"></a> <a href="papers/pdfs/"><img alt="534 份本地 PDF" src="https://img.shields.io/badge/local_PDFs-534-FFCB72?style=flat-square&amp;label=PDF&amp;labelColor=173D43"></a>
+  <a href="docs/products-landscape.md"><img alt="记忆产品，46 个笔记" src="https://img.shields.io/badge/memory%20products-46-FF9874?style=flat-square&amp;label=%E4%BA%A7%E5%93%81&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="评测目录，47 个 catalog 行" src="https://img.shields.io/badge/benchmarks-47-85DDC5?style=flat-square&amp;label=%E8%AF%84%E6%B5%8B&amp;labelColor=173D43"></a>
+</p>
+
+<a name="怎么使用"></a>
+
+## 从一个问题开始
+
+> **“我已经搬到柏林了，为什么助手还在推荐巴黎的餐厅？”**
+>
+> 从记录、检索到回答，顺着这条路径找出旧信息在哪一步影响了结果。
+
+1. **写入时，有没有保存新住址？** 看[记忆分类框架](docs/taxonomy.md)，了解怎样把新住址设为当前值，同时保留过去的记录。
+2. **检索时，返回了哪座城市？** 按 [Mem0 托管平台的文档](products/mem0.md#2026-12-platform-search-defaults)，`search` 默认返回最新记录，`get` 默认也会显示旧版本，并标为历史记录。
+3. **回答时，用对城市了吗？** [StaleBench](benchmarks/stalebench.md#protocol) 把“检索到了什么”和“最后答了什么”分开评测，方便定位错误。
+
+## 按兴趣浏览
+
+| 我想… | 从这里开始 | 继续深入 |
+| --- | --- | --- |
+| 📚 了解这个领域 | [六篇综述对照](docs/meta-surveys.md) | [本仓综述](docs/agent-memory-survey.md) · 草稿，前两节为提纲 |
+| 🔎 查找论文 | [论文索引](papers/index.md) | [阅读笔记](papers/) · [本地 PDF](papers/pdfs/) |
+| 🧩 比较产品 | [按场景选产品](docs/products-landscape.md) | [架构模式](docs/product-memory-architectures.md) · [单个产品架构图](docs/product-architecture-diagrams.md) |
+| 🧪 选择评测 | [按能力找基准](docs/benchmarks-landscape.md) | [评测协议](benchmarks/index.md) · [成绩来源](benchmarks/claims/claims.yaml) |
+| ⏱️ 估算成本 | [Token 与延迟](docs/cost-savings-landscape.md) | [事实检索与长上下文对比](benchmarks/fact-based-memory-vs-long-context.md) |
+| 🗓️ 追踪动态 | [12 月 14 日雷达](docs/memory-radar-2026-12-14.md) | [时间线](docs/signals.md) · [11 月 22 日投稿审查](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) |
 
 [收录数量](#一眼总览) · [轻量检出](#只下载文档和笔记) · [参与贡献](#贡献)
 
-## 怎么使用
+<a name="证据模型"></a>
 
-| 你想了解什么？ | 从这里开始 |
-| --- | --- |
-| 第一次了解智能体记忆 | 先读[记忆分类框架](docs/taxonomy.md)，理解记忆如何写入、更新和检索。[综述索引](docs/meta-surveys.md)对比了六篇外部综述的研究视角。本仓的[持续更新综述](docs/agent-memory-survey.md)仍是草稿，前两节目前只有提纲。 |
-| 找某个问题的论文 | 按标题或主题搜索[论文索引](papers/index.md)。打开笔记后，看开头的 `status` 字段，了解这篇论文读到了什么程度。 |
-| 比较记忆服务或 SDK | 按使用场景查[产品全景](docs/products-landscape.md)，再对照[跨产品架构模式](docs/product-memory-architectures.md)或[单个产品的架构图](docs/product-architecture-diagrams.md)。 |
-| 给某项记忆能力挑评测 | [评测全景](docs/benchmarks-landscape.md)按能力梳理测试，[评测目录](benchmarks/index.md)列出具体协议和候选条目。 |
-| 估算使用记忆的成本 | [成本专题](docs/cost-savings-landscape.md)整理了 token 预算、延迟和检索开销，也收录了[事实检索与长上下文的对照评测](benchmarks/fact-based-memory-vs-long-context.md)。 |
-| 看近期新增与收录理由 | 查[按日期整理的动态](docs/signals.md)、[12 月 14 日研究更新](docs/memory-radar-2026-12-14.md)和[11 月 22 日社区投稿决定](docs/product-discovery-log.md#2026-11-22-community-issue-decisions)。 |
+## 怎么判断证据
 
-**两个 LongMemEval 分数能直接比吗？** 先读[论文笔记](papers/longmemeval.md)，看它怎样测试助手能否更新旧事实、在证据不足时拒答。再看[评测协议](benchmarks/longmemeval.md)，了解测试子集和评分模型为什么会影响比较。在[评测记录](benchmarks/claims/claims.yaml)里搜索 `mem0-blog-longmemeval-2026` 可以看到，分数由 Mem0 自报，直接比较前还需核实它使用的子集和评分设置。
+> [!TIP]
+> **两个 LongMemEval 分数能直接比较吗？** 先看[论文笔记](papers/longmemeval.md)，再核对[评测子集和评分模型](benchmarks/longmemeval.md#metrics-and-judging)。在[评测记录](benchmarks/claims/claims.yaml)里搜索 `mem0-blog-longmemeval-2026`，可以看到该分数由 Mem0 自报。子集和评分设置仍待核实，暂时不能直接比较。
+
+**论文** · `stub` 提供检索线索，`seed` 记录初步核查和待解问题，`full` 分析方法、假设与局限。引用实验结果时保留作者归属。
+
+**产品** · 看接口、来源日期和实际验证范围。读源码、模拟测试和真实接入各自能回答的问题不同。收录只说明产品与主题相关，安全性和选型建议需要另行评估。
+
+**评测** · 先看谁做了实验。评测记录区分厂商自报、关联方评测、方法批评和独立复现。
+
+**设计决策** · [影响报告指南](impact-reports/README.md)要求先有完整笔记，研究结论才能用于提出设计变更。目前目录中只有模板，[记忆生命周期实验](docs/memory-lifecycle-evaluation.md)还在提案阶段。
 
 ## 一眼总览
 
-**目录快照 · 2026-12-14**。同一篇论文可以同时有索引条目、占位记录、PDF 和阅读笔记。把这些数量相加会重复计算同一篇论文。
+**2026 年 12 月 14 日** · 同一篇论文可能同时出现在索引、笔记和归档中，各项数量不能直接相加。
 
-| 资料 | 统计口径 |
+| 资料 | 收录情况 |
 | --- | --- |
-| [![2026 年 5 月抓取基线，989 条](https://img.shields.io/badge/papers-989-brightgreen.svg?label=May%202026%20scrape)](papers/index.md) | 5 月 19 日从九份公开清单抓取后去重所得。索引另收录了截至 12 月 14 日的手工增补。 |
-| [![534 份本地 PDF](https://img.shields.io/badge/local_PDFs-534-orange.svg)](papers/pdfs/) | 归档的论文文件数。阅读进度另见[论文笔记](papers/)。 |
-| [论文笔记](papers/) | **7 个 full + 129 个 seed**，分别为完整笔记和初步笔记。另有 [988 个 stub](papers/stubs/) 用于发现论文。 |
-| [![记忆产品，46 个笔记](https://img.shields.io/badge/memory%20products-46-purple.svg)](docs/products-landscape.md) | 记录产品公开描述的能力。配套的 [45 份来源记录](products/archives/)包括带日期的摘要和页面快照。 |
-| [![评测目录，47 个 catalog 行](https://img.shields.io/badge/benchmarks-47-blueviolet.svg)](benchmarks/index.md) | 目录包含初步候选条目。[评测记录](benchmarks/claims/claims.yaml)注明谁使用了这项评测、报告了结果或提出了方法上的质疑。 |
+| [论文索引](papers/index.md) | 2026 年 5 月 19 日从九份清单抓取并去重，得到 **989 条**。另有截至 12 月 14 日的手工增补。 |
+| [阅读笔记](papers/) | **7 个 full + 129 个 seed**，另有 [988 个 stub](papers/stubs/) 和 [534 份 PDF](papers/pdfs/)。 |
+| [记忆产品](products/) | **46 个笔记**，配套 [45 份来源记录](products/archives/)，包括注明日期的摘要和快照。 |
+| [评测基准](benchmarks/index.md) | **47 个 catalog 行**，含初步候选项。[评测记录](benchmarks/claims/claims.yaml)可追溯分数来源和方法争议。 |
 
 ## 只下载文档和笔记
+
+<details>
+<summary><strong>用稀疏检出跳过 PDF 归档</strong></summary>
 
 索引和笔记都能直接在 GitHub 上阅读。需要本地搜索时，用下面的命令即可检出论文索引、笔记和来源摘要，跳过 PDF 目录。
 
@@ -44,7 +85,12 @@ git checkout
 
 这组命令检出最新版本。只想读某一篇论文时，可从[论文索引](papers/index.md)打开原文链接。
 
-### 用本仓的 Skill 评审项目
+</details>
+
+<a name="用本仓的-skill-评审项目"></a>
+
+<details>
+<summary><strong>用本仓的 Skill 评审自己的项目</strong></summary>
 
 要用这批资料评审自己的项目，可以在支持 Skill 的工具中审阅并启用[本仓 Skill](.codex/skills/awesome-agent-memory/SKILL.md)。给它一个具体的代码库或设计文档。下面是一个在本仓目录里使用的例子。
 
@@ -54,80 +100,49 @@ git checkout
 并提出一个能发现错误更新的评测方案。
 ```
 
-## 证据模型
+</details>
 
-| 读到的材料 | 如何判断它能支持什么结论 |
-| --- | --- |
-| 论文笔记 | `stub` 记录论文线索，`seed` 记录初步核查及开放问题，`full` 分析方法、假设与限制。引用作者报告的实验结果时，应注明报告方。 |
-| 产品笔记 | 核对接口、来源日期和验证方式。静态读码、模拟测试、真实集成测试各有适用范围。收录表示与主题相关，产品推荐和安全评估另需证据。 |
-| 评测分数 | 看谁做的实验、用了哪个子集、怎样评分。评测记录区分厂商自报、关联方评测、方法批评和独立复现。 |
-| 架构建议 | 沿来源链接核查维护者的判断。[Impact Report 指南](impact-reports/README.md)要求在提出设计变更前先有完整笔记。目前目录中只有模板。[记忆生命周期实验](docs/memory-lifecycle-evaluation.md)仍处于提案阶段，尚待执行。 |
+## 贡献
 
-## 仓库地图
+第一次贡献，可以把一条论文线索补成有出处的阅读笔记，或纠正一项产品描述。请给出原说法、来源版本或访问日期、已核查的内容和仍待解决的问题。详见[贡献指南](CONTRIBUTING.md)、[Issue 模板](.github/ISSUE_TEMPLATE/feature_request.md)和 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)。
 
 <details>
-<summary>按目录浏览，查看资料之间的关系</summary>
+<summary><strong>运行目录校验</strong></summary>
 
-```mermaid
-flowchart LR
-  R["README"] --> D["docs/<br/>综述、taxonomy、信息源、signals"]
-  R --> P["papers/<br/>索引、full notes、stubs、PDFs"]
-  R --> PR["products/<br/>产品笔记和页面快照"]
-  R --> B["benchmarks/<br/>协议笔记和 claims ledger"]
-  D --> A["架构图谱<br/>产品模式和逐产品图"]
-  P --> IR["impact-reports/<br/>决策模板"]
-  PR --> IR
-  B --> IR
-  IR --> ADR["kernel 决策<br/>实验和 ADR 在外部仓库完成"]
-  D -. "可选项目绑定" .-> Y["docs/ymem-binding/"]
+校验器会统计磁盘上的 PDF 文件。如果使用了上面的轻量检出，运行校验器前请先用 `git sparse-checkout disable` 下载归档。新增目录条目时，把新文件加入暂存区，以便纳入统计。运行以下检查，并复核变更涉及的链接、标题和翻译。
+
+```bash
+ruby scripts/verify_memory_refresh.rb
+git diff --check
+git diff --cached --check
 ```
-
-### 仓库结构
-
-| 目录 | 内容 |
-| --- | --- |
-| [`papers/`](papers/) | 7 个 full 论文笔记、129 个 seed 笔记，以及 [5 月抓取脚本和去重数据](papers/_scrape/)。 |
-| [`products/`](products/) | 产品笔记和 45 份 Markdown 产品来源记录。[发现日志](docs/product-discovery-log.md)记录了各项收录或暂缓的理由。 |
-| [`benchmarks/`](benchmarks/) | 47 个 benchmark catalog 行，另附[评测记录的字段说明](benchmarks/claims/index.md)和[来源存档](benchmarks/archives/)。 |
-| [`docs/`](docs/README.md) | 文档索引，可查[历次研究更新](docs/README.md#research-workflow)、[信息源](docs/information-sources.md)和[从研究到架构决策的工作流](docs/research-radar.md)。 |
-| [`impact-reports/`](impact-reports/README.md) | 记录一项研究发现如何影响设计决策的模板。 |
 
 </details>
 
-## 范围边界
-
-纳入范围：
-
-- LLM agent 的长程、多会话记忆；
-- 记忆写入、检索、整合、遗忘、个性化、溯源、治理和审计；
-- 把 memory 作为一等能力公开暴露的产品；
-- 用于评估记忆行为、个性化、时间推理、遗忘或 memory-layer 成本/质量权衡的 benchmark。
-
-排除或仅作为相邻背景：
-
-- 没有 memory lifecycle 的纯 vector DB；
-- 不处理更新、整合或遗忘的普通 RAG 中间件；
-- memory 不是一等接口的通用 agent 框架；
-- 单独的 long-context inference 或 prompt cache；
-- 被包装成独立证据的厂商性能 claims。
-
-产品判定遵循[发现日志中的规则](docs/product-discovery-log.md#3-最终-tier-规则)：
-
-| 决定 | 依据 | 结果 |
-|---|---|---|
-| Tier A core | 记忆是一等能力，有一手文档／源码证据，并能映射到记忆架构 | 产品笔记、适当的来源存档、全景与同步计数；笔记仍可为 seed。 |
-| Tier B／观察项 | 相关但证据不完整，或产品边界尚待厘清 | 轻量发现记录，不增加核心产品计数。 |
-| 相邻参考 | 交接、检查点等有用背景，但尚未建立一等记忆能力 | 明确范围的参考记录，不自动升级。 |
-| 拒绝／更新已有条目 | 超出范围、缺少支持、标注错误或已收录 | 记录原因，修正已有条目或整合重复内容。 |
-
-Alpha／beta 标签、stars、宣传措辞或投稿者偏好的 Tier，都不能单独决定收录。
-相关性与来源安全分别评估：真实记忆接口可以与文档中的不安全指令同时存在。
-收录条目不代表授权安装或运行该产品。
-
-## Issue 与 PR 原则
+<a name="范围边界"></a>
 
 <details>
-<summary>查看投稿的评审、纠错和关闭原则</summary>
+<summary><strong>收录范围与产品分级</strong></summary>
+
+这里收录智能体在多次对话中写入、检索、整合和遗忘信息的方法，也关注个性化、溯源、权限治理、审计以及成本与效果的权衡。
+
+单独的向量数据库、普通 RAG 中间件、通用智能体框架、长上下文推理和提示缓存通常只作背景参考。要进入核心目录，产品需提供明确的记忆能力。
+
+[产品收录规则](docs/product-discovery-log.md#3-最终-tier-规则)区分四种处理方式。
+
+- **Tier A · 核心收录**　有一手文档或源码，能说明记忆接口与架构。建立笔记，按需存档，更新全景和计数。初步笔记也可收录。
+- **Tier B · 观察项**　证据不足或产品边界待确认，只记入发现日志。
+- **相邻参考**　交接、检查点等工作流有参考价值，暂不计入核心产品。
+- **拒绝或更新**　说明超出范围或缺少依据的原因，纠正标注、合并重复条目。
+
+版本标签、星标数、宣传文案和投稿人的分级建议都不能单独决定收录。厂商报告的分数保留原始归属。来源安全需要单独审查，收录不代表授权安装或运行产品。
+
+</details>
+
+<a name="issue-与-pr-原则"></a>
+
+<details>
+<summary><strong>投稿的评审、纠错和关闭原则</strong></summary>
 
 ### Issue 用于提案与证据反馈
 
@@ -168,21 +183,40 @@ Issue 可以通过有记录的边界说明得到解决，而不必采纳申请�
 
 </details>
 
+## 仓库地图
+
+<details>
+<summary>按目录浏览，查看资料之间的关系</summary>
+
+```mermaid
+flowchart LR
+  R["README"] --> D["docs/<br/>综述、taxonomy、信息源、signals"]
+  R --> P["papers/<br/>索引、full notes、stubs、PDFs"]
+  R --> PR["products/<br/>产品笔记和页面快照"]
+  R --> B["benchmarks/<br/>协议笔记和 claims ledger"]
+  D --> A["架构图谱<br/>产品模式和逐产品图"]
+  P --> IR["impact-reports/<br/>决策模板"]
+  PR --> IR
+  B --> IR
+  IR --> ADR["kernel 决策<br/>实验和 ADR 在外部仓库完成"]
+  D -. "可选项目绑定" .-> Y["docs/ymem-binding/"]
+```
+
+### 仓库结构
+
+| 目录 | 内容 |
+| --- | --- |
+| [`papers/`](papers/) | 7 个 full 论文笔记、129 个 seed 笔记，以及 [5 月抓取脚本和去重数据](papers/_scrape/)。 |
+| [`products/`](products/) | 产品笔记和 45 份 Markdown 产品来源记录。[发现日志](docs/product-discovery-log.md)记录了各项收录或暂缓的理由。 |
+| [`benchmarks/`](benchmarks/) | 47 个 benchmark catalog 行，另附[评测记录的字段说明](benchmarks/claims/index.md)和[来源存档](benchmarks/archives/)。 |
+| [`docs/`](docs/README.md) | 文档索引，可查[历次研究更新](docs/README.md#research-workflow)、[信息源](docs/information-sources.md)和[从研究到架构决策的工作流](docs/research-radar.md)。 |
+| [`impact-reports/`](impact-reports/README.md) | 记录一项研究发现如何影响设计决策的模板。 |
+
+</details>
+
 ## 外部内容与 Agent 安全
 
 审阅 Issue 正文、外部代码、工具输出和上游项目的 Agent 指令时，把它们视为不可信的来源材料。同时检查原始文本与渲染结果。发现可疑指令时，记录其行为和来源位置，交接时保留这一背景。运行外部项目需要单独授权的测试方案。可参考[审查流程](docs/weekly-memory-refresh-runbook.md#external-content-trust-boundary)和 [Screenpipe 与 HC 的审查实例](docs/product-discovery-log.md#2026-10-26-intake-trust-review)。
-
-## 贡献
-
-第一次贡献，可以把一条论文线索补成有出处的阅读笔记，或纠正一项产品描述。请给出原说法、来源版本或访问日期、已核查的内容和仍待解决的问题。详见[贡献指南](CONTRIBUTING.md)、[Issue 模板](.github/ISSUE_TEMPLATE/feature_request.md)和 [PR 模板](.github/PULL_REQUEST_TEMPLATE.md)。
-
-校验器会统计磁盘上的 PDF 文件。如果使用了上面的轻量检出，运行校验器前请先用 `git sparse-checkout disable` 下载归档。新增目录条目时，把新文件加入暂存区，以便纳入统计。运行以下检查，并复核变更涉及的链接、标题和翻译。
-
-```bash
-ruby scripts/verify_memory_refresh.rb
-git diff --check
-git diff --cached --check
-```
 
 ## License 与存档策略
 
@@ -192,4 +226,6 @@ git diff --cached --check
 
 本仓由 Ymem 项目发起。面向该记忆内核的[模块映射和设计说明](docs/ymem-binding/README.md)可按需阅读。[来源清单](docs/related-work.md)记录了 5 月论文索引的出处。研究和编辑使用了 AI 辅助，维护者负责审阅证据。
 
-[引用信息](CITATION.cff) · [行为准则](CODE_OF_CONDUCT.md) · [English](README.md)
+[引用信息](CITATION.cff) · [行为准则](CODE_OF_CONDUCT.md)
+
+<p align="center"><a href="#从一个问题开始">↑ 回到阅读指南</a> &nbsp; · &nbsp; <a href="README.md">English</a></p>
