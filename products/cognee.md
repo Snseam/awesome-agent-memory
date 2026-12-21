@@ -13,7 +13,7 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: full
-last_revised: 2026-11-30
+last_revised: 2026-12-21
 archive: archives/cognee-overview.md
 ---
 
@@ -97,3 +97,11 @@ OSS 部分在 GitHub(`topoteretes/cognee`,约 17.1k stars at fetch time),
 ## 2026-11-26 · v1.6.11
 
 维护方记录 Granola 摄取、新的默认本地嵌入模型与 BROAD 检索从 async event loop 移出。（product_behavior）[发布记录](https://github.com/topoteretes/cognee/releases/tag/v1.6.11)
+
+## 2026-12-16 · v1.6.14
+
+The official release adds MCP session tools intended for Claude Code memory
+loops, stores only lessons that pass a quality gate, and records release-test
+integration around LoCoMo/BEAM. It also fixes empty-graph recall, session-owner
+checks and provenance/ledger paths. These are vendor-affiliated release
+behaviors; no independent benchmark conclusion follows. [Release](https://github.com/topoteretes/cognee/releases/tag/v1.6.14)

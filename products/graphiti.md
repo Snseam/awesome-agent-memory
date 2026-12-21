@@ -12,7 +12,7 @@ memory_modules:
   - parser-chunker
   - memorydiff-generator
 status: full
-last_revised: 2026-11-30
+last_revised: 2026-12-21
 archive: archives/graphiti-overview.md
 ---
 
@@ -151,3 +151,11 @@ Sources: [v0.31.2 release](https://github.com/getzep/graphiti/releases/tag/v0.31
 ## 2026-11-24 · v0.32.1
 
 替代 v0.32.0 的发布记录列出 UUID 操作的 group 检查、同一图的并发摄取及移除 Kuzu driver。维护方称 v0.32.1 本身没有功能代码变化。（product_behavior）[发布记录](https://github.com/getzep/graphiti/releases/tag/v0.32.1)
+
+## 2026-12-17 · v1.0.1
+
+The official release marks the 1.0 API as stable, requires Python 3.11+, and
+introduces a breaking migration: non-empty `group_id`, dedicated node/edge
+namespaces and one search API. It also documents record updates, edge operations
+and MCP/REST 1.0 transports. These are maintainer-reported release behaviors,
+not independent quality or performance evidence. [Release](https://github.com/getzep/graphiti/releases/tag/v1.0.1)

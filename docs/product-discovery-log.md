@@ -456,3 +456,12 @@ On November 22 all four issues had zero comments. The review covered raw issue t
 | 2026-11-30 | [Zep changelog](https://help.getzep.com/v4/changelog/2026/11/30) · [笔记](../products/zep.md) | update-existing：Enterprise typed policies 与 v4 SDK 4.2.0 字段；不是所有套餐或 Graphiti OSS |
 
 均为 vendor-affiliated `product_behavior`，没有独立性能或安全验证。Salesforce、UiPath、LangSmith Managed Agents 与 cocomem 留 watchlist，Graphiti RC / Copilot Studio 留 primary-source 待核；边界与链接见[本轮雷达](memory-radar-2026-12-14.md#观察排除与来源矛盾)。原始 HTML / 防注入与访问限制见[审核范围](memory-radar-2026-12-14.md#外部内容与防注入检查)。
+
+
+## 2026-12-21 weekly radar delta
+
+- [Graphiti v1.0.1](https://github.com/getzep/graphiti/releases/tag/v1.0.1) updates the existing note with the stable API migration, group-id requirement, namespace/search changes and MCP/REST 1.0 transports.
+- [Cognee v1.6.14](https://github.com/topoteretes/cognee/releases/tag/v1.6.14) updates the existing note with MCP session tools, quality-gated lesson storage, release-test integration and provenance/session fixes.
+- [agentmemory v0.9.39](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) updates the existing note with import previews, Skills transports, replay/session/graph viewers and queue/scoping fixes.
+
+All three are vendor/maintainer-affiliated product behavior evidence; no independent performance claim is promoted.

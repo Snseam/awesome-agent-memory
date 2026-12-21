@@ -11,7 +11,7 @@ memory_modules:
   - retriever-reranker
   - policy-privacy
 status: seed
-last_revised: 2026-11-16
+last_revised: 2026-12-21
 archive: archives/agentmemory-overview.md
 ---
 
@@ -73,3 +73,12 @@ The official `v0.9.33` release notes dated 2026-11-09 describe changes around
 memory provenance, redaction, pagination, consolidation, hooks, and large-state
 handling. These are release-level product behavior signals; they do not prove
 retrieval quality, durability, or independent benchmark performance.
+
+## 2026-12-20 · v0.9.39
+
+The official changelog and release add import previews for notes, memory exports,
+conversation files and checkpoints; Skills over stdio/Streamable HTTP; replay,
+session and graph viewers; and fixes for queue recovery, extraction caching,
+embedding-dimension fallback and project/agent scoping. v0.9.38 and v0.9.37
+provide dated preceding release evidence. These are maintainer-reported product
+behaviors, not independent performance evidence. [v0.9.39 release](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) · [changelog](https://www.agent-memory.dev/changelog)

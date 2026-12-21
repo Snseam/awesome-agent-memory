@@ -1357,3 +1357,76 @@ events:
     comparability_notes: "Project-page code and dataset links were observed but their contents, licenses and executable controls were not audited."
     evidence_refs: ["benchmarks/dc-bench.md", "https://arxiv.org/abs/2612.01503"]
     extract_confidence: "medium"
+
+  - event_id: "uproot-origin-2026"
+    benchmark_id: "uproot"
+    source_kind: "paper"
+    source_id: "benchmarks/uproot.md"
+    source_date: "2026-12-14"
+    actor: "Uproot authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "Black-box forgetting audit searches for alternate re-derivation routes across live servers and graph backends."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "Exact route coverage and backend controls require full protocol review."
+    evidence_refs: ["benchmarks/uproot.md", "https://arxiv.org/abs/2612.21492"]
+    extract_confidence: "medium"
+  - event_id: "mymom-not-your-mom-origin-2026"
+    benchmark_id: "mymom-not-your-mom"
+    source_kind: "paper"
+    source_id: "benchmarks/mymom-not-your-mom.md"
+    source_date: "2026-12-16"
+    actor: "My Mom Is Not Your Mom authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "120 paired two-speaker histories test false merges of context-dependent references."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "Wording-change confound and two open audits remain; no product ranking entered."
+    evidence_refs: ["benchmarks/mymom-not-your-mom.md", "https://arxiv.org/abs/2612.25673"]
+    extract_confidence: "medium"
+  - event_id: "losing-track-of-sources-origin-2026"
+    benchmark_id: "losing-track-of-sources"
+    source_kind: "paper"
+    source_id: "benchmarks/losing-track-of-sources.md"
+    source_date: "2026-12-17"
+    actor: "Losing Track of Sources authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "40 source-revocation cases separate over-retention, over-redaction and support-set behavior."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "Affiliated evaluation; exact harness and artifacts remain unaudited."
+    evidence_refs: ["benchmarks/losing-track-of-sources.md", "https://arxiv.org/abs/2612.28144"]
+    extract_confidence: "medium"
+  - event_id: "langstate-origin-2026"
+    benchmark_id: "langstate"
+    source_kind: "paper"
+    source_id: "benchmarks/langstate.md"
+    source_date: "2026-12-14"
+    actor: "LangState authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "48 held-out English, Hindi and Spanish episodes test retention after corrections."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "Cases/scorer and licenses were not audited."
+    evidence_refs: ["benchmarks/langstate.md", "https://arxiv.org/abs/2612.21429"]
+    extract_confidence: "medium"

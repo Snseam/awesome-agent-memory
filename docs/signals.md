@@ -19,6 +19,7 @@ Radar 动作 enum:`stub` `seed-note` `deep-note` `impact-report` `archive-only`
 ## 2026 Q4
 
 | 日期 | 来源 | 类型 | 一句话 | Radar 动作 |
+| 2026-12-21 | [每周雷达](memory-radar-2026-12-21.md) | paper / product / benchmark | 五篇 primary seed、四项 origin-only 协议与 Graphiti、Cognee、agentmemory 的发布行为更新；GitHub-only 评测仍留 watchlist | `seed-note` / `deep-note` |
 |---|---|---|---|---|
 | 2026-12-14（复核；原始日期见雷达） | [每周雷达](memory-radar-2026-12-14.md) | paper | 五篇 seed 与 DejaVuBench / DC-Bench 两项 origin-only 协议 | `seed-note` |
 | 2026-12-14（复核；事件为 11-30 至 12-09） | [官方产品来源](product-discovery-log.md#2026-12-14-官方来源复核) | release | Google、Mem0 Platform、Oracle、Zep 的权限、检索和提取行为 | `deep-note` 更新 |

@@ -327,3 +327,12 @@ Hy-Memory / MIRIX。
 - 2026-11-24 · [Hindsight](../products/hindsight.md) v1.3.0。维护方称重提取保留事实最初的 retain 日期，MCP 客户端初始化时收到各 bank 的说明。 [发布记录](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)
 - 2026-11-25 · [EverOS](../products/everos.md) v1.8.0。对已接收的记忆写入默认保存原始输入日志，维护方记录默认保留 30 天，并说明会话删除与 scope purge。 [发布记录](https://github.com/EverMind-AI/EverOS/releases/tag/v1.8.0)
 - 2026-11-26 · [Cognee](../products/cognee.md) v1.6.11。维护方记录 Granola 摄取、新的默认本地嵌入模型与 BROAD 检索从 async event loop 移出。 [发布记录](https://github.com/topoteretes/cognee/releases/tag/v1.6.11)
+
+
+## 2026-12-21 weekly radar delta
+
+- [Graphiti v1.0.1](https://github.com/getzep/graphiti/releases/tag/v1.0.1) updates the existing note with the stable API migration, group-id requirement, namespace/search changes and MCP/REST 1.0 transports.
+- [Cognee v1.6.14](https://github.com/topoteretes/cognee/releases/tag/v1.6.14) updates the existing note with MCP session tools, quality-gated lesson storage, release-test integration and provenance/session fixes.
+- [agentmemory v0.9.39](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) updates the existing note with import previews, Skills transports, replay/session/graph viewers and queue/scoping fixes.
+
+All three are vendor/maintainer-affiliated product behavior evidence; no independent performance claim is promoted.
