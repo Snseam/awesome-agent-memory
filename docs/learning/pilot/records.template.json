@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "study": {
+    "study_id": null,
+    "status": "not_run",
+    "target_audience": "basic_python_no_agent_memory",
+    "repo_revision": null,
+    "materials_version": null,
+    "planned_participants": null,
+    "planned_start_date": null,
+    "delayed_target_days": 7,
+    "delayed_window_days": [5, 9],
+    "independent_allowed_tools": ["task_sheet", "blank_notes", "python_standard_library"],
+    "second_scoring_status": "not_run",
+    "plan_artifact": null
+  },
+  "participants": [],
+  "sessions": [],
+  "attempts": [],
+  "issues": [],
+  "protocol_deviations": []
+}

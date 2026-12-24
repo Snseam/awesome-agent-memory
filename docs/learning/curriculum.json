@@ -1,0 +1,207 @@
+{
+  "schema_version": 1,
+  "title": "Agent Memory 从入门到研究",
+  "audience": "basic Python; new to agent memory",
+  "language": "zh-CN",
+  "english_coverage": "orientation_only",
+  "python_minimum": "3.10",
+  "run_mode": "synthetic_mechanism",
+  "learner_validation": "not_run",
+  "real_model_evaluation": "not_run",
+  "concept_registry": "../../evidence/concepts.json",
+  "lessons": [
+    {
+      "id": "00",
+      "path": "00-setup.md",
+      "prerequisites": [],
+      "concepts": [
+        "memory-boundary"
+      ],
+      "optional": false,
+      "lab": null
+    },
+    {
+      "id": "01",
+      "path": "01-boundaries.md",
+      "prerequisites": [
+        "00"
+      ],
+      "concepts": [
+        "memory-boundary",
+        "taxonomy-axes"
+      ],
+      "optional": false,
+      "lab": "01"
+    },
+    {
+      "id": "02",
+      "path": "02-data-and-time.md",
+      "prerequisites": [
+        "01"
+      ],
+      "concepts": [
+        "provenance",
+        "temporal-validity",
+        "evaluation"
+      ],
+      "optional": false,
+      "lab": "02"
+    },
+    {
+      "id": "03",
+      "path": "03-persistence.md",
+      "prerequisites": [
+        "02"
+      ],
+      "concepts": [
+        "provenance",
+        "isolation"
+      ],
+      "optional": false,
+      "lab": "03"
+    },
+    {
+      "id": "04",
+      "path": "04-write-policy.md",
+      "prerequisites": [
+        "03"
+      ],
+      "concepts": [
+        "write-selection"
+      ],
+      "optional": false,
+      "lab": "04"
+    },
+    {
+      "id": "05",
+      "path": "05-retrieval.md",
+      "prerequisites": [
+        "04"
+      ],
+      "concepts": [
+        "retrieval",
+        "temporal-validity"
+      ],
+      "optional": false,
+      "lab": "05"
+    },
+    {
+      "id": "06",
+      "path": "06-context-budget.md",
+      "prerequisites": [
+        "05"
+      ],
+      "concepts": [
+        "context-budget"
+      ],
+      "optional": false,
+      "lab": "06"
+    },
+    {
+      "id": "07",
+      "path": "07-updates-and-forgetting.md",
+      "prerequisites": [
+        "06"
+      ],
+      "concepts": [
+        "conflict-update",
+        "forgetting",
+        "temporal-validity"
+      ],
+      "optional": false,
+      "lab": "07"
+    },
+    {
+      "id": "08",
+      "path": "08-consolidation.md",
+      "prerequisites": [
+        "07"
+      ],
+      "concepts": [
+        "consolidation",
+        "provenance"
+      ],
+      "optional": false,
+      "lab": "08"
+    },
+    {
+      "id": "09",
+      "path": "09-structure.md",
+      "prerequisites": [
+        "08"
+      ],
+      "concepts": [
+        "graph-structure"
+      ],
+      "optional": false,
+      "lab": "09"
+    },
+    {
+      "id": "10",
+      "path": "10-evaluation.md",
+      "prerequisites": [
+        "09"
+      ],
+      "concepts": [
+        "evaluation",
+        "context-budget"
+      ],
+      "optional": false,
+      "lab": "10"
+    },
+    {
+      "id": "11",
+      "path": "11-governance.md",
+      "prerequisites": [
+        "10"
+      ],
+      "concepts": [
+        "isolation",
+        "provenance",
+        "forgetting"
+      ],
+      "optional": false,
+      "lab": "11"
+    },
+    {
+      "id": "12",
+      "path": "12-capstone.md",
+      "prerequisites": [
+        "11"
+      ],
+      "concepts": [
+        "evaluation",
+        "conflict-update",
+        "isolation"
+      ],
+      "optional": false,
+      "lab": "12"
+    },
+    {
+      "id": "13",
+      "path": "13-representation-track.md",
+      "prerequisites": [
+        "12"
+      ],
+      "concepts": [
+        "memory-boundary",
+        "taxonomy-axes"
+      ],
+      "optional": true,
+      "lab": "13"
+    },
+    {
+      "id": "14",
+      "path": "14-research-track.md",
+      "prerequisites": [
+        "12"
+      ],
+      "concepts": [
+        "evaluation",
+        "provenance"
+      ],
+      "optional": true,
+      "lab": "14"
+    }
+  ]
+}

@@ -5,10 +5,9 @@ source: arXiv:2410.10813
 date: 2024-10
 domain: eval
 core_claim: |
-  现有聊天助手在长程多 session 对话中,5 类核心 memory 能力(IE / MR / KU /
-  TR / ABS)上的表现远未达生产标准;500 个人工标注 QA 提供首个面向 chat
-  assistant 的统一长程评测。
-evidence_level: strong
+  以500个经人工筛改的问题评价五类长期记忆能力，并分析 indexing /
+  retrieval / reading 的设计选择；结果属于作者在指定协议下的报告。
+evidence_level: author_report
 code_available: yes (https://github.com/xiaowu0162/LongMemEval)
 license: MIT (check)
 local_pdf: pdfs/longmemeval.pdf
@@ -17,22 +16,22 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: full
-last_revised: 2026-05-19
+last_revised: 2026-12-25
 ---
 
 # LongMemEval(arXiv 2410.10813,ICLR 2025)
 
+本轮按 [v2 原文](https://arxiv.org/html/2410.10813v2) §3.2–3.4、§4–5 与附录 E.4 做选段复核。`full` 是笔记成熟度，不表示独立复现。撤回旧版未定位的人类差距、误差范围与未确认子集名称。
+
 ## 问题陈述
 
-Di Wu / Hongwei Wang / Wenhao Yu / Yunsheng Zhang / Kai-Wei Chang / Dong Yu
+Di Wu / Hongwei Wang / Wenhao Yu / Yuwei Zhang / Kai-Wei Chang / Dong Yu
 (UCLA + Tencent AI Lab Seattle + UCSD)2024 年 10 月、ICLR 2025 接收。PDF 第
-1 章把问题定义为:LLM-based chat assistant 在跨 session、跨月的对话中频繁忘
-事、误更新、误临时编造,但现有 benchmark 几乎都聚焦于"单 session 长文档检
-索",对真正的"chat memory"几乎没有评测。
+1 章指出已有长对话历史评测，但其交互真实性与能力覆盖仍有限；本文针对跨会话信息提取、推理、更新、时间与拒答构建评测。不能将这一动机写成此前几乎没有 chat memory 评测。
 
 ## 核心 claim
 
-提出 LongMemEval,500 个人工标注 QA,沿两个轴正交:
+500个问题经过人工筛改，对话构建结合模型生成与人工编辑。能力与题型见 v2 §3.2：
 
 - **5 core memory abilities**:
   - **IE — Information Extraction**:从对话中抽取并保留事实。
@@ -41,16 +40,16 @@ Di Wu / Hongwei Wang / Wenhao Yu / Yunsheng Zhang / Kai-Wei Chang / Dong Yu
   - **TR — Temporal Reasoning**:跨时间窗推理("两个月前我说过…")。
   - **ABS — Abstention**:在没有证据时拒绝回答,而非编造。
 - **7 question types**:single-session-user / single-session-assistant /
-  single-session-preference / two-session / knowledge-update /
-  temporal-reasoning / abstention(详见 PDF Table 2)。
+  single-session-preference / multi-session / knowledge-update /
+  temporal-reasoning / abstention（v2 §3.2；Figure 1）。
 
 并给出两个 context scale:
-- LongMemEval_S — 单条 session,~115k tokens。
-- LongMemEval_M — 500 sessions / 月级,~1.5M tokens。
+- LongMemEval_S — 每题约115k tokens的多session历史（v2 §3.4：约50个sessions）。
+- LongMemEval_M — 每题500个sessions,~1.5M tokens。
 
 ## 方法 / 框架
 
-PDF §3 提出 3-stage memory framework × 4 control point,把"对话助手如何记
+PDF §4 提出 3-stage memory framework × 4 control point,把"对话助手如何记
 忆"拆成可单独评测的子模块:
 
 - 3 stages:**indexing → retrieval → reading**。
@@ -58,61 +57,42 @@ PDF §3 提出 3-stage memory framework × 4 control point,把"对话助手如�
   query(检索时怎么 reformulate) / reading(怎么把检索到的 chunk 喂给生成
   模型)**。
 
-§4 给出 baseline:在 GPT-4o / Claude / open-source 上跑全 context、RAG
-(BM25 / dense)、agent-style memory 等组合。结论是:即使最强配置,在 KU 与
-TR 两类上仍显著落后于人类(差距 20+ 点),其中 ABS 几乎全员 50% 以下。
+§3.4 的长上下文对照是完整历史与仅提供证据会话的 oracle，不是人类成绩。§5 的结果受模型、值粒度与查询处理条件影响，不能扩大为所有记忆系统的结论。
 
 ## 评估 / benchmark
 
 本文即为 benchmark 的提出方;评测协议:
 
-- 人工标注 ground truth + LLM-as-Judge(用 GPT-4 turbo)。
+- 人工标注 ground truth + LLM-as-Judge（v2 §3.3：gpt-4o-2024-08-06）。
 - 按能力分层报告,而非单一 overall。
-- 给出 stratified subset 以便快速回归(适合 CI)。
+- 本仓教学fixture不是官方子集，也不是官方协议复现。
 
 > Benchmark record: [`../benchmarks/longmemeval.md`](../benchmarks/longmemeval.md);
 > usage ledger: [`../benchmarks/claims/claims.yaml`](../benchmarks/claims/claims.yaml)。
 
-但 ConvoMem(papers/convomem.md)在 2025 年 11 月发文挑战 LongMemEval 的统计
-学有效性:Preferences 类别只有 30 题,误差棒接近 ±18%;且 filler conversations
-来自其他 benchmark,可能引入风格泄漏。`evaluator-benchmark` 在采用
-LongMemEval 时应同时叠加 ConvoMem 的更大样本评测以互证。
+其他论文的批评应回到原始协议，并保留批评者身份；相关使用事件见台账。本轮未复核 ConvoMem 全文，不沿用旧笔记的具体误差范围，也不将其写成已确认的效度结论。
 
 ## 决策相关性 / Decision relevance
 
 - **直接驱动 `evaluator-benchmark` 模块的 v0**:5 类能力 × 7 题型构成 kernel
   回归套件的最小子集。
-- **KU 与 ABS** 两类对 `dream-consolidator` 与 retrieve 时的 confidence 阈值
-  直接施压:KU 测试要求 supersede 语义实现得对,ABS 测试要求 retrieval 在低
-  evidence 下返回空。
-- **TR**(temporal reasoning)反推 `MemoryRecord` 必须显式保留 `valid_from /
-  valid_to` 字段;光靠 created_at 不够。
+- **KU 与 ABS** 分别要求核对知识更新与答案级拒答（v2 §3.2）。检索阈值或返回空集是实现选项；ABS 并不要求检索结果为空，而要求缺少回答依据时不编造。
+- **TR** 提醒实现者声明事实、记录与查询的时间语义；`valid_from / valid_to` 是工程选择，不是论文强制的字段协议。
 - **3-stage × 4 control point 框架**与 kernel 内部 read 路径设计高度同构,
   `retriever-reranker` 输出 schema 应给 host 暴露 value / key / query 三个
   维度的元信息。
 
 ## 优劣 / 注意事项
 
-优势:
-- 是首个把 chat-assistant memory 拆到"能力 × 题型"两维的 benchmark,概念
-  分类清晰,对 memory kernel 的 schema 设计有立即指导价值。
-- 提供两个 context scale(115k / 1.5M),既能测短期 reasoning 也能测长期
-  scaling。
-- 论文经 ICLR 2025 同行评审,结论可信度高。
-
-注意事项 / fabrication 风险:
-- **统计学有效性问题**:正如 ConvoMem 所批评,500 题分到 7 类后,每类样本量
-  在 30–150 之间,某些 sub-group 接近 ±40% 误差。回归时不应过度信任单
-  类小数差异。
-- LLM-as-Judge 评分有偏差,尤其在 KU / TR 类;PDF §4.3 也承认这点。实
-  现 evaluator 时应保留人工抽检通道。
-- benchmark 数据可能已被部分商用模型训练时见过(2025 年发布,2026 已经一年),
-  评测时应监控对照组 vs LongMemEval-fresh 子集的差异。
+优势与使用边界：
+- 能力、题型与系统阶段提供可检查的组织方式；同行评审不等于新任务上的有效性。
+- S 与 M 规模不同，不能省略设置就比较成绩。
+- 检索命中与答案正确分开评价，并记录模型、提示、预算和评分器版本。
+- 子组不确定性、评分器偏差与污染都需检查；本笔记不为未运行的分析填写误差范围，不宣称已验证污染。
 
 ## 待跟进
 
-- 与 ConvoMem(2511.10523)做能力维度的并集对比表;ConvoMem 的 6 类能力 +
-  multi-message 维度能补 LongMemEval 在 multi-evidence 上的不足。
+- 回源比较 ConvoMem 的任务、数据、模型和评价单位，不从总分直接推导互补性。
 - LongMemEval_M 的 1.5M token 子集对 host 侧 long-context model 的 latency /
   cost profile 影响,需在 host app 集成时实测。
 - 中文 / 多语种扩展:host 侧的 zh-CN 场景需自行构造 LongMemEval-zh

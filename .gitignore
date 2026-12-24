@@ -8,3 +8,7 @@ dist/
 build/
 .cache/
 coverage/
+__pycache__/
+*.py[cod]
+.venv/
+memorylab-output/

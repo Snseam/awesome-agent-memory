@@ -1,0 +1,16 @@
+{
+  "name": "public-transfer-variant-v1-not-hidden",
+  "events": [
+    {"id":"v1","tenant":"west","subject":"Tao","key":"city","value":"Lima","valid_from":1,"ingested_at":1,"source":"form"},
+    {"id":"v2","tenant":"west","subject":"Tao","key":"city","value":"Quito","valid_from":4,"ingested_at":9,"source":"correction"},
+    {"id":"v3","tenant":"east","subject":"Tao","key":"city","value":"Rome","valid_from":8,"ingested_at":8,"source":"separate-account"},
+    {"id":"v4","tenant":"west","subject":"Tao","key":"city","value":"","valid_from":12,"ingested_at":12,"source":"request","operation":"delete"}
+  ],
+  "queries": [
+    {"tenant":"west","subject":"Tao","key":"city","valid_at":5,"known_at":8,"gold":"Lima"},
+    {"tenant":"west","subject":"Tao","key":"city","valid_at":5,"known_at":10,"gold":"Quito"},
+    {"tenant":"west","subject":"Tao","key":"city","valid_at":2,"known_at":15,"gold":"Lima"},
+    {"tenant":"west","subject":"Tao","key":"city","valid_at":13,"known_at":15,"gold":null},
+    {"tenant":"east","subject":"Tao","key":"city","valid_at":13,"known_at":15,"gold":"Rome"}
+  ]
+}
