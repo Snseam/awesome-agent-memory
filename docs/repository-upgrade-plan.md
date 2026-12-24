@@ -76,6 +76,8 @@ flowchart TD
 
 本轮已完成第一阶段的内容、代码与本地验证。后续按实际证据记录；教材写齐和技术检查通过，不等于教学效果已获验证。
 
+后续交付、缺失证据与放行条件见[后续建设清单](next-steps.md)。试学材料就绪、CI 通过和证据查询可用各有明确范围，不能替代实际学习者与模型实验。
+
 ## 参考与延伸
 
 课程借鉴 Microsoft、Hugging Face、Datawhale、D2L、FSDL、Missing Semester 的组织方法，见 [教学参考](learning/references.md)。研究借鉴 [PRISMA-ScR](https://www.prisma-statement.org/scoping) 的透明报告和 [ORKG](https://academy.orkg.org/courses/comparison-course.html) 的按问题比较，详见 [研究方法](research-atlas/methodology.md)。报告清单不是质量认证。

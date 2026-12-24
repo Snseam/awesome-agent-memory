@@ -28,6 +28,8 @@
 - **[研究地图](docs/research-atlas/README.md)**：沿问题、原文证据和主张关系阅读，查看争议、假说与尚未执行的检验。
 - **[建设方案](docs/repository-upgrade-plan.md)**：课程、文献综合与机器可读证据共享概念，并通过交叉审阅维护。
 
+[后续建设清单](docs/next-steps.md)列出试学、真实模型实验、文献覆盖与发布形式的剩余工作及验收条件。
+
 教程实验使用标准库和合成数据，无需 API key。[验证记录](docs/learning/verification.md)区分代码运行、真实模型评测和学员试学。
 
 ## 按兴趣浏览

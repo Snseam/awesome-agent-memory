@@ -31,6 +31,7 @@ decide what to read before opening the paper index or the product notes.
 | [Learning path](learning/README.md) | Setup, 12 core and 2 advanced chapters, exercises and verification boundaries. |
 | [Research atlas](research-atlas/README.md) | Questions, source-grounded claims, relations and a worked synthesis. |
 | [Structured evidence](../evidence/README.md) | Shared concepts and versioned claims for humans and AI. |
+| [Next steps](next-steps.md) | Remaining evidence gaps, learner pilots, model experiments and release gates. |
 | [Repository upgrade plan](repository-upgrade-plan.md) | Architecture, staged delivery and cross-validation gates. |
 | [`agent-memory-survey.md`](agent-memory-survey.md) | Living survey for memory architectures, retrieval, consolidation, forgetting, and evaluation. |
 | [`taxonomy.md`](taxonomy.md) | Cross-walk of external taxonomies and common memory-kernel responsibilities. |

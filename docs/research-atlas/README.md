@@ -9,8 +9,9 @@
 1. [问题地图](problem-map.md)：8个问题和有明确检索边界的证据矩阵。
 2. [方法与维护](methodology.md)：来源选择、版本、主张身份与关系规则。
 3. [陈旧信息、来源与遗忘专题](stale-provenance-forgetting.md)：完整的首个专题，从具体研究证据走向可反驳的实验。
-4. [关系与谱系](relations.md)：小型有类型关系图，查看哪些关系有原文依据、哪些仅是维护者提出的研究动机。
-5. [机器读取说明](../../evidence/README.md)：13个概念ID及JSON约束。
+4. [检索质量与回答质量](retrieval-and-answer-quality.md)：分开召回、上下文组装和读出，设计可比较的逐题实验。
+5. [关系与谱系](relations.md)：小型有类型关系图，查看哪些关系有原文依据、哪些仅是维护者提出的研究动机。
+6. [机器读取说明](../../evidence/README.md)：13个概念ID及JSON约束。
 
 ## 给研究者
 
@@ -23,6 +24,8 @@
 读完专题后，进入[更新与遗忘](../learning/07-updates-and-forgetting.md)、[巩固](../learning/08-consolidation.md)和[评测](../learning/10-evaluation.md)。带着同一张claim card完成练习；[研究路线](../learning/14-research-track.md)要求分开论文协议、教学实验与独立复跑。脚本跑通只能证明该脚本在给定输入下的行为。
 
 ## 给AI助手
+
+可用[证据导航 CLI](../../evidence/README.md)按研究问题、概念、来源或状态筛选，并查看来源变更的复核候选。工具只返回登记关系，不沿图推导新结论。
 
 读取`concepts.json`对齐概念，读取`claims.json`返回可引用的claim IDs、source_refs、scope、limitations、status。对于`curator_hypothesis`用“待验证”；对于`repository_note_only`回到原文核查。回答“哪一种更好”前必须检查任务、模型、预算、数据与指标是否可比。缺字段时报告未知，不把引用数、图距离或笔记成熟度变成答案可信度。
 

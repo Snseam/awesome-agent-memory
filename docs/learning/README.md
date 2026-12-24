@@ -49,8 +49,12 @@ python -m unittest discover -s labs/memorylab/tests -v
 
 参考解通过不等于学员学会。公开 challenge 是迁移练习，不是保密考试。真实学员试学、模型效果和外部复跑分别记录，见 [验证记录](verification.md)。没有运行证据时保留“未执行”，不要用教材示例补造实测。
 
+## 组织试学与维护
+
+组织真实学习者试学时，使用[试学材料包](pilot/README.md)中的任务、评分说明和空白记录。它是验证准备材料，不是已经取得的学习效果。维护者可运行 `python scripts/check_learning_release.py` 检查课程与实验的一致性。
+
 ## 与研究地图联动
 
 从 [问题地图](../research-atlas/problem-map.md) 找争议与缺口，从 [过时事实、来源与遗忘专题](../research-atlas/stale-provenance-forgetting.md) 看证据怎样支持限定结论。[结构化证据](../../evidence/README.md) 与课程共享概念，学生实验先进入待审队列，不自动提高学术证据等级。
 
-完整建设路线见 [仓库升级方案](../repository-upgrade-plan.md)。
+完整建设路线见 [仓库升级方案](../repository-upgrade-plan.md)；待完成事项与验收条件见[后续建设清单](../next-steps.md)。

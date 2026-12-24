@@ -28,6 +28,8 @@ A source-linked collection for researchers and builders working on long-term mem
 - **[Research atlas](docs/research-atlas/README.md)**: explore questions, source-located claims and evidence relations, including hypotheses awaiting tests.
 - **[Development plan](docs/repository-upgrade-plan.md)**: connect literature synthesis, teaching and machine-readable evidence through shared concepts and independent review.
 
+[Next steps and remaining evidence gaps](docs/next-steps.md) include learner pilots, real-model experiments and broader literature coverage.
+
 The labs use the Python standard library and synthetic data; no API key is needed. The [verification record](docs/learning/verification.md) separates executed code from real-model and learner validation.
 
 ## Explore the collection

@@ -15,3 +15,5 @@ Run from the repository root with Python 3.10+. The core uses only the standard 
 Each lesson asks learners to predict, inspect a baseline, change one mechanism, test a new case and explain limits. Passing reference tests is not evidence of learner mastery. See the [rubric](rubric.md) and [verification record](verification.md).
 
 The [research atlas](../research-atlas/README.md) links questions, source-located claims, comparison conditions and open hypotheses. Its [structured evidence](../../evidence/README.md) shares concepts with the [curriculum](curriculum.json). Read provenance and status before using claims in AI-generated answers.
+
+Maintainers and facilitators can use the Chinese [pilot kit](pilot/README.md), the offline [evidence navigator](../../evidence/README.md), and the [remaining-work checklist](../next-steps.md). These materials do not establish learner or real-model outcomes.

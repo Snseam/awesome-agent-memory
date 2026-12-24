@@ -10,7 +10,9 @@
 | 全部实验 | 01–14 均通过，两次全量运行的 16 个 JSON 文件逐字节一致 |
 | 行为回归 | 30 个 MemoryLab 测试通过，覆盖时间、隔离、重放、来源撤销、评分与产物边界 |
 | 证据校验 | 16 个校验器测试通过；13 个概念、10 个来源、26 条主张、3 条关系通过结构检查 |
-| 课程结构校验 | 19 个隔离测试通过，覆盖先修循环、概念引用、重复路径、越界和围栏伪标题；15 单元、14 实验、190 个本地引用通过 |
+| 课程结构校验 | 19 个隔离测试通过，覆盖先修循环、概念引用、重复路径、越界和围栏伪标题；15 单元、14 实验、255 个本地引用通过 |
+| 证据导航与发布门禁 | 12 个导航回归、14 个门禁回归通过；统一入口完成全部实验、摘要、评分控制与重复运行检查 |
+| 试学准备 | 10 份协议、任务、评分与空白记录材料已完成；尚无参与者与实测结果 |
 | 原目录检查 | 全仓计数与本地链接通过，原 Ruby 验证器的 7 个回归案例通过 |
 | 阅读预览 | ego lite 中检查本地 Markdown 渲染：课程目录桌面／390px 手机宽度、第 07 章折叠答案、关系图与方案 Mermaid；不是 GitHub 发布页验收 |
 | 课程示例 | 独立审阅执行正文中的 13 段 Python 示例，并逐章对照运行字段 |
@@ -27,13 +29,15 @@ code_hash: 48f0be8f1be715a5f6857dd0062f4d21cb65b6fe57a2988446d9f1df9ddf5ab2
 
 完整运行产物由下面命令重新生成；每个实验 JSON 保存配置、输入、结果、限制、fixture/code/content hash，manifest 保存文件摘要。修改源码或数据后旧摘要不再代表新版本。
 
+维护者可用 `python scripts/check_learning_release.py` 一次运行完整的离线学习／证据检查；该入口不读取 PDF 归档，完整目录计数仍需单独运行 Ruby 校验。
+
 ## 复跑
 
 在仓库根目录运行。输出目录必须不存在或为空；需要重跑时换一个目录名。
 
 ```bash
 python -m unittest discover -s labs/memorylab/tests -v
-python -m unittest discover -s scripts -p 'test_verify_*.py' -v
+python -m unittest discover -s scripts -p 'test_*.py' -v
 python scripts/verify_evidence_atlas.py
 python scripts/verify_learning_path.py
 python -m labs.memorylab run all --output /tmp/memorylab-verify-a

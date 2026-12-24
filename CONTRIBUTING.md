@@ -109,11 +109,23 @@ the README, run `git sparse-checkout disable` to download the archive first. Sta
 new catalog files so they are counted. Review affected links, headings and both
 README translations; passing the verifier does not validate source claims.
 
-For course, lab or research-atlas changes, also run:
+For course, lab, evidence-navigation or research-atlas changes, run the unified gate:
+
+```bash
+python scripts/check_learning_release.py
+```
+
+This runs the Python tests, structural validators, all lessons twice, exercise
+controls and documented artifact-hash checks without model calls or package
+installs. The [learning/evidence workflow](.github/workflows/learning-evidence.yml)
+uses this same gate on Python 3.10 with a sparse checkout. It excludes the full
+catalog/PDF count check above; those checks remain required locally.
+
+Individual commands remain available for diagnosis:
 
 ```bash
 python -m unittest discover -s labs/memorylab/tests -v
-python -m unittest discover -s scripts -p 'test_verify_*.py' -v
+python -m unittest discover -s scripts -p 'test_*.py' -v
 python scripts/verify_evidence_atlas.py
 python scripts/verify_learning_path.py
 ```
