@@ -75,10 +75,10 @@ official repository, dataset card, or independent reproduction.
 | StaleBench | seed | paper-origin | retrieval of changing facts | current versions / stale statements in top-k / reader accuracy | [stalebench.md](stalebench.md) | origin only |
 | DejaVuBench | seed | paper-origin | experience transfer over long task streams | continual learning / self-improvement / policy change / seed variability | [dejavubench.md](dejavubench.md) | origin only |
 | DC-Bench | seed | paper-origin | decision-critical memory | information recovery / decision use / paired accuracy | [dc-bench.md](dc-bench.md) | origin only |
-| Uproot | seed | paper-origin | forgetting and re-derivation | deletion / route coverage / residual retrieval | [`uproot.md`](uproot.md) | origin only |
+| Uproot | seed | paper-origin | forgetting and re-derivation | deletion / collateral deletion / residual retrieval | [`uproot.md`](uproot.md) | origin only |
 | My Mom Is Not Your Mom | seed | paper-origin | context-dependent reference | scope / speaker isolation / false merge | [`mymom-not-your-mom.md`](mymom-not-your-mom.md) | origin only |
 | Losing Track of Sources | seed | paper-origin | source revocation | revocation / over-retention / support sets | [`losing-track-of-sources.md`](losing-track-of-sources.md) | origin only |
-| LangState | seed | paper-origin | multilingual correction retention | correction / multilingual / supersession | [`langstate.md`](langstate.md) | origin only |
+| LangState | seed | paper-origin | multilingual correction retention | correction / unchanged facts / temporal branches | [`langstate.md`](langstate.md) | origin only |
 
 ## Evidence Ledgers
 

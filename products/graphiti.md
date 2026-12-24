@@ -51,7 +51,8 @@ FalkorDB 1.1.2+、Amazon Neptune（配合 OpenSearch Serverless）等。
 - **更新模式**:**增量**,新 episode 不重算全图;新 fact 触发旧 fact 的
   valid-time 关闭而非删除
 - **provenance**:每条 derived fact 可回溯到生成它的 episode
-- **LLM provider**:支持 OpenAI / Anthropic / Groq 等,通过 extras 装
+- **LLM provider**:支持 OpenAI / Anthropic 等；v1.0.1 移除 Groq client/extra，
+  发布说明建议通过 OpenAI-compatible endpoint 接入 Groq。
 
 ### 3.2 2026-09 refresh
 

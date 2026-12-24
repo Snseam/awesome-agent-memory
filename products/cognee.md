@@ -101,7 +101,6 @@ OSS 部分在 GitHub(`topoteretes/cognee`,约 17.1k stars at fetch time),
 ## 2026-12-16 · v1.6.14
 
 The official release adds MCP session tools intended for Claude Code memory
-loops, stores only lessons that pass a quality gate, and records release-test
-integration around LoCoMo/BEAM. It also fixes empty-graph recall, session-owner
-checks and provenance/ledger paths. These are vendor-affiliated release
+loops and a quality gate for lesson storage. It also fixes empty-graph recall
+and refuses session writes when the session owner is unknown. These are vendor-affiliated release
 behaviors; no independent benchmark conclusion follows. [Release](https://github.com/topoteretes/cognee/releases/tag/v1.6.14)

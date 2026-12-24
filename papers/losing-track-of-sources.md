@@ -20,7 +20,8 @@ cases. It separates over-retention, over-redaction and support-set metadata,
 showing why retrieval cleanliness alone cannot certify that revoked content is
 no longer derivable.
 
-This is an abstract-level seed with an affiliated evaluation. The exact test
+This seed summarizes a paper-author evaluation; a relationship to the evaluated
+vendors was not established. The exact test
 harness, implementation changes, data and independent reruns remain open; the
 reported system observations stay attributed to the paper.
 

@@ -1371,10 +1371,10 @@ events:
     reported_metrics: []
     experimental_setup: "Black-box forgetting audit searches for alternate re-derivation routes across live servers and graph backends."
     reproduction_status: "not_reproduced"
-    evidence_level: "primary_abstract"
+    evidence_level: "primary_pdf"
     independence_class: "survey_only"
-    comparability_notes: "Exact route coverage and backend controls require full protocol review."
-    evidence_refs: ["benchmarks/uproot.md", "https://arxiv.org/abs/2612.21492"]
+    comparability_notes: "Targeted protocol excerpts checked; backend controls require full review; non-recovery does not prove erasure."
+    evidence_refs: ["benchmarks/uproot.md", "https://arxiv.org/abs/2612.21492", "https://arxiv.org/html/2612.21492v1#S5"]
     extract_confidence: "medium"
   - event_id: "mymom-not-your-mom-origin-2026"
     benchmark_id: "mymom-not-your-mom"
@@ -1407,10 +1407,10 @@ events:
     reported_metrics: []
     experimental_setup: "40 source-revocation cases separate over-retention, over-redaction and support-set behavior."
     reproduction_status: "not_reproduced"
-    evidence_level: "primary_abstract"
+    evidence_level: "primary_pdf"
     independence_class: "survey_only"
-    comparability_notes: "Affiliated evaluation; exact harness and artifacts remain unaudited."
-    evidence_refs: ["benchmarks/losing-track-of-sources.md", "https://arxiv.org/abs/2612.28144"]
+    comparability_notes: "Paper-author evaluation; vendor affiliation not established. Evaluates Graphiti 0.29.3, Mem0 2.0.18 and Cognee 1.5.2; harness and artifacts remain unaudited."
+    evidence_refs: ["benchmarks/losing-track-of-sources.md", "https://arxiv.org/abs/2612.28144", "https://arxiv.org/html/2612.28144v1#S3.SS3"]
     extract_confidence: "medium"
   - event_id: "langstate-origin-2026"
     benchmark_id: "langstate"
@@ -1423,10 +1423,10 @@ events:
     claim_direction: "methodological_only"
     compared_systems: []
     reported_metrics: []
-    experimental_setup: "48 held-out English, Hindi and Spanish episodes test retention after corrections."
+    experimental_setup: "48 held-out EN/HI/ES episodes test corrected and unchanged facts; 48 EN-HI temporal branches from four timelines test all-boundary consistency."
     reproduction_status: "not_reproduced"
-    evidence_level: "primary_abstract"
+    evidence_level: "primary_pdf"
     independence_class: "survey_only"
-    comparability_notes: "Cases/scorer and licenses were not audited."
-    evidence_refs: ["benchmarks/langstate.md", "https://arxiv.org/abs/2612.21429"]
+    comparability_notes: "Cases, outputs and offline verifier announced without a direct URL; experiment code on author request. Artifacts/licenses unverified; English reader."
+    evidence_refs: ["benchmarks/langstate.md", "https://arxiv.org/abs/2612.21429", "https://arxiv.org/pdf/2612.21429"]
     extract_confidence: "medium"

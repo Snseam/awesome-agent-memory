@@ -461,7 +461,7 @@ On November 22 all four issues had zero comments. The review covered raw issue t
 ## 2026-12-21 weekly radar delta
 
 - [Graphiti v1.0.1](https://github.com/getzep/graphiti/releases/tag/v1.0.1) updates the existing note with the stable API migration, group-id requirement, namespace/search changes and MCP/REST 1.0 transports.
-- [Cognee v1.6.14](https://github.com/topoteretes/cognee/releases/tag/v1.6.14) updates the existing note with MCP session tools, quality-gated lesson storage, release-test integration and provenance/session fixes.
+- [Cognee v1.6.14](https://github.com/topoteretes/cognee/releases/tag/v1.6.14) updates the existing note with MCP session tools, quality-gated lesson storage, empty-graph recall and session-owner checks.
 - [agentmemory v0.9.39](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) updates the existing note with import previews, Skills transports, replay/session/graph viewers and queue/scoping fixes.
 
 All three are vendor/maintainer-affiliated product behavior evidence; no independent performance claim is promoted.

@@ -13,16 +13,16 @@ task_grain: "revocation_case"
 capability_axes: ["revocation", "over_retention", "support_set"]
 dataset_size: "40 source-revocation cases"
 data_nature: "author_constructed revocation cases"
-metrics: ["revocation_error", "residual_support"]
+metrics: ["residue", "leak", "over_redaction"]
 judge_type: "check"
 code_available: "check"
 data_available: "check"
 license: "check"
-known_limitations: ["Affiliated evaluation", "Abstract-level protocol", "No independent reproduction"]
+known_limitations: ["Paper-author evaluation", "Targeted protocol excerpts checked; not a full-paper audit", "No independent reproduction"]
 canonical_sources: ["https://arxiv.org/abs/2612.28144"]
 confidence: "medium"
 memory_modules: ["evaluator-benchmark", "provenance", "forgetting"]
-last_revised: "2026-12-21"
+last_revised: "2026-12-24"
 ---
 
 # Losing Track of Sources
@@ -34,5 +34,10 @@ Cognee and highlights support-set metadata as a control worth auditing.
 
 ## Limits
 
-This is paper-origin, affiliated evidence. Exact harness details, data and
-independent reruns remain open.
+[Section 3.3](https://arxiv.org/html/2612.28144v1#S3.SS3) distinguishes
+stored, retrieved and asserted residue; it does not test external actions.
+Section 3.5 evaluates Graphiti 0.29.3, Mem0 2.0.18 and Cognee 1.5.2, so findings
+cannot be transferred to the newer releases in this weekly radar.
+
+This is a paper-author evaluation. A relationship to the evaluated vendors
+was not established. The harness, artifacts and independent reruns remain open.

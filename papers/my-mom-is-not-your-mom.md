@@ -21,8 +21,11 @@ memory system merges references that are only valid inside one speaker's
 context. The abstract reports false-merge rates for Graphiti, Cognee and Mem0
 and describes a wording-change confound that needs audit.
 
-The code is Apache-2.0 and generated data is CC-BY-4.0 according to the linked
-repository, but two audits remain open. This seed records protocol and
-affiliated results only; it does not establish a product ranking.
+The [pinned README](https://github.com/jarkeeper/my-mom-is-not-your-mom/blob/b0cdf4fc5ebd5423b3cab3e15ac77ac2939a080e/README.md) states Apache-2.0 for code and CC-BY-4.0 for generated artifacts;
+Friends/LoCoMo source corpora are excluded and are not redistributed. The two
+open checks concern owner labels on 100 answers and a two-way store/reader audit.
+Separately, the explicit-reference twins both add names and remove possessives,
+so the wording confound is distinct from those audits. These are paper-author
+results; a relationship to evaluated vendors was not established.
 
 [Primary abstract](https://arxiv.org/abs/2612.25673) · [Code and data](https://github.com/jarkeeper/my-mom-is-not-your-mom)
