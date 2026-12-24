@@ -1,159 +1,96 @@
 ---
 title: Agent Memory — a living survey
 maintainer: yyl
-last_revised: 2026-11-18
+last_revised: 2026-12-25
 status: seed
 language: zh-CN
 ---
 
-# Agent Memory:一份持续迭代的综述
+# Agent Memory：问题、方法与证据的持续综合
 
-> 这是一份**活文档**:每次有新论文或新产品测试,都会回来重写相关章节。
-> 不追求覆盖完整,追求对正在落地 memory kernel 的人有用。
-
-11 月的研究把记忆效用落实到具体任务和时间。程序性经验可以跨任务迁移，也可能在工具版本变化后误导执行。评估时应注明历史版本、观察实际任务结果，并记录同一任务在有无记忆时的差异。实验设置和来源见 [11 月研究整合](memory-radar-2026-11-18.md)。
+本页为领域导读和研究入口，采用问题导向的持续综合。它尚不是覆盖完整文献的系统综述。来源选择、核查范围及未覆盖条件见 [研究方法](research-atlas/methodology.md)；初学者从 [完整课程](learning/README.md) 开始。
 
 ## 0. 这份综述的位置
 
-- 它**不是**学术综述,不在意 citation 完备性。
-- 它**是**一份决策辅助文档:帮助读者判断"现有方法里哪些值得采纳、哪些可以
-  忽略、哪些应该等技术再成熟"。
-- 每个章节末尾应当回答一个具体问题:**这对正在做 memory kernel 的人意味着
-  什么?**
-- 本仓发起者(Ymem 项目)对部分章节有具体立场与 P0/P1/P2 排序,见
-  [`ymem-binding/survey-stance.md`](ymem-binding/survey-stance.md)。
+原论文、产品和评测笔记记录来源；本页解释这些来源分别在回答什么问题。每个结论都需要适用条件和出处，不能把引用数量、产品流行度或笔记 `full` 标记当作真实有效性的保证。
 
-## 1. 问题陈述:为什么 agent 需要 memory
+本仓将“作者报告”“整理者推断”“合成机制运行”“实际模型实验”“独立复现”分开。项目特定立场仍在 [Ymem binding](ymem-binding/survey-stance.md)，不代表全领域共识。
 
-(占位 — 待写)
+## 1. 问题陈述：为什么 agent 需要 memory
 
-要点:
+设一个助理收到“我住巴黎”，一个月后收到“我搬到柏林”。它需要回答当前城市，也可能被问一月住在哪里。旧消息迟到、消息来自另一个人或来源被撤回时，单纯保存越来越长的文本无法定义正确答案；系统必须决定保存什么、何时有效、由谁支持，以及哪些内容应进入当前任务。
 
-- 长上下文不是答案(MemAgent / ReMemR1 / RoT)
-- 多轮对话会让 agent 迷路(`LLMs Get Lost in Multi-Turn Conversation`)
-- raw conversation history ≠ long-term memory
-- memory 必须有更新、过期、冲突、遗忘的生命周期
+不过，记忆并不对所有任务都有收益。若当前输入已包含完成任务所需信息，持久化可能只增加成本与过时干扰。研究问题应写成：**在给定任务、可见历史与预算下，跨会话状态带来了什么变化？** 对照至少考虑不保留历史、最近窗口、适用时的完整历史，以及简单检索。
+
+[Generative Agents](https://arxiv.org/abs/2304.03442v2) 给出经历记录、反思和计划的具体架构；[MemGPT](https://arxiv.org/abs/2310.08560v2) 研究有限上下文中的分层管理。它们是不同问题和设计的实例，并不因发表先后而构成已经证实的单一进化链。
 
 ## 2. 现有方法分类
 
-(占位 — 待写)
+先分清四个问题，再把具体系统放进去。这是教学与比较框架，不冒充所有作者共用的分类。
 
-初步划分维度:
+| 提问 | 示例 | 需要比较什么 |
+| --- | --- | --- |
+| 信息以什么形式保存？ | 显式文本／结构化记录、参数、潜在表示 | 可解释性、读写机制、保留与干扰 |
+| 保存什么、用于什么？ | 事实、经验、当前工作状态 | 任务相关性和可验证内容 |
+| 跨越什么时间？ | 当前工作区、跨会话状态、有效时间与历史版本 | 查询时点、变化、到期及迁移 |
+| 怎样改变与读取？ | 选择写入、检索、更新、巩固、遗忘 | 每个操作的收益、损失和代价 |
 
-```text
-按存储:
-  vector-only | hybrid | graph | hierarchical | LLM-maintained wiki
+作者分类必须另列。[Memory in the Age of AI Agents v2](https://arxiv.org/abs/2512.13564v2) 的 Forms 是 token-level / parametric / latent，Functions 是 factual / experiential / working，Dynamics 围绕 formation / evolution / retrieval。更完整的作者原分类、工程映射与版本范围见 [taxonomy](taxonomy.md)，外部综述入口见 [meta-surveys](meta-surveys.md)。
 
-按更新策略:
-  append-only | overwrite | supersede + history | dream-style consolidation
-
-按读取策略:
-  top-k chunk | agentic search | code-mode retrieval | progressive disclosure
-
-按治理强度:
-  no review | post-hoc audit | human-in-the-loop diff | full provenance + valid-time
-```
-
-更结构化的对照见 [`taxonomy.md`](taxonomy.md)。
+向量、图、层次索引等是可组合的实现选择。使用图不自动保证多跳推理正确，存入 JSON 也不自动保证时间有效性；应检查它们在具体数据和查询中的行为。
 
 ## 3. 评测体系
 
-规范化 benchmark 记录见 [`../benchmarks/index.md`](../benchmarks/index.md);
-跨论文/产品使用事件和证据等级见
-[`benchmarks-landscape.md`](benchmarks-landscape.md)。
+[LongMemEval v2](https://arxiv.org/abs/2410.10813v2) 区分信息提取、多会话推理、时间推理、知识更新与拒答，并将路径分成 indexing / retrieval / reading。[LoCoMo 正式论文](https://aclanthology.org/2024.acl-long.747/) 研究长期多会话环境。这些协议与本课合成机制题具有不同的数据、任务和评分条件，分数不可直接互换。
 
-四类能力(借用 MemoryAgentBench 的划分):
+| 检查层 | 应保存的证据 | 不能单独推出什么 |
+| --- | --- | --- |
+| 写入／索引 | 原事件、记录、来源及版本 | 被存下的信息都正确 |
+| 检索 | 实际候选与必要证据 | 最终答案一定正确 |
+| 上下文／读出 | 输入、回答和评分依据 | 变化一定由检索机制引起 |
+| 更新／删除 | 操作前后状态、支持关系、残留与误删 | 模型参数或所有外部副本已经擦除 |
+| 成本 | 写、读、维护全路径及预算定义 | 词数可以直接换算成真实价格 |
 
-- accurate retrieval
-- test-time learning
-- long-range understanding
-- selective forgetting
-
-主要 benchmark(经典 + 2025 H2 / 2026 H1 新增):
-
-| Benchmark | 笔记 | 覆盖能力 | 备注 |
-|---|---|---|---|
-| LongMemEval | [`benchmarks/longmemeval.md`](../benchmarks/longmemeval.md) | accurate retrieval / long-range | 经典基线 |
-| MemoryAgentBench | [`benchmarks/memoryagentbench.md`](../benchmarks/memoryagentbench.md) | 四种能力划分的来源 | 同上 |
-| LoCoMo | [`benchmarks/locomo.md`](../benchmarks/locomo.md) | 长对话记忆 | Mem0 ECAI 2025 横评的主要 benchmark |
-| ConvoMem | [`benchmarks/convomem.md`](../benchmarks/convomem.md) | 对话记忆 | 2025-12 新增 |
-| CloneMem | (papers/index)| AI clone / 长程一致性 | 2025-12 |
-| KnowMe-Bench | (papers/index)| digital companion | 2025-12 |
-| RealMem | (papers/index)| real-world 多模态交互 | 2025-12,arXiv 2601.06966 |
-| PersonaMem-v2 | (papers/index)| 隐式 persona | 2025-12 |
-| LoCoBench-Agent | (papers/index)| SE / coding agent | 2025-12 |
-| MemoryArena | (papers/index)| 综合 | 待 ResearchItem 升级 |
-
-未在表里的 stub 见 [`papers/index.md`](../papers/index.md);该索引按 9 仓
-跨引用度排序,基线移动信号优先看 top-10。
+具体协议见 [benchmark 索引](../benchmarks/index.md)；成绩和使用事件见 [claims ledger](../benchmarks/claims/claims.yaml)。公平比较要固定模型、可见历史、数据切分、提示和评分，记录无法对齐的因素；特权 oracle 只能单列为诊断参考。
 
 ## 4. 关键启发
 
-按主题(不是按个别项目立场)。
+<a name="41-dream--consolidation-不能自动改主线"></a>
 
-### 4.1 Dream / consolidation 不能自动改主线
+### 4.1 巩固需要明确写入边界
 
-来源:Claude Dreams([`products/claude-dreams.md`](../products/claude-dreams.md))。
-主流共识:offline consolidation 只产 diff 候选,不直接改 canonical store。
-host app 审核是边界,这也是当前所有 production memory layer 的硬约束。
+[Claude Dreams 笔记](../products/claude-dreams.md) 描述的是特定工程方案。不能由单个方案推导所有生产系统都必须采用同一种审核方式。更一般、可检验的问题是：巩固生成了哪些新断言，依赖哪些来源，何时发布，失败怎样恢复？不同答案应在相同任务条件下比较。
 
-### 4.2 时间与版本是核心
+<a name="42-时间与版本是核心"></a>
 
-每条 memory 必须能回答 `valid_from / valid_to / supersedes /
-contradicted_by / last_verified_at`。企业知识最大的风险不是"找不到",而是
-"找到旧的但看起来合理"。temporal KG / valid-time(Memory-T1 / Graphiti /
-Zep)是这一方向的主流响应。
+### 4.2 区分事实时间、入库时间和查询时间
 
-### 4.3 GraphRAG 不是 default
+最新入库不必是最新事实。系统应按任务声明时间语义，处理迟到记录、主体和更新；并非每个应用都必须实现相同字段集合。第一组可手算例子见 [数据与时间](learning/02-data-and-time.md)，研究边界见 [专题综合](research-atlas/stale-provenance-forgetting.md)。
 
-UniGraphRAG / LinearRAG 等图谱方法值得追踪,但 graph-first 是重投入
-路径。多数 v0 落地选择 vector + 应用层结构;graph 作为 enricher plugin 而
-非读路径前置依赖更稳。
+<a name="43-graphrag-不是-default"></a>
 
-### 4.4 Agent-first,不是 CRUD-first
+### 4.3 让结构选择服从问题
 
-David Soria Parra 的 MCP 分享给所有 memory API 设计的启示:不要暴露
-`getSemanticUnit / listCanonicalCluster / updateMemoryDiff` 这种 CRUD,
-而要面向任务暴露 `ingest / retrieve / consolidate / explain` 这种高层
-verbs。
+需要多跳连接时，显式关系可以帮助组织查询和来源；简单键查询可能不需要图。与具备等价连接能力的平面方法比较，才能判断图表示本身的作用。把故意不做连接的单跳负对照击败，不能证明图数据库普遍优越。
 
-(本节随阅读量增加持续扩展。)
+<a name="44-agent-first不是-crud-first"></a>
 
-## 5. 待跟进的方向(通用)
+### 4.4 API、机制和研究结论分别评价
 
-不分项目优先级地列出 2026 H1 仍未稳定的方向:
+方便调用的接口、正确的状态转换和更好的任务结果是三件事。课程从可检查的机制开始，再讨论任务评测；真实产品选择还要考虑权限、迁移、故障恢复及成本，不能只读一个成绩。
 
-1. **Mnemonic sovereignty / 反污染**:
-   [`papers/mnemonic-sovereignty.md`](../papers/mnemonic-sovereignty.md)
-   提出 cross-session poisoning / 越权访问 / 状态污染三类威胁。任何认真
-   落地的 memory kernel 都需要回应。
-2. **Temporal KG / valid-time**:Memory-T1、Graphiti、Zep 都在做
-   "时间感知图谱"。
-3. **Dream consolidation 的实证**:offline consolidation 还没有公开
-   benchmark,需要新 EvalCase。
-4. **Graph memory 的边界**:
-   [`papers/from-storage-to-experience.md`](../papers/from-storage-to-experience.md)
-   主张 Storage → Reflection → Experience 三阶段化。
-5. **MemAgent / ReMemR1 / long-context vs memory**:长上下文与 memory
-   的边界尚未在产品上分清。
-6. **Agentic retrieval**:HiPRAG / MC-Search 等是否进入 default retrieve
-   路径,仍未收敛。
-7. **Skills over MCP**:影响 host-app 侧,反推 memory result 的形状。
+## 5. 待跟进的方向
 
-具体论文清单见 [`papers/index.md`](../papers/index.md);本节只跟踪
-"已经具备 ImpactReport 潜力"的方向。具体项目优先级(以 Ymem 为例)见
-[`ymem-binding/survey-stance.md`](ymem-binding/survey-stance.md)。
+完整入口见 [八个研究问题](research-atlas/problem-map.md)。当前首个专题覆盖时间、来源与遗忘；参数／潜在记忆、多模态、真实长周期工作负载、多主体协作及生物机制转译仍需扩大来源核查与实验。
+
+每个方向先说明已有证据、反证与缺少哪些条件。尚未检索、未找到合格研究和未检出差异不能混写。自动推荐的相似论文是发现线索；有条件的支持关系和因果假说需要另外审阅。
 
 ## 6. 工作流
 
-每次更新本综述时:
+1. 保留原始来源的版本、位置与核查范围。
+2. 在 canonical note 与 [主张记录](../evidence/README.md) 中写精确断言和适用条件。
+3. 同步问题综述、关系图及受影响课程；不要复制无法维护的平行事实。
+4. 教学实验先标合成机制运行；真实评测及复现单独记录。
+5. 有设计影响时按 [Research Radar](research-radar.md) 建立拟议／已执行状态分明的 Impact Report。
 
-1. 在 `papers/`、`products/` 或 `benchmarks/` 新增/更新对应笔记;
-2. 如果对你 kernel 有结构性影响,在 [`../impact-reports/`](../impact-reports/)
-   起一份 ImpactReport;
-3. 回到本文档,更新相关章节,标记新的 last_revised 日期。
-
----
-
-最近一次修订:`2026-05-19`(v0.3:从 Ymem 立场综述拆分为通用观察 + 项目
-立场)
+本轮仅对教材直接使用的来源与概念做有边界核查，未重新审计全部历史笔记。修订：2026-12-25。

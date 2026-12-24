@@ -1,7 +1,7 @@
 ---
 title: Research Radar — agent memory knowledge → kernel decisions workflow
 date: 2026-05-08
-revised: 2026-06-24
+revised: 2026-12-25
 status: working-spec
 language: zh-CN
 ---
@@ -37,7 +37,7 @@ ImpactReport 和实验提案。kernel 主线的变更走 ADR 流程,由 Radar �
 详见 [`information-sources.md`](information-sources.md) —— 10 个类别的完整
 catalog,中文社区单独成节。该文档是 Radar 信息面的 single source of truth。
 
-最新来源刷新见 [12 月 14 日雷达](memory-radar-2026-12-14.md)、[11 月 30 日雷达](memory-radar-2026-11-30.md)与 [11 月 18 日整合报告](memory-radar-2026-11-18.md)。[6 月首期雷达](memory-radar-2026-06.md)保留
+最新来源刷新见 [12 月 21 日雷达](memory-radar-2026-12-21.md)、[12 月 14 日雷达](memory-radar-2026-12-14.md)、[11 月 30 日雷达](memory-radar-2026-11-30.md)与 [11 月 18 日整合报告](memory-radar-2026-11-18.md)。[6 月首期雷达](memory-radar-2026-06.md)保留
 并行子 agent 搜索、主 agent 整合、source/relevance review 后的 must-add /
 update-existing / watchlist / reject 决策,避免把快照判断散落到单条笔记里。
 
@@ -121,11 +121,13 @@ BenchmarkItem
 
 ## 5. ArchitectureImpactReport
 
-候选改进进入沙盒实验前,需要写一份 impact report,放在
+候选改进进入沙盒实验前，可以写 `proposed` impact report，明确预期而非实测；执行后补充运行证据并标为 `executed`。报告放在
 [`../impact-reports/`](../impact-reports/) 目录下:
 
 ```text
 ImpactReport
+- execution_status           # proposed | executed
+- run_artifacts              # executed 时引用实际配置、输出与限制
 - solves_what_problem
 - affected_modules            # 引用模块清单中的名字
 - expected_gain
@@ -144,6 +146,8 @@ ImpactReport
 ```
 
 ## 6. 沙盒实验(在你自己 kernel 仓内执行)
+
+生产 kernel 实验在宿主仓执行。本仓的 [MemoryLab](../labs/memorylab/README.md) 是独立的合成教学参考实现，可在本仓运行；它不是生产插件、真实 LLM 效果测试或官方 benchmark 复现。运行记录与课程核验见 [验证记录](learning/verification.md)。
 
 ```text
 candidate plugin / module
@@ -180,10 +184,10 @@ ADR
 
 ## 8. 演进规划
 
-本仓 Radar 自动化的路径:
+以下为演进阶段示意，不是已完成状态清单；当前交付与验证应读对应运行记录。
 
 ```text
-v0 (当前):
+v0 (历史规划):
 - 手动维护 papers/、products/ 和 benchmarks/
 - 不做自动 radar,不做自动 ingest
 
@@ -205,7 +209,7 @@ v2:
 
 ## 9. 与你 kernel 仓的契约(建议模板)
 
-- 本仓不写 kernel 代码,只提供决策依据。
+- 本仓提供决策依据与 `labs/` 中的有限教学参考实现；生产 kernel 代码及部署仍属于宿主项目。
 - kernel ADR 必须 cite 至少一份 ImpactReport(或解释为何不需要)。
 - 本仓不为已废弃的论文/产品保留 ImpactReport;只保留对 kernel 决策仍有
   traceability 价值的。

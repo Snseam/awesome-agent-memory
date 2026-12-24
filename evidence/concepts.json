@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-24",
+  "purpose": "Teaching vocabulary, not a replacement for source taxonomies.",
+  "concepts": [
+    {
+      "id": "memory-boundary",
+      "label": "记忆边界",
+      "definition": "区分可持久化的记忆、当前上下文、检索机制与模型参数；边界依任务而定。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "provenance",
+      "label": "来源与派生",
+      "definition": "记录事实由谁、何时、从哪条原始记录形成，以及派生结论依赖哪些记录。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "temporal-validity",
+      "label": "时间与有效性",
+      "definition": "区分事件发生时间、记入时间与事实适用时间；未知时间不擅自补齐。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "write-selection",
+      "label": "写入选择",
+      "definition": "决定哪些输入进入持久记忆，并保留选择策略和原始来源。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "retrieval",
+      "label": "检索",
+      "definition": "从候选记录中寻找并排序当前任务可能需要的证据。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "context-budget",
+      "label": "上下文预算",
+      "definition": "在可用上下文与调用预算内选择证据；移出上下文不等于删除。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "conflict-update",
+      "label": "冲突与更新",
+      "definition": "同一对象的不同陈述可能是时间变化、来源冲突或错误，不能一律最新覆盖。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "forgetting",
+      "label": "遗忘与删除",
+      "definition": "区分访问降权、上下文移出、逻辑失效、物理删除和参数遗忘；它们有不同验证目标。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "consolidation",
+      "label": "压缩与巩固",
+      "definition": "把已有记录转为摘要或高层归纳，同时保留信息损失与派生关系。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "graph-structure",
+      "label": "结构与图",
+      "definition": "使用显式关系表达时间、实体或证据关联；图形本身不证明推理有效。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "evaluation",
+      "label": "评测",
+      "definition": "声明任务、数据、对照、预算、指标和判据，再记录结果与不确定性。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "isolation",
+      "label": "隔离与权限",
+      "definition": "在指定用户和任务边界内限制记忆读写；权限测试与模型质量测试分开。",
+      "kind": "teaching_concept"
+    },
+    {
+      "id": "taxonomy-axes",
+      "label": "分类轴映射",
+      "definition": "保留作者的分类名与成员，再说明内部教学概念与它的对应和不对应。",
+      "kind": "teaching_concept"
+    }
+  ],
+  "source_taxonomies": [
+    {
+      "source_id": "src-survey-v2",
+      "locator": "Abstract, paragraph beginning From the perspective of forms",
+      "axes": {
+        "Forms": [
+          "token-level",
+          "parametric",
+          "latent"
+        ],
+        "Functions": [
+          "factual",
+          "experiential",
+          "working"
+        ],
+        "Dynamics": [
+          "formation",
+          "evolution",
+          "retrieval"
+        ]
+      },
+      "teaching_concept_ids": [
+        "memory-boundary",
+        "taxonomy-axes"
+      ],
+      "mapping": "related_to",
+      "mapping_note": "本课程写入/更新/压缩/遗忘是教学操作切分，不能改写为作者原始Dynamics成员。episodic/semantic/procedural也不是这篇综述的Forms原分类。"
+    }
+  ]
+}

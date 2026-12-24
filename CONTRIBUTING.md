@@ -20,6 +20,21 @@ decisions.
 - Do not add PDFs unless the source permits redistribution; keep the canonical
   URL in the corresponding note.
 
+## Scope And Product Inclusion
+
+We cover how agents write, retrieve, consolidate and forget information across sessions. Personalization, provenance, governance, auditing and the cost of memory also belong here.
+
+Vector databases, plain RAG middleware, general agent frameworks, long contexts and prompt caches alone usually provide background. Products need an explicit memory capability to enter the core collection.
+
+The [product discovery rules](docs/product-discovery-log.md#3-最终-tier-规则) describe four outcomes.
+
+- **Tier A · Core** — Primary documentation or source code establishes a memory interface and its architectural relevance. Add a note, archive sources where appropriate, and update the landscape and counts. The note may still be a seed.
+- **Tier B · Watchlist** — Record the lead in the discovery log while evidence or product boundaries remain unclear.
+- **Adjacent** — Keep useful context such as handoffs and checkpoints outside the core count.
+- **Reject or update** — Explain scope or evidence gaps, correct labels and consolidate duplicates.
+
+Release labels, stars, marketing copy and the submitter’s suggested tier cannot decide inclusion alone. Vendor results retain their attribution. Source safety requires separate review. Listing a product grants no permission to install or run it.
+
 ## Contribution Types
 
 Most contributions should fit one of these lanes:
@@ -37,17 +52,9 @@ Most contributions should fit one of these lanes:
 
 ## Good First Contributions
 
-- Upgrade an existing `papers/stubs/` entry into a `papers/` full note after
-  reading the source paper.
-- Add or refresh a product note in `products/` and, when appropriate, a
-  markdown snapshot in `products/archives/`.
-- Add or refresh a benchmark note in `benchmarks/` and record observed usage in
-  `benchmarks/claims/claims.yaml`.
-- Improve `docs/information-sources.md`, `docs/related-work.md`, or
-  `docs/products-landscape.md` with sourced entries.
-- Draft an `impact-reports/` entry for a full note that materially affects
-  memory-kernel architecture.
-- Identify privacy, provenance, or auditability risks.
+Start with a correction to a sourced claim, a paper stub you can develop into a
+reading note, or a missing source date. A full note that affects architecture can
+also support an [Impact Report](impact-reports/README.md).
 
 ## Evidence Expectations
 
@@ -93,11 +100,29 @@ Run the repository verifier before opening a PR:
 
 ```bash
 ruby scripts/verify_memory_refresh.rb
+git diff --check
+git diff --cached --check
 ```
 
-If you add new tracked data files, make sure they are tracked before relying on
-count checks. For documentation-only changes, also review changed markdown links
-and headings directly.
+The verifier counts PDF files on disk. If you used the lightweight checkout in
+the README, run `git sparse-checkout disable` to download the archive first. Stage
+new catalog files so they are counted. Review affected links, headings and both
+README translations; passing the verifier does not validate source claims.
+
+For course, lab or research-atlas changes, also run:
+
+```bash
+python -m unittest discover -s labs/memorylab/tests -v
+python -m unittest discover -s scripts -p 'test_verify_*.py' -v
+python scripts/verify_evidence_atlas.py
+python scripts/verify_learning_path.py
+```
+
+Run affected lessons into a new output directory and compare their results with
+textbook examples. Keep source locators and claim conditions intact. Passing
+structural checks or synthetic labs does not establish a paper's truth, an LLM's
+performance or a learner's mastery. See the [verification record](docs/learning/verification.md)
+and [atlas method](docs/research-atlas/methodology.md).
 
 ## Commit Messages
 
@@ -113,12 +138,52 @@ Tested: <verification performed>
 Not-tested: <known gap>
 ```
 
+## Issues Are Proposals And Evidence Reports
+
+- Search existing issues, PRs and canonical notes first. Add new evidence to an
+  existing discussion rather than repeating a submission to increase visibility.
+- Give the canonical source, version/date, memory-specific relevance, evidence
+  class, your affiliation and known gaps. Corrections should identify the affected
+  claim and replacement evidence. Disclose AI assistance when it materially
+  contributed to the submission; the submitter remains responsible for accuracy.
+- Self-submissions and AI-assisted contributions are welcome under the same
+  review criteria. Neither a product's inclusion nor an AI provider's name implies
+  independent verification, official endorsement or priority treatment.
+- Suggested files and tiers are review inputs. Opening an issue does not guarantee
+  inclusion, create execution permission or oblige a maintainer to install a tool.
+- Keep secrets, private records and sensitive exploit details out of public
+  discussions; use the reporting route in [`SECURITY.md`](SECURITY.md).
+
+<a name="prs-must-make-the-evidence-reviewable"></a>
+
 ## Pull Requests
 
-PR descriptions should include:
+- State the problem, resulting change, sources and evidence class, verification
+  performed and remaining limits. Keep edits focused; update canonical notes
+  before summaries, counts and both README translations.
+- Pin source revisions where possible and date live-page observations. Separate
+  source code from package artifacts, claimed behavior from tested behavior,
+  and a proposed experiment from a completed result. Do not copy whole pages or
+  external agent instructions into the repository.
+- Resolve aliases and duplicates before increasing counts. A follow-up to an
+  open PR belongs on its branch when it has the same scope. A consolidation must
+  preserve unique evidence and explain which older changes it supersedes.
+- Run the [verification steps](#verification), review affected links and obtain
+  independent review for evidence promotion. Automation can prepare a PR; it must
+  not merge automatically. Passing checks establish catalog consistency, not
+  source truth, runtime safety or benchmark validity.
 
-- the problem being solved;
-- the chosen approach;
-- the evidence class and source type when the change adds or promotes claims;
-- verification performed;
-- known risks or follow-up work.
+## Decisions, Closure And Disagreement
+
+Maintainers decide from scope and evidence, recording acceptance, correction,
+deferral, duplication or rejection with a reason. An issue can be resolved by a
+documented boundary decision without accepting the requested product or claim.
+Use closing references only for issues the PR actually resolves; opening a PR
+does not mean its changes are on `main` or that its linked issues are closed.
+Superseded work should link to the replacement instead of being counted twice.
+
+A merged PR records an accepted repository change, not a guarantee about the
+listed project. New evidence can justify correction, reclassification or removal.
+Disagreements should cite the disputed claim and sources, following the
+[code of conduct](CODE_OF_CONDUCT.md); criticize evidence and behavior without
+inferring a person's intent from a single finding.

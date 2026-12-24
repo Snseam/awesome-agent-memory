@@ -1,0 +1,50 @@
+# Evidence cards / 证据卡
+
+这里提供教程与研究地图共用的最小可机器读取层。论文仍以 `papers/` 为目录记录，产品仍在 `products/`，基准结果仍在 `benchmarks/claims/claims.yaml`。本目录不是另一份产品榜单，也没有批量认证现有目录。入口：[研究地图](../docs/research-atlas/README.md)。
+
+本轮快照：2026-12-24；10 个经原始页面核查的来源、26 条主张、13 个教学概念、3 条关系。阅读范围在每个 source 的 `read_scope`，摘要核查不表示全文精读。原目录中的 `seed/full` 是笔记成熟度，**不代表证据强度、实验质量或独立复现**。
+
+## 两个文件
+
+- [concepts.json](concepts.json)：教学定义，以及保留作者原分类的 crosswalk。教学概念 ID 是稳定接口；不能用它覆写论文分类。
+- [claims.json](claims.json)：来源登记、原子主张与有条件的关系。canonical_path 只是导航；每条主张的证据是 `source_refs` 所指具体原文，不继承旧笔记的全部陈述。
+
+## 内部 schema 1.0
+
+`concepts.json` 的必要顶层字段：`schema_version`、`snapshot_date`、`concepts`、`source_taxonomies`。每个 concept 有唯一 `id`、`label`、`definition`、`kind=teaching_concept`。crosswalk 保留 `source_id`、`locator`、`axes`、`mapping`、`mapping_note` 和教学 ID。
+
+`claims.json` 的必要顶层字段：`schema_version`、`snapshot_date`、`review_scope`、`sources`、`claims`、`relations`。
+
+| 对象 | 必填信息 |
+|---|---|
+| source | `id/title/url/version/evidence_class/canonical_path/read_scope/checked_at`；canonical_path可为null |
+| claim | `id/statement/status/claim_type/source_refs/concept_ids/question_ids/scope/limitations/causal_proof/independently_reproduced/review` |
+| source_ref | 已登记`source_id`和非空`locator`；定位到摘要句、章节、表或页，不用“全文”代替 |
+| relation | `id/from/type/to/source_refs/scope/comparability/causal_proof` |
+| review | `state/checked_at/method`；只记录做过的核查 |
+
+`status` 枚举：
+
+| 值 | 允许使用 | 不允许升级为 |
+|---|---|---|
+| `source_checked` | 已核查某原文确实描述该分类、方法或范围 | 方法有效、结论真实或独立复现 |
+| `author_report` | 原作者在指定条件下报告的结果 | 本仓库或第三方复跑 |
+| `curator_hypothesis` | 有来源动机但尚待检验的维护者假说 | 已观察结果或因果证明 |
+| `repository_note_only` | 仅定位到本地笔记，供发现与核查 | 直接写入教材的方法或结果结论 |
+
+`claim_type`：`descriptive/methodological/comparative/mechanistic/causal/hypothesis`。`claim_type=causal`表示主张提出因果解释，不表示已证实。若未来登记因果主张，须附`causal_design`：`intervention/comparator/outcome/identification_assumptions`。本版没有因果证明，`causal_proof`必须为false。
+
+关系枚举：`cites/similar_to/precedes/motivates/qualifies/distinguishes/supports/contradicts/depends_on/extends/tests/reproduces`。现有三条边均为限定、动机或概念区分；没有为了图形丰满而补写支持、反驳或因果边。新增`supports/contradicts`必须附`comparison_basis`（task、population、outcome、budget、design）；对假说的动机用`motivates`，不是`supports`。`reproduces`须附`run`（artifact_path、target_source_id、result、conditions、provenance），教学fixture只可用`tests`。
+
+`independently_reproduced=true`须提供同样的独立run记录。现有数据全部为false。review状态只允许`source_checked/hypothesis/repository_only`。不保存虚构的reviewer姓名或量化可信分。
+
+## 修改与核验
+
+先补原文定位和条件，再改正文。来源更新应保留明确版本，改变主张时在git差异中说明，不能把新版本和旧实验当成两份独立证据。新表述若只来自seed笔记，使用`repository_note_only`并进入核查队列。
+
+```sh
+python3 scripts/verify_evidence_atlas.py
+python3 -m unittest discover -s scripts -p 'test_verify_evidence_atlas.py'
+```
+
+校验器检查结构、枚举、唯一ID、关系引用、原文定位、本地路径、crosswalk和因果/复现状态约束。它不访问外网，也不证明论文内容真实；来源判断仍需要读原文。

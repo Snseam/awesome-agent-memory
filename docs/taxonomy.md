@@ -1,107 +1,126 @@
 ---
 title: Agent memory taxonomy — cross-walk of three external frameworks
 date: 2026-05-19
+last_revised: 2026-12-25
 status: working-spec
 language: zh-CN
 ---
 
 # Agent memory taxonomy
 
-agent memory 领域 2026 H1 同时出现了**三套**主流分类轴。它们不互斥 ——
-描述的是同一个空间的不同切面。任何想给一篇新论文归位、或者给自己 memory
-系统的模块命名的人,都会反复在这三套之间跳。
+这页对照三份外部来源的分类方法，帮助读者区分**原作者的分类**与**本仓的工程映射**。
+它们回答的问题、分类粒度和层级不同，不能逐项互换，也不代表领域只有这三套框架。
 
-这页是一份**对照速查表**,让三套术语能彼此翻译,并把"记忆怎么变"这个核心
-难题在三套里的位置标清楚。每套 taxonomy 的完整介绍见
-[`meta-surveys.md`](meta-surveys.md);相关的活综述见
-[`agent-memory-survey.md`](agent-memory-survey.md)。
+**复核范围（2026-12-25）：** A 的 arXiv v2 摘要、分类章节与相关边界段落；
+B 的 arXiv v1 §3；C 的固定提交 README Overview。本页没有逐篇重新验证这些
+来源收录的方法、实验或全部引用。来源版本与定位见下文。
 
-> **想给自己的 memory kernel 起模块名?** 本页给的是分类**轴**,不是具名
-> 模块清单。如果你需要一份具体到 `ingest-adapter` / `retriever-reranker` /
-> `dream-consolidator` 的模块切分参考,见
-> [`ymem-binding/taxonomy-modules.md`](ymem-binding/taxonomy-modules.md)。
+外部来源索引见 [`meta-surveys.md`](meta-surveys.md)，维护者综合见
+[`agent-memory-survey.md`](agent-memory-survey.md)；从头学习可进入
+[`learning/README.md`](learning/README.md)，按研究问题查阅可进入
+[`research-atlas/README.md`](research-atlas/README.md)。
+
+> **想给自己的 memory kernel 起模块名？** 分类轴不是模块清单。
+> 具名模块的工程参考见
+> [`ymem-binding/taxonomy-modules.md`](ymem-binding/taxonomy-modules.md)；其中映射
+> 应视为项目设计选择，不能反向归因给论文作者。
 
 ## 三套主流 taxonomy
 
+沿用此标题以保留旧链接；下列是本页选择的三个来源，不作“主流程度”排名。
+
 ### A. "Memory in the Age of AI Agents"(arXiv 2512.13564)
 
-切入轴:`Forms × Functions × Dynamics`。
+作者按 `Forms × Functions × Dynamics` 组织综述。以
+[arXiv v2（2026-01-13）](https://arxiv.org/abs/2512.13564v2) 为准：
 
-| 维度 | 关注 | 子分类(节选)|
-|---|---|---|
-| **Forms** | 记忆"长什么样" | episodic / semantic / procedural / workspace |
-| **Functions** | 记忆"做什么" | recall / personalization / planning |
-| **Dynamics** | 记忆"如何变" | write / update / forget / consolidate |
+| 维度 | 关注 | 原文一级分类 | 原文定位 |
+|---|---|---|---|
+| **Forms** | 记忆由什么承载 | token-level / parametric / latent | [§3](https://arxiv.org/html/2512.13564v2#S3) |
+| **Functions** | 记忆服务什么用途 | factual / experiential / working | [§4](https://arxiv.org/html/2512.13564v2#S4) |
+| **Dynamics** | 记忆怎样形成、演变与调用 | formation / evolution / retrieval | [§5](https://arxiv.org/html/2512.13564v2#S5) |
 
-**最干净的一套**。"做什么 / 长什么样 / 如何变"三问对照鲜明,适合做读者
-入口。
+`episodic / semantic / procedural / workspace` 不是该文 Forms 的一级分类；
+`recall / personalization / planning` 也不能替换 Functions 的三个一级类别。
+检索本身属于 Dynamics，不能把 Dynamics 简写成“写路径”。更新、合并和遗忘等
+操作可以继续往下定位，但应保留其所属层级。
 
 ### B. "Memory for Autonomous LLM Agents"(arXiv 2603.07670)
 
-切入轴:`temporal-scope × substrate × control-policy`,套在
-`write → manage → read` 循环里。
+[arXiv v1（2026-03-08）](https://arxiv.org/abs/2603.07670v1) 的 §3 使用
+`temporal scope × representational substrate × control policy`：
 
-| 维度 | 关注 | 子分类 |
-|---|---|---|
-| **temporal-scope** | 记忆的"有效时间" | short / mid / long-term;valid period;supersession |
-| **substrate** | 记忆的"底层存储" | vector / KG / wiki / hybrid |
-| **control-policy** | 记忆的"更新策略" | append / overwrite / supersede / consolidate |
+| 维度 | 原文所问 | 原文分类 | 原文定位 |
+|---|---|---|---|
+| **temporal scope** | 记忆的时间角色与内容抽象 | working / episodic / semantic / procedural | [§3.1](https://arxiv.org/html/2603.07670v1#S3.SS1) |
+| **representational substrate** | 存储载体 | context-resident text / vector-indexed / structured / executable repositories；另讨论 hybrid | [§3.2](https://arxiv.org/html/2603.07670v1#S3.SS2) |
+| **control policy** | 由什么机制决定存、取、丢弃 | heuristic / prompted self-control / learned | [§3.3](https://arxiv.org/html/2603.07670v1#S3.SS3) |
 
-**control-policy** 这个名字最先把"记忆怎么变"作为独立维度命名,比 A 套的
-`Dynamics` 更细致 —— 适合做工程切分。
+这里的 `temporal scope` 不宜自行改写为 TTL 或 short/mid/long 三档；
+`control policy` 区分决策机制，不是 `append / overwrite / supersede` 的操作枚举。
+这些操作可作为本仓工程字段，不能冒充作者的分类。本文的轴与 A 有重叠，
+但没有据此声称它“最先”提出管理维度，或比 A 普遍更细。
 
 ### C. TsinghuaC3I/Awesome-Memory-for-Agents
 
-切入轴:`Persistence × Curation`。
+这是一份外部文献清单。复核的是
+[README Overview，提交 `bb8a6a3`](https://github.com/TsinghuaC3I/Awesome-Memory-for-Agents/blob/bb8a6a331ded78edc3abdbfc1abe981ef9ea5dc2/README.md#overview)
+（提交日期 2026-11-18），其分类是**两层划分**：
 
-| 维度 | 关注 | 子分类 |
+| 层级 | 判断依据 | 分类 |
 |---|---|---|
-| **Persistence** | 记忆"留多久" | session / cross-session / persistent |
-| **Curation** | 记忆"怎么管" | select / merge / drop / supersede |
+| 第一层 | persistence | short-term：单任务上下文内；long-term：跨任务外部持久化 |
+| long-term 内的第二层 | 整理是否依赖任务结果 | Experience：由任务结果验证；Memory：不以任务结果为依据 |
 
-**最简的一套**。两个维度就能把新论文快速归位;适合做 stub 笔记的批量分类
-前置。
+因此 `Persistence × Curation` 至多是本仓对这两个判断的速记，不是任意组合的
+二维矩阵。这里的 curation 也不是 `select / merge / drop / supersede` 操作表。
+其应用导航包括 personalization、learning from experience、long-horizon agentic task。
 
 ## 三套对照速查
 
-| 概念 | A: 2512.13564 | B: 2603.07670 | C: TsinghuaC3I |
+**下表是维护者的近似对照，不是三方作者共同认可的等价映射。** 同名术语仍需
+回到对应来源定义；空白维度不能据此判为论文没有讨论该问题。
+
+| 读者问题 | A: 2512.13564 v2 | B: 2603.07670 v1 | C: 固定 README |
 |---|---|---|---|
-| "长什么样" | Forms | substrate | (隐含)|
-| "做什么"(读路径)| Functions | read 阶段 | (跨两轴)|
-| "如何变"(写路径)| Dynamics | manage + control-policy | Curation |
-| "留多久" | Forms 的 workspace 等 | temporal-scope | Persistence |
-| "记忆 vs 上下文" | (Forms 的 workspace 边界)| (substrate + scope)| (Persistence 边界)|
+| 由什么承载？ | Forms | representational substrate（划分粒度不同） | 未作为顶层分类 |
+| 为什么需要记忆？ | Functions | 分散于时间角色、机制与应用讨论 | 三类应用导航 |
+| 如何形成、演变、检索？ | Dynamics | control policy 说明由谁/何种机制决策；操作另看机制章节 | long-term 内按是否依赖任务结果区分 |
+| 持续多久、何时使用？ | working 等功能与 §2.2 时间角色，不能归为 Forms | temporal scope，包含四类认知角色 | short-term / long-term |
+| 如何审视工作上下文？ | working 是 Function；与 context engineering 的关系见 §2.3 | working 在 temporal scope 中 | short-term memory |
 
 ## 通用 memory kernel 的常见模块切分
 
-任何想做 memory kernel 的人,都会自然产生类似这样的模块名(命名细节可能不同,
-角色基本一致):
+下表是**维护者工程设计参考**，用于把问题落到可实现、可测试的职责。它既不是
+来源中的标准模块表，也不要求所有系统实现相同组件。
 
-| 通用角色 | 在三套 taxonomy 里 | 典型工作 |
+| 通用角色 | 可借用的分类视角 | 典型工作 |
 |---|---|---|
-| **ingest** | 写路径起点 | host → record 转换 |
-| **parse / chunk** | A.Forms / B.substrate 决定 | 切分语义单元、保留 provenance |
-| **dedup** | A.Dynamics / B.control-policy / C.Curation | 语义聚合 / canonical 选择 |
-| **retrieve / rerank** | A.Functions / B.read | 在线读路径 |
-| **pack / present** | A.Functions 边界(host 侧)| 在预算内组装结果 |
-| **consolidate** | A.Dynamics / B.manage / C.Curation 离线 | 离线生成更新候选(merge / supersede / archive) |
-| **diff / audit** | A.Dynamics / B.control-policy | 把检测结果落成可审 diff |
-| **eval / benchmark** | (元层)| 回归套件 |
-| **security / privacy** | (各家都未覆盖)| provenance、tool-poisoning 防护 |
+| **ingest** | A.Dynamics / formation | 输入转为有来源的候选记录 |
+| **parse / chunk** | A.Forms 与 formation；B.substrate | 切分、表示、保留 provenance |
+| **dedup** | A.Dynamics / evolution | 识别冗余、选择 canonical 记录 |
+| **retrieve / rerank** | A.Dynamics / retrieval | 查询、召回、排序、过滤 |
+| **pack / present** | A.retrieval 的后处理；working function | 在预算内组装当前任务上下文 |
+| **consolidate** | A.Dynamics / evolution；B.control policy 决定触发机制 | 生成合并、更新、遗忘候选 |
+| **diff / audit** | 本仓治理设计 | 将变更记录为可审查 diff |
+| **eval / benchmark** | 各轴及其组合 | 检验功能收益、成本与状态变化 |
+| **security / privacy** | 跨层约束 | 来源、权限、保留/删除、污染防护 |
 
-最后一行是个**显著空洞**:三套主流 taxonomy 都没把"安全 / 隐私 / 反污染"
-当作一等公民。但 [`../papers/mnemonic-sovereignty.md`](../papers/mnemonic-sovereignty.md)
-说明这是个真问题。任何想真正落地的 memory kernel 都应当把它作为独立模块
-对待。
+安全与隐私不在前三轴的同一层级，不等于来源未覆盖：A 的
+[§7.7 Trustworthy Memory](https://arxiv.org/html/2512.13564v2#S7.SS7) 已讨论可信性，
+B 的 [§2.3](https://arxiv.org/html/2603.07670v1#S2.SS3) 将 governance 列为设计目标。
+本仓选择把治理落实为工程职责；相关外部安全综述及版本提示见
+[`meta-surveys.md`](meta-surveys.md)。
 
 ## 不在本页讨论的边界
 
-- **纯 RAG**:RAG 不是 memory —— RAG 是查检索;memory 多了 write path 与
-  state lifecycle。
-- **纯 long-context inference**:长上下文不是 memory —— 它不解决 selective
-  forgetting、versioning、conflict resolution。
-- **纯 vector DB**:vector store 是 substrate(B 套术语),不是 memory
-  kernel 本身。
+以下是比较系统时的检查问题，而非互斥标签：
 
-这些边界本身也是 agent memory 产品边界的常见误区。
-[`products-landscape.md`](products-landscape.md) §D 重复了这条立场。
+- **RAG**：检查系统是否维护交互产生的可更新状态，以及如何决定写、改、删。
+  检索架构可成为 memory 的一部分，名称本身不能证明或排除记忆能力。
+- **Long-context inference**：扩大窗口不自动解决跨任务保留、更新和遗忘；
+  但上下文管理也可实现上述来源中的 working / short-term memory。
+- **Vector DB**：是可能的存储与检索组件；仅有向量库不足以说明完整的记忆生命周期。
+
+A 对相关概念的比较见 [§2.3](https://arxiv.org/html/2512.13564v2#S2.SS3)。
+产品比较还应逐项查看 [`products-landscape.md`](products-landscape.md) 中的证据。

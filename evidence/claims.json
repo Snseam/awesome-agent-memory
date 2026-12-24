@@ -1,0 +1,890 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-24",
+  "review_scope": "Bounded purposive pilot: 10 primary/official sources; no systematic coverage claim; no independent reproduction.",
+  "sources": [
+    {
+      "id": "src-survey-v2",
+      "title": "Memory in the Age of AI Agents",
+      "url": "https://arxiv.org/abs/2512.13564v2",
+      "version": "arXiv:2512.13564v2; 2026-01-13",
+      "evidence_class": "primary_paper",
+      "canonical_path": "papers/memory-in-the-age-of-ai-agents.md",
+      "read_scope": "abstract_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-longmemeval-v2",
+      "title": "LongMemEval",
+      "url": "https://arxiv.org/html/2410.10813v2",
+      "version": "arXiv:2410.10813v2; 2025-03-04",
+      "evidence_class": "primary_paper",
+      "canonical_path": "papers/longmemeval.md",
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-memgpt-v2",
+      "title": "MemGPT",
+      "url": "https://arxiv.org/html/2310.08560v2",
+      "version": "arXiv:2310.08560v2; 2024-02-12",
+      "evidence_class": "primary_paper",
+      "canonical_path": "papers/stubs/memgpt-towards-llms-as-operating-systems.md",
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-generative-agents-v2",
+      "title": "Generative Agents",
+      "url": "https://arxiv.org/html/2304.03442v2",
+      "version": "arXiv:2304.03442v2; 2023-08-06",
+      "evidence_class": "primary_paper",
+      "canonical_path": "papers/stubs/generative-agents-interactive-simulacra-of-human-behavior.md",
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-locomo-acl",
+      "title": "LoCoMo",
+      "url": "https://aclanthology.org/2024.acl-long.747/",
+      "version": "ACL 2024; August 2024",
+      "evidence_class": "primary_paper",
+      "canonical_path": "papers/locomo.md",
+      "read_scope": "abstract_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-prisma-scr",
+      "title": "PRISMA-ScR checklist",
+      "url": "https://www.prisma-statement.org/s/PRISMA-ScR-Fillable-Checklist_11Sept2019.pdf",
+      "version": "2018 guideline; checklist filename 11Sept2019",
+      "evidence_class": "method_guidance",
+      "canonical_path": null,
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-cochrane-lsr",
+      "title": "Cochrane Handbook Chapter 21",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21",
+      "version": "Handbook 6.5.1 (2026)",
+      "evidence_class": "method_guidance",
+      "canonical_path": null,
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-orkg-comparison",
+      "title": "ORKG Comparison Course",
+      "url": "https://academy.orkg.org/courses/comparison-course.html",
+      "version": "undated live documentation; accessed 2026-12-24",
+      "evidence_class": "official_documentation",
+      "canonical_path": null,
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-openalex-works",
+      "title": "OpenAlex Works attributes",
+      "url": "https://help.openalex.org/data/works/attributes/",
+      "version": "live documentation; related_works definition changed October 2026",
+      "evidence_class": "official_documentation",
+      "canonical_path": null,
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    },
+    {
+      "id": "src-nanopublication",
+      "title": "Nanopublication handbook",
+      "url": "https://nanopub.net/docs/handbook/nanopublication/",
+      "version": "page last updated 2026-09-10",
+      "evidence_class": "official_documentation",
+      "canonical_path": null,
+      "read_scope": "selected_sections_checked",
+      "checked_at": "2026-12-24"
+    }
+  ],
+  "claims": [
+    {
+      "id": "CL001",
+      "statement": "该综述的Forms成员是token-level、parametric、latent。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-survey-v2",
+          "locator": "Abstract, forms sentence"
+        }
+      ],
+      "concept_ids": [
+        "taxonomy-axes",
+        "memory-boundary"
+      ],
+      "question_ids": [
+        "RQ01"
+      ],
+      "scope": "作者v2分类",
+      "limitations": "分类提案不等于实验验证。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL002",
+      "statement": "该综述的Functions成员是factual、experiential、working。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-survey-v2",
+          "locator": "Abstract, functions sentence"
+        }
+      ],
+      "concept_ids": [
+        "taxonomy-axes"
+      ],
+      "question_ids": [
+        "RQ01"
+      ],
+      "scope": "作者v2分类",
+      "limitations": "不能用教学应用列表替换作者成员。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL003",
+      "statement": "该综述按formation、evolution、retrieval讨论Dynamics。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-survey-v2",
+          "locator": "Abstract, dynamics sentence"
+        }
+      ],
+      "concept_ids": [
+        "taxonomy-axes",
+        "write-selection"
+      ],
+      "question_ids": [
+        "RQ01"
+      ],
+      "scope": "作者v2分类",
+      "limitations": "课程操作步骤只是内部映射。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL004",
+      "statement": "LongMemEval将信息抽取、多会话推理、时间推理、知识更新、拒答列为五种能力。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Section 3.2, five ability definitions"
+        }
+      ],
+      "concept_ids": [
+        "evaluation",
+        "conflict-update"
+      ],
+      "question_ids": [
+        "RQ04",
+        "RQ05"
+      ],
+      "scope": "LongMemEval基准设计",
+      "limitations": "不涵盖全部生产需求。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL005",
+      "statement": "LongMemEval将系统分为indexing、retrieval、reading三个阶段。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Section 4.1 and Section 4.2"
+        }
+      ],
+      "concept_ids": [
+        "write-selection",
+        "retrieval",
+        "context-budget"
+      ],
+      "question_ids": [
+        "RQ02"
+      ],
+      "scope": "论文分析框架",
+      "limitations": "不是所有记忆系统的唯一分解。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL006",
+      "statement": "作者报告时间范围过滤改善其时间题检索，但依赖时间范围提取器的能力。",
+      "status": "author_report",
+      "claim_type": "comparative",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Section 5.4, Table 4; Appendix E.4"
+        }
+      ],
+      "concept_ids": [
+        "temporal-validity",
+        "retrieval"
+      ],
+      "question_ids": [
+        "RQ04",
+        "RQ05"
+      ],
+      "scope": "LongMemEval_M时间子集；论文指定模型、检索器和Top-k",
+      "limitations": "时间提取错误可删去正确证据；本仓库未复跑。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL007",
+      "statement": "作者报告把记录压成事实的效果随题型而变：总体信息损失与多会话推理收益并存。",
+      "status": "author_report",
+      "claim_type": "comparative",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Introduction experimental insights; Section 5.2"
+        }
+      ],
+      "concept_ids": [
+        "consolidation",
+        "evaluation"
+      ],
+      "question_ids": [
+        "RQ02",
+        "RQ03"
+      ],
+      "scope": "论文value粒度对照",
+      "limitations": "不能解释为压缩总是有益或总是有害。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL008",
+      "statement": "MemGPT区分main context与external context，外部信息需进入当前上下文才能供推理使用。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-memgpt-v2",
+          "locator": "Section 2, opening paragraph"
+        }
+      ],
+      "concept_ids": [
+        "memory-boundary",
+        "context-budget"
+      ],
+      "question_ids": [
+        "RQ01"
+      ],
+      "scope": "MemGPT v2架构",
+      "limitations": "不推导任意模型的性能提升。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL009",
+      "statement": "MemGPT的队列清出后，消息仍在recall storage并能再次读取。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-memgpt-v2",
+          "locator": "Section 2.2, final sentence"
+        }
+      ],
+      "concept_ids": [
+        "forgetting",
+        "context-budget"
+      ],
+      "question_ids": [
+        "RQ04",
+        "RQ07"
+      ],
+      "scope": "该论文queue eviction",
+      "limitations": "移出上下文不等于物理删除或模型遗忘。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL010",
+      "statement": "Generative Agents检索使用relevance、recency、importance；recency基于最近访问时间。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-generative-agents-v2",
+          "locator": "Section 4.1, Recency and retrieval score"
+        }
+      ],
+      "concept_ids": [
+        "retrieval",
+        "temporal-validity"
+      ],
+      "question_ids": [
+        "RQ03",
+        "RQ04"
+      ],
+      "scope": "该sandbox实现",
+      "limitations": "访问新鲜度不是事实有效时间。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL011",
+      "statement": "Generative Agents的reflection保留指向所引memory objects的指针。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-generative-agents-v2",
+          "locator": "Section 4.2, paragraph after insight prompt"
+        }
+      ],
+      "concept_ids": [
+        "provenance",
+        "consolidation",
+        "graph-structure"
+      ],
+      "question_ids": [
+        "RQ02",
+        "RQ07"
+      ],
+      "scope": "该reflection实现",
+      "limitations": "有来源指针不代表推论正确。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL012",
+      "statement": "作者用消融评价observation、planning、reflection对行为可信度的贡献。",
+      "status": "author_report",
+      "claim_type": "comparative",
+      "source_refs": [
+        {
+          "source_id": "src-generative-agents-v2",
+          "locator": "Abstract; Section 6 Controlled Evaluation"
+        }
+      ],
+      "concept_ids": [
+        "evaluation",
+        "consolidation"
+      ],
+      "question_ids": [
+        "RQ03",
+        "RQ05"
+      ],
+      "scope": "交互sandbox中的行为可信度",
+      "limitations": "不等于事实准确性、删除保证或通用任务收益；未独立复跑。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL013",
+      "statement": "LoCoMo构建结合机器生成与人工检查，并用persona和temporal event graphs约束对话。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-locomo-acl",
+          "locator": "Abstract, dataset construction paragraph"
+        }
+      ],
+      "concept_ids": [
+        "graph-structure",
+        "temporal-validity"
+      ],
+      "question_ids": [
+        "RQ03",
+        "RQ05"
+      ],
+      "scope": "ACL 2024数据构建",
+      "limitations": "数据生成图不等于待评系统必须使用图记忆。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL014",
+      "statement": "LoCoMo的评测包含问答、事件摘要和多模态对话生成。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-locomo-acl",
+          "locator": "Abstract, benchmark task sentence"
+        }
+      ],
+      "concept_ids": [
+        "evaluation"
+      ],
+      "question_ids": [
+        "RQ04",
+        "RQ05"
+      ],
+      "scope": "ACL 2024任务范围",
+      "limitations": "不据此声称完成物理删除或权限隔离评测。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL015",
+      "statement": "PRISMA-ScR要求报告可重复的搜索策略和最近检索日期。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-prisma-scr",
+          "locator": "Checklist items 7 and 8, page 1"
+        }
+      ],
+      "concept_ids": [
+        "evaluation",
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "scoping review报告指南",
+      "limitations": "报告完整不自动证明检索覆盖充分。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL016",
+      "statement": "PRISMA-ScR要求说明提取过程、变量定义与筛选排除原因。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-prisma-scr",
+          "locator": "Checklist items 10, 11 and 14, pages 1–2"
+        }
+      ],
+      "concept_ids": [
+        "evaluation",
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "scoping review报告指南",
+      "limitations": "不把指南当作自动证据等级。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL017",
+      "statement": "Cochrane区分持续检索筛选与发布综合更新，后者可按预设结论变化触发。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-cochrane-lsr",
+          "locator": "Sections 21.2.2 and 21.3.5"
+        }
+      ],
+      "concept_ids": [
+        "evaluation"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "living review维护方法",
+      "limitations": "本图谱借鉴过程，不宣称符合临床综述全部要求。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL018",
+      "statement": "Cochrane提醒将新报告关联已纳入研究，避免当成新研究重复计数。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-cochrane-lsr",
+          "locator": "Section 21.3.2, first two paragraphs"
+        }
+      ],
+      "concept_ids": [
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "持续综述中的多报告",
+      "limitations": "论文版本数不等于独立证据数。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL019",
+      "statement": "ORKG按共同研究问题的属性提供可筛选的贡献比较表。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-orkg-comparison",
+          "locator": "Introduction; Possible Goals and Use Cases"
+        }
+      ],
+      "concept_ids": [
+        "graph-structure",
+        "evaluation"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "ORKG文档所述功能",
+      "limitations": "结构化比较不保证研究条件可比。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL020",
+      "statement": "ORKG已发布comparison不可原地改动，更新需创建新版本。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-orkg-comparison",
+          "locator": "Publishing or Saving a Comparison; Updating a Comparison"
+        }
+      ],
+      "concept_ids": [
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "ORKG发布行为",
+      "limitations": "本地JSON借鉴版本可追溯，不依赖ORKG服务。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL021",
+      "statement": "OpenAlex将referenced_works定义为引文，将related_works定义为语义近邻。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-openalex-works",
+          "locator": "Attributes referenced_works and related_works"
+        }
+      ],
+      "concept_ids": [
+        "graph-structure",
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "2026-12-24在线文档",
+      "limitations": "引文和语义近邻均不证明支持、继承或因果。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL022",
+      "statement": "OpenAlex文档说明related_works在2026年10月更换定义并整体重算。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-openalex-works",
+          "locator": "related_works, recomputation paragraph"
+        }
+      ],
+      "concept_ids": [
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ05"
+      ],
+      "scope": "文档声明的索引变更",
+      "limitations": "使用导入关系时应保存定义与抓取时间。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL023",
+      "statement": "Nanopublication分开断言、断言来源和发布记录，区分原主张作者与整理者。",
+      "status": "source_checked",
+      "claim_type": "descriptive",
+      "source_refs": [
+        {
+          "source_id": "src-nanopublication",
+          "locator": "The four parts; The provenance"
+        }
+      ],
+      "concept_ids": [
+        "provenance"
+      ],
+      "question_ids": [
+        "RQ07"
+      ],
+      "scope": "知识发布结构",
+      "limitations": "可追溯性不等于内容真实。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "source_checked",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL024",
+      "statement": "保留派生依赖并使过时派生摘要失效，可能减少更新后的陈旧答案。",
+      "status": "curator_hypothesis",
+      "claim_type": "hypothesis",
+      "source_refs": [
+        {
+          "source_id": "src-generative-agents-v2",
+          "locator": "Section 4.2 provides pointer mechanism, not this proposed outcome"
+        }
+      ],
+      "concept_ids": [
+        "provenance",
+        "conflict-update",
+        "consolidation"
+      ],
+      "question_ids": [
+        "RQ04",
+        "RQ07"
+      ],
+      "scope": "待测：固定生成器和预算、合成偏好变更",
+      "limitations": "原论文没有证明这里提出的失效策略；需运行专题E2。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "hypothesis",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL025",
+      "statement": "按有效时间而非最近访问时间筛选，可能改善当前/历史事实同时存在的任务。",
+      "status": "curator_hypothesis",
+      "claim_type": "hypothesis",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Section 5.4 motivates temporal retrieval; proposed validity policy is curator inference"
+        }
+      ],
+      "concept_ids": [
+        "temporal-validity",
+        "conflict-update"
+      ],
+      "question_ids": [
+        "RQ04"
+      ],
+      "scope": "待测：事件时间与记入时间错位",
+      "limitations": "时间不明或抽取出错时可能损害召回；需运行专题E1。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "hypothesis",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    },
+    {
+      "id": "CL026",
+      "statement": "权限过滤应在检索前后及缓存复用路径验证，才能检出跨用户证据泄漏。",
+      "status": "curator_hypothesis",
+      "claim_type": "hypothesis",
+      "source_refs": [
+        {
+          "source_id": "src-nanopublication",
+          "locator": "The provenance motivates attribution; isolation test is curator proposal"
+        }
+      ],
+      "concept_ids": [
+        "isolation",
+        "evaluation"
+      ],
+      "question_ids": [
+        "RQ07"
+      ],
+      "scope": "待测：合成双用户数据和固定规则回答器",
+      "limitations": "此方法来源不提供agent隔离实验结果；需课程治理测试。",
+      "causal_proof": false,
+      "independently_reproduced": false,
+      "review": {
+        "state": "hypothesis",
+        "checked_at": "2026-12-24",
+        "method": "primary text checked by atlas execution lane; no experimental reproduction"
+      }
+    }
+  ],
+  "relations": [
+    {
+      "id": "REL001",
+      "from": "CL006",
+      "type": "qualifies",
+      "to": "CL025",
+      "source_refs": [
+        {
+          "source_id": "src-longmemeval-v2",
+          "locator": "Section 5.4; Appendix E.4"
+        }
+      ],
+      "scope": "时间范围推断不可靠时，时间筛选假说不能无条件成立。",
+      "comparability": "同为时间筛选机制；目标任务和有效时间政策不同，非直接反证。",
+      "causal_proof": false
+    },
+    {
+      "id": "REL002",
+      "from": "CL011",
+      "type": "motivates",
+      "to": "CL024",
+      "source_refs": [
+        {
+          "source_id": "src-generative-agents-v2",
+          "locator": "Section 4.2 reflection pointers"
+        }
+      ],
+      "scope": "原机制启发依赖失效假说，不提供该策略的实验支持。",
+      "comparability": "机制类比；没有共同结果测量。",
+      "causal_proof": false
+    },
+    {
+      "id": "REL003",
+      "from": "CL009",
+      "type": "distinguishes",
+      "to": "CL008",
+      "source_refs": [
+        {
+          "source_id": "src-memgpt-v2",
+          "locator": "Sections 2 and 2.2"
+        }
+      ],
+      "scope": "同一实现里持久存储与当前上下文是不同层。",
+      "comparability": "同一论文同一架构；概念区分，无效果比较。",
+      "causal_proof": false
+    }
+  ]
+}
