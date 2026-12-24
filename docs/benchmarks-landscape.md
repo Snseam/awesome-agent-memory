@@ -1,5 +1,5 @@
 ---
-date: 2026-11-18
+date: 2026-12-21
 title: Benchmarks landscape — agent memory evaluation by capability and evidence
 status: seed
 language: zh-CN
@@ -21,6 +21,10 @@ language: zh-CN
 |---|---|---|
 | [DejaVuBench](../benchmarks/dejavubench.md) | 跨任务经验迁移与同任务重试 | 摘要级协议；代码和任务仍标为待发布 |
 | [DC-Bench](../benchmarks/dc-bench.md) | 同一观察下，历史差异是否改变正确动作 | 配对恢复/决策指标；作者评测，未独立复现 |
+| [Uproot](../benchmarks/uproot.md) | 忘却后是否仍可沿其他路径重新推导事实 | origin-only；泄漏与附带删除，后端控制待复核 |
+| [My Mom Is Not Your Mom](../benchmarks/mymom-not-your-mom.md) | 不同说话者的上下文指代是否被错误合并 | origin-only；措辞混淆与两项审计待复核 |
+| [Losing Track of Sources](../benchmarks/losing-track-of-sources.md) | 来源撤回后的过保留、过度删减与 support set | paper-author origin-only；无独立复现 |
+| [LangState](../benchmarks/langstate.md) | 多语种修正、未变事实保留与时间边界 | origin-only；artifact 与 license 待审计 |
 
 ## A. 分类地图
 

@@ -19,6 +19,18 @@ removed.
 - By year: 2026=388, 2025=309, 2024=129, 2023=72, 2022=6, 2021=4, 2020=3, 2018=2, 2017=1, undated=75
 - By source-count: 6 sources=6, 5 sources=18, 4 sources=32, 3 sources=66, 2 sources=127, 1 sources=740
 
+## 2026-12-21 weekly radar
+
+These abstract-level seeds use first arXiv submission dates. Results remain
+paper-origin evidence and the linked code/artifacts were not fully audited.
+
+- [CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers](certmem-certain-answers.md) — 2026-12-15 · [arXiv](https://arxiv.org/abs/2612.24625)
+- [Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory](uproot-routes-forgetting.md) — 2026-12-14 · [arXiv](https://arxiv.org/abs/2612.21492)
+- [My Mom Is Not Your Mom](my-mom-is-not-your-mom.md) — 2026-12-16 · [arXiv](https://arxiv.org/abs/2612.25673)
+- [Losing Track of Sources](losing-track-of-sources.md) — 2026-12-17 · [arXiv](https://arxiv.org/abs/2612.28144)
+- [From Relevance to Decision Value](from-relevance-to-decision-value.md) — 2026-12-17 · [arXiv](https://arxiv.org/abs/2612.29081)
+- [Uproot](../benchmarks/uproot.md), [My Mom Is Not Your Mom](../benchmarks/mymom-not-your-mom.md), [Losing Track of Sources](../benchmarks/losing-track-of-sources.md), and [LangState](../benchmarks/langstate.md) — benchmark protocol seeds
+
 ## 2026-12-14 weekly radar
 
 These abstract-level seeds use first arXiv submission dates. Mem-∞ recovers the

@@ -49,6 +49,7 @@ decide what to read before opening the paper index or the product notes.
 |---|---|
 | [`research-radar.md`](research-radar.md) | Generic Radar loop: paper/product/benchmark -> ResearchItem or BenchmarkItem -> ImpactReport -> sandbox -> ADR. |
 | [`weekly-memory-refresh-runbook.md`](weekly-memory-refresh-runbook.md) | Weekly Codex automation contract for source search, subagent review, verification, and PR output. |
+| [December 21 weekly radar](memory-radar-2026-12-21.md) | Source revocation, speaker isolation, forgetting routes and dated product migrations. |
 | [December 14 weekly radar](memory-radar-2026-12-14.md) | Memory ownership, write-path authorization, experience transfer and decision-critical protocols. |
 | [November 30 weekly radar](memory-radar-2026-11-30.md) | Memory utility, lexical evidence expansion, and read/write policy compatibility. |
 | [November 18 research consolidation](memory-radar-2026-11-18.md) | Current research findings, coverage of the PR history and source decisions. |
