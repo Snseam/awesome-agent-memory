@@ -74,9 +74,21 @@ class ReleaseGateTests(unittest.TestCase):
             gate.check_release(self.root, report)
         calls = [list(call.args[1:]) for call in command.call_args_list]
         self.assertEqual(calls[1], ["-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py", "-v"])
-        self.assertEqual(len(calls), 10)
+        self.assertEqual(len(calls), 11)
+        self.assertIn(["scripts/verify_research_map.py"], calls)
         self.assertEqual(sum(args[2:4] == ["run", "all"] for args in calls), 2)
         self.assertEqual(report["checks"][-1]["name"], "zero_budget_score")
+
+    def test_invalid_research_map_stops_before_artifact_checks(self):
+        def command(root, *args):
+            if args == ('scripts/verify_research_map.py',):
+                raise gate.GateFailure('invalid research map')
+        report = {'checks': []}
+        with patch.object(gate, 'run', side_effect=command), patch.object(gate, 'source_hashes') as hashes:
+            with self.assertRaisesRegex(gate.GateFailure, 'invalid research map'):
+                gate.check_release(self.root, report)
+            hashes.assert_not_called()
+        self.assertEqual(report['stage'], 'verify_research_map.py')
 
     def test_main_returns_failure_with_failing_stage(self):
         def fail(root, report):

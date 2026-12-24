@@ -112,7 +112,7 @@ def check_release(root, report):
     # Discover every script regression, including this gate and future navigator tests.
     # Gate tests mock subprocess: discovery never recursively launches this gate.
     stage("script_unit_tests", lambda: run(root, "-m", "unittest", "discover", "-s", "scripts", "-p", "test_*.py", "-v"))
-    for script in ("verify_evidence_atlas.py", "verify_learning_path.py"):
+    for script in ("verify_evidence_atlas.py", "verify_learning_path.py", "verify_research_map.py"):
         stage(script, lambda script=script: run(root, f"scripts/{script}"))
     hashes = source_hashes(root)
     stage("documented_hashes", lambda: documented_hashes(root, hashes), **hashes)

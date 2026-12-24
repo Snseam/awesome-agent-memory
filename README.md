@@ -25,10 +25,10 @@ A source-linked collection for researchers and builders working on long-term mem
 ## Learn and investigate
 
 - **[Learning path](docs/learning/README.en.md)**: a complete Chinese course for beginners with basic Python, with setup, 12 core chapters, 2 advanced chapters and 14 runnable labs. The English page is an orientation.
-- **[Research atlas](docs/research-atlas/README.md)**: explore questions, source-located claims and evidence relations, including hypotheses awaiting tests.
+- **[Research atlas](docs/research-atlas/README.md)**: follow the [research lineage](docs/research-atlas/research-lineage.md), examine design disputes and lifecycle counterexamples, and trace them through source-located claims to the lessons. The [offline evidence navigator](evidence/README.md) exposes the same records to researchers and AI tools.
 - **[Development plan](docs/repository-upgrade-plan.md)**: connect literature synthesis, teaching and machine-readable evidence through shared concepts and independent review.
 
-[Next steps and remaining evidence gaps](docs/next-steps.md) include learner pilots, real-model experiments and broader literature coverage.
+[Next steps and remaining evidence gaps](docs/next-steps.md) prioritize deeper literature coverage; learner pilots are deferred. Real-model experiments and independent reproductions remain unexecuted.
 
 The labs use the Python standard library and synthetic data; no API key is needed. The [verification record](docs/learning/verification.md) separates executed code from real-model and learner validation.
 

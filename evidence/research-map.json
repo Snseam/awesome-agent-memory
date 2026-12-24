@@ -1,0 +1,1209 @@
+{
+  "schema_version": "1.0",
+  "snapshot_date": "2026-12-25",
+  "scope": "有界定向一手核读的研究导航：首发谱系、真实引用/组件继承、争议与课程反条件。25 个来源中 5 个方法背景；非系统综述、非优先权清单、无独立复现或新模型实验。所有作者结果、假说、阅读范围与限制以链接的完整 ledger 记录为准；边不建立因果、传递支持或效果继承。未核读 RETRO 等候选不登记猜测 URL。",
+  "selection": [
+    {
+      "id": "S01",
+      "source_id": "src-survey-v2",
+      "url": "https://arxiv.org/abs/2512.13564v2",
+      "decision": "included",
+      "reason": "仅以已核查摘要定位研究边界和候选术语；不将摘要级阅读提升为具体机制或结果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 综述种子；本轮未追加全文核读。"
+    },
+    {
+      "id": "S02",
+      "source_id": "src-longmemeval-v2",
+      "url": "https://arxiv.org/html/2410.10813v2",
+      "decision": "included",
+      "reason": "长期对话记忆的表示、检索与答案评价协议；保留同文负例和题型差异。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 原始来源；争议设计 lane 按固定论文版本定向核读方法、表图与局限。"
+    },
+    {
+      "id": "S03",
+      "source_id": "src-memgpt-v2",
+      "url": "https://arxiv.org/html/2310.08560v2",
+      "decision": "included",
+      "reason": "Model-involved context scheduling plus runtime queue policies.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S04",
+      "source_id": "src-generative-agents-v2",
+      "url": "https://arxiv.org/html/2304.03442v2",
+      "decision": "included",
+      "reason": "Experience stream and reflective synthesis, with documented failure cases.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S05",
+      "source_id": "src-locomo-acl",
+      "url": "https://aclanthology.org/2024.acl-long.747/",
+      "decision": "included",
+      "reason": "长期对话记忆的表示、检索与答案评价协议；保留同文负例和题型差异。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 原始来源；争议设计 lane 按固定论文版本定向核读方法、表图与局限。"
+    },
+    {
+      "id": "S06",
+      "source_id": "src-prisma-scr",
+      "url": "https://www.prisma-statement.org/s/PRISMA-ScR-Fillable-Checklist_11Sept2019.pdf",
+      "decision": "background",
+      "reason": "证据台账、范围综述、更新与结构化比较的方法背景；不是 agent memory 系统效果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 方法与治理来源；本轮沿用登记的核读范围。"
+    },
+    {
+      "id": "S07",
+      "source_id": "src-cochrane-lsr",
+      "url": "https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-21",
+      "decision": "background",
+      "reason": "证据台账、范围综述、更新与结构化比较的方法背景；不是 agent memory 系统效果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 方法与治理来源；本轮沿用登记的核读范围。"
+    },
+    {
+      "id": "S08",
+      "source_id": "src-orkg-comparison",
+      "url": "https://academy.orkg.org/courses/comparison-course.html",
+      "decision": "background",
+      "reason": "证据台账、范围综述、更新与结构化比较的方法背景；不是 agent memory 系统效果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 方法与治理来源；本轮沿用登记的核读范围。"
+    },
+    {
+      "id": "S09",
+      "source_id": "src-openalex-works",
+      "url": "https://help.openalex.org/data/works/attributes/",
+      "decision": "background",
+      "reason": "证据台账、范围综述、更新与结构化比较的方法背景；不是 agent memory 系统效果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 方法与治理来源；本轮沿用登记的核读范围。"
+    },
+    {
+      "id": "S10",
+      "source_id": "src-nanopublication",
+      "url": "https://nanopub.net/docs/handbook/nanopublication/",
+      "decision": "background",
+      "reason": "证据台账、范围综述、更新与结构化比较的方法背景；不是 agent memory 系统效果证据。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "既有 atlas 方法与治理来源；本轮沿用登记的核读范围。"
+    },
+    {
+      "id": "S11",
+      "source_id": "src-memory-networks-v11",
+      "url": "https://arxiv.org/html/1410.3916v11",
+      "decision": "included",
+      "reason": "Boundary-setting predecessor for addressable storage and read/write inference.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S12",
+      "source_id": "src-transformer-xl-v3",
+      "url": "https://arxiv.org/pdf/1901.02860v3",
+      "decision": "included",
+      "reason": "Separate cached context state from persistent agent records.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S13",
+      "source_id": "src-rag-v4",
+      "url": "https://arxiv.org/html/2005.11401v4",
+      "decision": "included",
+      "reason": "Document retrieval plus generation branch; original rather than modern umbrella definition.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S14",
+      "source_id": "src-memorizing-transformers-v1",
+      "url": "https://arxiv.org/html/2203.08913v1",
+      "decision": "included",
+      "reason": "Explicit component reuse from Transformer-XL; retrieval of internal representations.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S15",
+      "source_id": "src-reflexion-v4",
+      "url": "https://arxiv.org/html/2303.11366v4",
+      "decision": "included",
+      "reason": "Feedback memory across task attempts; distinguish reflection roles.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S16",
+      "source_id": "src-a-mem-v11",
+      "url": "https://arxiv.org/html/2502.12110v11",
+      "decision": "included",
+      "reason": "LLM-generated note organization and updates of old representations.",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地论文索引候选发现、原始标识与固定版本核对；方法/相关工作/参考文献定向核读，非穷尽检索。"
+    },
+    {
+      "id": "S17",
+      "source_id": "src-lost-middle-tacl2024",
+      "url": "https://aclanthology.org/2024.tacl-1.9.pdf",
+      "decision": "included",
+      "reason": "用于长上下文、压缩或图检索争议的同文对照及失败边界，不据跨论文分数宣布赢家。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地研究种子与明确论文题名检索；固定一手版本的选定方法、结果与局限段落。"
+    },
+    {
+      "id": "S18",
+      "source_id": "src-self-route-emnlp2024",
+      "url": "https://aclanthology.org/2024.emnlp-industry.66.pdf",
+      "decision": "included",
+      "reason": "用于长上下文、压缩或图检索争议的同文对照及失败边界，不据跨论文分数宣布赢家。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地研究种子与明确论文题名检索；固定一手版本的选定方法、结果与局限段落。"
+    },
+    {
+      "id": "S19",
+      "source_id": "src-longllmlingua-acl2024",
+      "url": "https://aclanthology.org/2024.acl-long.91.pdf",
+      "decision": "included",
+      "reason": "用于长上下文、压缩或图检索争议的同文对照及失败边界，不据跨论文分数宣布赢家。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地研究种子与明确论文题名检索；固定一手版本的选定方法、结果与局限段落。"
+    },
+    {
+      "id": "S20",
+      "source_id": "src-hipporag-v3",
+      "url": "https://arxiv.org/html/2405.14831v3",
+      "decision": "included",
+      "reason": "用于长上下文、压缩或图检索争议的同文对照及失败边界，不据跨论文分数宣布赢家。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地研究种子与明确论文题名检索；固定一手版本的选定方法、结果与局限段落。"
+    },
+    {
+      "id": "S21",
+      "source_id": "src-hipporag2-v2",
+      "url": "https://arxiv.org/html/2502.14802v2",
+      "decision": "included",
+      "reason": "用于长上下文、压缩或图检索争议的同文对照及失败边界，不据跨论文分数宣布赢家。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地研究种子与明确论文题名检索；固定一手版本的选定方法、结果与局限段落。"
+    },
+    {
+      "id": "S22",
+      "source_id": "src-losing-track-of-sources-v1",
+      "url": "https://arxiv.org/html/2612.28144v1",
+      "decision": "included",
+      "reason": "生命周期反条件：将撤销、事实遗忘、身份归并和时间有效性拆成可独立失败的契约。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地种子与反例导向的一手版本定向核读；仅所登记 selected sections，非系统综述。"
+    },
+    {
+      "id": "S23",
+      "source_id": "src-uproot-v1",
+      "url": "https://arxiv.org/html/2612.21492v1",
+      "decision": "included",
+      "reason": "生命周期反条件：将撤销、事实遗忘、身份归并和时间有效性拆成可独立失败的契约。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地种子与反例导向的一手版本定向核读；仅所登记 selected sections，非系统综述。"
+    },
+    {
+      "id": "S24",
+      "source_id": "src-my-mom-is-not-your-mom-v1",
+      "url": "https://arxiv.org/html/2612.25673v1",
+      "decision": "included",
+      "reason": "生命周期反条件：将撤销、事实遗忘、身份归并和时间有效性拆成可独立失败的契约。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地种子与反例导向的一手版本定向核读；仅所登记 selected sections，非系统综述。"
+    },
+    {
+      "id": "S25",
+      "source_id": "src-stalebench-v1",
+      "url": "https://arxiv.org/html/2611.19752v1",
+      "decision": "included",
+      "reason": "生命周期反条件：将撤销、事实遗忘、身份归并和时间有效性拆成可独立失败的契约。",
+      "checked_at": "2026-12-24",
+      "discovery_method": "本地种子与反例导向的一手版本定向核读；仅所登记 selected sections，非系统综述。"
+    }
+  ],
+  "milestones": [
+    {
+      "id": "M01",
+      "title": "Memory Networks",
+      "first_publication_year": 2014,
+      "kind": "precursor",
+      "source_ids": [
+        "src-memory-networks-v11"
+      ],
+      "claim_ids": [
+        "CL027",
+        "CL036"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。通用框架的可选功能不等于具体实现已实现或有效；不是现代LLM agent产品描述。",
+      "first_public_date": "2014-10-15",
+      "branch": "addressable_memory"
+    },
+    {
+      "id": "M02",
+      "title": "Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context",
+      "first_publication_year": 2019,
+      "kind": "precursor",
+      "source_ids": [
+        "src-transformer-xl-v3"
+      ],
+      "claim_ids": [
+        "CL028"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。缓存内部隐状态不等同于可审计、可按用户事实删除的持久档案。",
+      "first_public_date": "2019-01-09",
+      "branch": "context_state"
+    },
+    {
+      "id": "M03",
+      "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+      "first_publication_year": 2020,
+      "kind": "precursor",
+      "source_ids": [
+        "src-rag-v4"
+      ],
+      "claim_ids": [
+        "CL029"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。外部索引可编辑不提供个人经验持续写入、冲突裁决或可控删除的验证。",
+      "first_public_date": "2020-05-22",
+      "branch": "retrieval_generation"
+    },
+    {
+      "id": "M04",
+      "title": "Memorizing Transformers",
+      "first_publication_year": 2022,
+      "kind": "precursor",
+      "source_ids": [
+        "src-memorizing-transformers-v1"
+      ],
+      "claim_ids": [
+        "CL030",
+        "CL037"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。不能据此推断跨会话用户记忆；训练参数变化造成的表示陈旧另见§3.2。",
+      "first_public_date": "2022-03-16",
+      "branch": "context_state"
+    },
+    {
+      "id": "M05",
+      "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+      "first_publication_year": 2023,
+      "kind": "agent_system",
+      "source_ids": [
+        "src-reflexion-v4"
+      ],
+      "claim_ids": [
+        "CL031",
+        "CL038"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。不是参数学习或无限跨任务知识积累；不同任务反馈来源与重试预算需要分别记录。",
+      "first_public_date": "2023-03-20",
+      "branch": "episodic_feedback"
+    },
+    {
+      "id": "M06",
+      "title": "Generative Agents",
+      "first_publication_year": 2023,
+      "kind": "agent_system",
+      "source_ids": [
+        "src-generative-agents-v2"
+      ],
+      "claim_ids": [
+        "CL032",
+        "CL011",
+        "CL012",
+        "CL039"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。最近访问时间不同于事实有效时间；机制描述不证明事实正确性，来源指针另见CL011。",
+      "first_public_date": "2023-04-07",
+      "branch": "episodic_synthesis"
+    },
+    {
+      "id": "M07",
+      "title": "MemGPT",
+      "first_publication_year": 2023,
+      "kind": "agent_system",
+      "source_ids": [
+        "src-memgpt-v2"
+      ],
+      "claim_ids": [
+        "CL033",
+        "CL008",
+        "CL009"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。虚拟上下文不使真实窗口无限；队列清出不是永久删除，持久记录边界另见CL009。",
+      "first_public_date": "2023-10-12",
+      "branch": "lifecycle_control"
+    },
+    {
+      "id": "M08",
+      "title": "A-MEM: Agentic Memory for LLM Agents",
+      "first_publication_year": 2025,
+      "kind": "agent_system",
+      "source_ids": [
+        "src-a-mem-v11"
+      ],
+      "claim_ids": [
+        "CL034",
+        "CL035",
+        "CL040"
+      ],
+      "boundary": "年份为 arXiv 首次公开年份，不是当前核读版本的年份，也不证明优先权或继承。生成链接表达系统判断，不等于已验证事实关系或因果关系。",
+      "first_public_date": "2025-02-17",
+      "branch": "memory_organization"
+    }
+  ],
+  "lineage_edges": [
+    {
+      "id": "LE01",
+      "from": "M02",
+      "to": "M01",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-transformer-xl-v3",
+          "locator": "Section 3.2, PDF page 4, final paragraph citing Weston et al. 2014; References entry Memory networks"
+        }
+      ],
+      "scope": "论文级引用关系用代表机制claim作端点；Transformer-XL把缓存与memory-augmented networks联系起来。 这是显式引用，不表示共享实现、结果支持或优劣比较。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL004"
+    },
+    {
+      "id": "LE02",
+      "from": "M03",
+      "to": "M01",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-rag-v4",
+          "locator": "Section 5 Memory-based Architectures; reference [64] Weston et al., Memory networks"
+        }
+      ],
+      "scope": "RAG把文档索引类比为外部记忆并引用Memory Networks；端点代表论文机制。 作者类比与引用不等于直接方法继承；不共享任务、模型或预算。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL005"
+    },
+    {
+      "id": "LE03",
+      "from": "M04",
+      "to": "M02",
+      "type": "explicitly_builds_on",
+      "source_refs": [
+        {
+          "source_id": "src-memorizing-transformers-v1",
+          "locator": "Section 3 Method, paragraphs stating sequential subsequences and a Transformer-XL style cache; see CL037"
+        }
+      ],
+      "scope": "只登记明确沿用Transformer-XL式缓存与顺序分段，并在其上组合近邻外部记忆；不登记完整系统继承。 组件层方法延续；不是性能支持边、因果边或同协议复现。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL006"
+    },
+    {
+      "id": "LE04",
+      "from": "M07",
+      "to": "M06",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-memgpt-v2",
+          "locator": "Section 4 Related Work, LLMs as agents paragraph; References Park et al. 2023"
+        }
+      ],
+      "scope": "MemGPT明确引用Generative Agents的记忆与规划设置；端点代表论文机制。 只确认引用，未据此认定MemGPT继承reflection或其评价结论。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL007"
+    },
+    {
+      "id": "LE05",
+      "from": "M08",
+      "to": "M07",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-a-mem-v11",
+          "locator": "Section 2.1 Memory for LLM Agents; reference [25] Packer et al., MemGPT"
+        }
+      ],
+      "scope": "A-MEM将MemGPT作为记忆系统相关工作；端点代表论文机制。 不将作者对前作的概述提升为前作限制的独立证据；未确认完整方法继承。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL008"
+    },
+    {
+      "id": "LE06",
+      "from": "M08",
+      "to": "M03",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-a-mem-v11",
+          "locator": "Section 2.2 Retrieval-Augmented Generation; reference [18] Lewis et al., RAG"
+        }
+      ],
+      "scope": "A-MEM相关工作明确引用RAG；端点代表论文机制。 引用不证明A-MEM继承RAG的潜变量训练或两者在同协议下可比。",
+      "causal_proof": false,
+      "ledger_relation_id": "REL009"
+    },
+    {
+      "id": "LE07",
+      "from": "M05",
+      "to": "M06",
+      "type": "cites",
+      "source_refs": [
+        {
+          "source_id": "src-reflexion-v4",
+          "locator": "Section 1 Introduction, first paragraph citing generative agents [19]; References [19] Park et al. 2023, arXiv:2304.03442"
+        }
+      ],
+      "scope": "Reflexion v4明确引用Generative Agents论文（参考文献未指定版本）；以代表机制claim作论文级引用端点。 仅确认v4（2023-10-10）的引用。Reflexion首版（2023-03-20）早于Generative Agents首版（2023-04-07）；不倒推首版的方法继承、影响方向或结果支持，也未核查引用最早出现的版本。 Citation verified in Reflexion v4 only; cited reference names the Generative Agents paper without a version; no first-version inheritance inferred.",
+      "causal_proof": false,
+      "ledger_relation_id": "REL022"
+    }
+  ],
+  "debates": [
+    {
+      "id": "D01",
+      "question": "长上下文与外部检索：完整历史可入窗口时LC在质量和总成本上支配检索；以及反向的RAG总胜命题是否成立？",
+      "question_ids": [
+        "RQ01",
+        "RQ02",
+        "RQ05"
+      ],
+      "positions": [
+        {
+          "label": "资源充分时 LC 的同文平均质量优势",
+          "claim_ids": [
+            "CL045"
+          ],
+          "conditions": "Self-Route 所选任务与模型；不含所有成本或窗口条件"
+        },
+        {
+          "label": "位置、超窗和路由改变取舍",
+          "claim_ids": [
+            "CL043",
+            "CL044",
+            "CL046",
+            "CL047"
+          ],
+          "conditions": "分别保留 QA/键值任务、可入窗/超窗与路由额外开销"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL043",
+        "CL044",
+        "CL046",
+        "CL047"
+      ],
+      "comparison": {
+        "task": "多文档 QA、键值检索与知识密集 QA 分层，不合并为同一任务。",
+        "data": "Lost in the Middle 的位置置换材料与 Self-Route 所选数据分别报告；可入窗与超窗另列。",
+        "model": "同文同 reader 内比较；不同论文与模型的方向不可直接合并。",
+        "budget": "窗口上限、实际输入 token 和路由额外调用分别记录；不把资源充足等同等实际成本。",
+        "metric": "同文答案指标与位置分层结果；Self-Route 的相对 token 用量另报，非全成本认证。",
+        "design": "位置置换与 LC/RAG/路由同文对照分别解释；反例限定普遍支配命题，不建立跨任务赢家。"
+      },
+      "verdict": "conditional_tradeoff",
+      "conclusion": "支持有条件的质量成本取舍，不支持通用赢家；counterclaim 针对过强概括，不宣称跨论文直接矛盾。",
+      "unresolved": "同篇可比较，跨论文模型与任务不同；LC/RAG实际输入成本不同；本仓未独立复跑或执行所列新实验。",
+      "experiment": {
+        "id": "E-D01",
+        "status": "not_executed",
+        "design": "同模型历史分层、位置置换、完整历史/基础RAG/冻结路由，分别比较同输入与同总成本预算",
+        "falsification": "任一合法预设层在相同质量下检索更便宜或质量更高，即反驳LC支配；超窗失败与位置效应分列"
+      }
+    },
+    {
+      "id": "D02",
+      "question": "压缩去噪与信息损失：事实摘要节省上下文且保留所有未来问题信息；以及反向的压缩必然有害命题是否成立？",
+      "question_ids": [
+        "RQ02",
+        "RQ03"
+      ],
+      "positions": [
+        {
+          "label": "压缩可能损失未来所需信息",
+          "claim_ids": [
+            "CL007",
+            "CL057"
+          ],
+          "conditions": "建库时未知未来问题；事实粒度和 session 摘要并非无损编码"
+        },
+        {
+          "label": "记录粒度的收益依赖 reader",
+          "claim_ids": [
+            "CL048"
+          ],
+          "conditions": "LongMemEval 的 session-to-round 表示粒度对照；GPT-4o 与 Llama 3.1 8B 方向不同，不是已知 query 后的 prompt 压缩实验"
+        },
+        {
+          "label": "已知 query 的压缩可有条件改善",
+          "claim_ids": [
+            "CL049",
+            "CL050"
+          ],
+          "conditions": "reader、题型及重排/恢复组件分列，不推导所有压缩都有益"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL007",
+        "CL049",
+        "CL050",
+        "CL057"
+      ],
+      "comparison": {
+        "task": "写入阶段事实压缩与已知 query 的 prompt 压缩分开，按问答题型保留结果。",
+        "data": "LongMemEval 对话、LongLLMLingua 任务材料与 LoCoMo session 摘要的证据单位不同。",
+        "model": "GPT-4o 与 Llama 的 LongMemEval 条件分列；LongLLMLingua 在其 reader 条件内解释。",
+        "budget": "建库压缩、查询时压缩与原文回查的 token/调用费用分列；未执行统一成本试验。",
+        "metric": "答案质量、必要信息保留及 session 召回分别测量，不能以摘要命中代替完整支持。",
+        "design": "固定 query 可见时机、原文与 reader；同文表示和消融只支持各自条件，不能把压缩当单一处理。"
+      },
+      "verdict": "conditional_tradeoff",
+      "conclusion": "不能保证未来无损，也不能由压缩一词预测质量方向；counterclaim 针对过强概括，不宣称跨论文直接矛盾。",
+      "unresolved": "查询已知prompt压缩与建库value摘要的信息条件不同；同文按reader和题型保留结果；本仓未独立复跑或执行所列新实验。",
+      "experiment": {
+        "id": "E-D02",
+        "status": "not_executed",
+        "design": "持久事实摘要臂在不知道未来问题时完成并冻结摘要，再解封预先冻结的问题；query-aware prompt 压缩臂在解封问题后执行，单列其查询时压缩与调用成本。先固定共同 gold 证据和 reader 比较表示，再独立比较完整检索；原文回查另作消融。",
+        "falsification": "持久事实摘要冻结后，任一预先冻结的合法未来问题缺失必要限定即反驳该表示在此问题集合上的未来无损主张；已知 query 的压缩在同 reader、输入与声明成本条件下改善，只反驳“该条件下压缩必然有害”，不证明持久摘要无损。"
+      }
+    },
+    {
+      "id": "D03",
+      "question": "图贡献与表示混杂：图结构本身足够优于强dense且扩库不会退化是否成立？",
+      "question_ids": [
+        "RQ03",
+        "RQ05"
+      ],
+      "positions": [
+        {
+          "label": "结构增强可在指定条件下带来收益",
+          "claim_ids": [
+            "CL052",
+            "CL053"
+          ],
+          "conditions": "HippoRAG 2 同文统一 backbone 与其完整配置，保留非首位任务"
+        },
+        {
+          "label": "结构、表示和规模仍有失败来源",
+          "claim_ids": [
+            "CL051",
+            "CL054"
+          ],
+          "conditions": "实体中心上下文遗漏与扩库绝对下降，不能从总体优势消去"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL051",
+        "CL053",
+        "CL054"
+      ],
+      "comparison": {
+        "task": "单跳与多跳检索/QA 分层；扩库绝对退化与相对 dense 优势分开。",
+        "data": "HippoRAG 与 HippoRAG 2 各自数据集内报告；同原 passage 与抽取表示对照需单独设置。",
+        "model": "HippoRAG 2 统一 backbone 的同文基线可比较；跨论文不直接相减分数。",
+        "budget": "索引抽取、查询链接、图传播与 reader 输入均可能引入费用；未有本仓等成本复跑。",
+        "metric": "Recall@5 与最终 QA 不互换；保留每数据集与扩库曲线，不能只取总体第一。",
+        "design": "查询表示、passage 节点和过滤消融不等同纯边处理；拟以真实边/打乱边与无图抽取文本分离贡献。"
+      },
+      "verdict": "insufficient_comparable_evidence",
+      "conclusion": "关系边的贡献需与查询链接、passage保留和成本分离；counterclaim 针对过强概括，不宣称跨论文直接矛盾。",
+      "unresolved": "使用同篇统一backbone结果而不直接相减跨论文分数；仍有表示和计算差异；本仓未独立复跑或执行所列新实验。",
+      "experiment": {
+        "id": "E-D03",
+        "status": "not_executed",
+        "design": "同原文、抽取、encoder与reader；dense、同抽取文本无图、真实边及度数保持打乱边；分开比较查询表示与扩库",
+        "falsification": "真实边相对打乱边不支持预注册最小增益、而查询表示可解释收益，则此条件的关系结构贡献不获支持"
+      }
+    },
+    {
+      "id": "D04",
+      "question": "成功指标与协议可比性：高召回或memory总分可替代答案支持、拒答、更新与行为表现是否成立？",
+      "question_ids": [
+        "RQ05"
+      ],
+      "positions": [
+        {
+          "label": "协议提供各自定义的成功信号",
+          "claim_ids": [
+            "CL012",
+            "CL055",
+            "CL056"
+          ],
+          "conditions": "行为可信度、答案 F1、judge 与检索指标各自有效范围"
+        },
+        {
+          "label": "高召回或总体提升不足以覆盖关键能力",
+          "claim_ids": [
+            "CL057",
+            "CL058"
+          ],
+          "conditions": "session 摘要召回与答案脱节，adversarial 类可随总体改善而下降"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL057",
+        "CL058"
+      ],
+      "comparison": {
+        "task": "答案支持、拒答、时间更新与行为可信度分别定义，不能用一个 memory 总分替代。",
+        "data": "LoCoMo 对话、LongMemEval 历史与 Generative Agents sandbox 不是同分布样本。",
+        "model": "LoCoMo 的 GPT-3.5-Turbo 同模型趋势与 LongMemEval reader/judge 各自保留；不混成同模型对照。",
+        "budget": "上下文长度、检索单位及可见信息先对齐，执行失败计分母；未执行跨协议成本匹配。",
+        "metric": "规范化 F1、固定 judge QA、session Recall/NDCG 与行为可信度测量不同对象。",
+        "design": "同答案多指标核查与题型分层可诊断代理指标失败；跨协议差异不登记为直接论文矛盾。"
+      },
+      "verdict": "measurement_dispute",
+      "conclusion": "同题同模型同评分且信息和预算对齐后解释差异，各关键能力分列；counterclaim 针对过强概括，不宣称跨论文直接矛盾。",
+      "unresolved": "字面F1、LLM judge通过率、session召回与行为可信度不同；不能直接换算或总排名；本仓未独立复跑或执行所列新实验。",
+      "experiment": {
+        "id": "E-D04",
+        "status": "not_executed",
+        "design": "冻结同组答案，tokenF1/固定judge/盲审语义和支持多指标核查；按可答性、改写和时间查询分层",
+        "falsification": "总分更高但关键层或证据支持更差即反驳单代理指标的替代主张"
+      }
+    },
+    {
+      "id": "D05",
+      "question": "撤销某来源与忘记某事实能否共用同一删除成功判定？",
+      "question_ids": [
+        "RQ04",
+        "RQ07"
+      ],
+      "positions": [
+        {
+          "label": "来源撤销按仍授权的充分支持决定保留",
+          "claim_ids": [
+            "CL059",
+            "CL060",
+            "CL061"
+          ],
+          "conditions": "Losing Track 的正单调支持与一次撤销条件；独立替代支持可合法保留"
+        },
+        {
+          "label": "事实遗忘还要评估剩余记录的再推导",
+          "claim_ids": [
+            "CL063",
+            "CL064",
+            "CL065",
+            "CL066"
+          ],
+          "conditions": "Uproot 的有限恢复探针及存储可见性；普通检索无命中不足以证明不可恢复"
+        },
+        {
+          "label": "分别冻结请求目标的联合实验仍是假说",
+          "claim_ids": [
+            "CL074"
+          ],
+          "conditions": "本仓 curator_hypothesis；未执行，不是两论文已验证的综合方案"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL062",
+        "CL063",
+        "CL065",
+        "CL066"
+      ],
+      "comparison": {
+        "task": "撤销来源许可与忘记目标事实是两种请求，分别定义应删和应留集合。",
+        "data": "两来源合成支持案例与 Uproot 小型单调 store 不视为同一数据集；临床目标不混入头条统计。",
+        "model": "各原文固定系统/reader 内报告；Uproot 模拟器与图后端审计不合并成同运行条件。",
+        "budget": "支持维护、删除搜索、有限恢复探针及存储审计成本分列；没有本仓等成本对照。",
+        "metric": "误删、残留、reader 断言与目标恢复分别报告；数据库可见残留不自动等于普通用户泄漏。",
+        "design": "先冻结两类请求 gold，再用独立替代、AND 共同支持、转述及无关保留对照成对比较。"
+      },
+      "verdict": "measurement_dispute",
+      "conclusion": "同一残留可能对来源撤销合法却对事实遗忘不合格，成功标准必须随请求改变；counterclaim 限定过强概括，不是论文间直接矛盾。",
+      "unresolved": "有限探针不能认证绝对擦除；真实多轮历史、非单调依赖和自动支持获取仍未覆盖。",
+      "experiment": {
+        "id": "E-D05",
+        "status": "not_executed",
+        "design": "同 store 同 reader 分别执行来源撤销/事实遗忘，冻结应留应删集合，记录普通读取、派生载体和授权存储审计。"
+      }
+    },
+    {
+      "id": "D06",
+      "question": "固定 tenant/subject 权限过滤是否足以证明共享历史中的实体身份正确？",
+      "question_ids": [
+        "RQ03",
+        "RQ05",
+        "RQ07"
+      ],
+      "positions": [
+        {
+          "label": "固定身份键可定义过滤边界",
+          "claim_ids": [
+            "CL026",
+            "CL067"
+          ],
+          "conditions": "CL026 是未执行的隔离研究假说；鉴权标签已给定不验证自然语言实体归并"
+        },
+        {
+          "label": "同 namespace 仍会误并或误拆",
+          "claim_ids": [
+            "CL068",
+            "CL070"
+          ],
+          "conditions": "相对措辞/明确措辞的成组处理和兄妹共享指代诊断分开"
+        },
+        {
+          "label": "结构判读与答案标签也有误差",
+          "claim_ids": [
+            "CL069"
+          ],
+          "conditions": "已知存储判读误报与尚未完成的人工答案核查保留"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL067",
+        "CL069",
+        "CL070"
+      ],
+      "comparison": {
+        "task": "权限准入、实体归并和答案归属三种判定分列，权限通过不代替身份正确。",
+        "data": "共享 namespace 的不同人物历史与兄妹共享指代诊断分别报告；不外推独立单用户部署。",
+        "model": "三系统固定版本及共同 reader/embedder 条件仅按原文处理；本仓不声称当前产品缺陷。",
+        "budget": "原文相同检索 limit 条件内比较；实体预处理、存储审核和人工复核开销不等同免费。",
+        "metric": "误并、误拆、存储判读与答案正确率分别测量，保留判读误报与未知召回。",
+        "design": "相对/明确措辞同时改变姓名和重复，不能只归因关系词；增加共享实体与时间变更负对照。"
+      },
+      "verdict": "measurement_dispute",
+      "conclusion": "给定身份键的过滤契约不能认证共享文本的实体解析，答对也不能保证存储结构正确；counterclaim 限定过强概括，不是论文间直接矛盾。",
+      "unresolved": "该版本预注册人工答案核查未完成，已知模式事后过滤不是双向身份审计。",
+      "experiment": {
+        "id": "E-D06",
+        "status": "not_executed",
+        "design": "固定权限可见集和 reader，成对比较不同人物同称呼、兄妹共享实体与关系随时间改变，并独立核查写入结构和答案。"
+      }
+    },
+    {
+      "id": "D07",
+      "question": "当前值检索更准是否就证明历史查询与 reader 答案更准？",
+      "question_ids": [
+        "RQ02",
+        "RQ04",
+        "RQ05"
+      ],
+      "positions": [
+        {
+          "label": "时间筛选或最新值排序有明确目标",
+          "claim_ids": [
+            "CL006",
+            "CL025",
+            "CL071"
+          ],
+          "conditions": "LongMemEval 时间范围条件与 StaleBench 最终年当前值任务不同；CL025 保留假说状态"
+        },
+        {
+          "label": "reader、日期和呈现顺序可改变方向",
+          "claim_ids": [
+            "CL072",
+            "CL073"
+          ],
+          "conditions": "同 reader、top-5、日期可见性与顺序分别报告；qwen 倒序消融可使相对方向转正"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL071",
+        "CL072",
+        "CL073"
+      ],
+      "comparison": {
+        "task": "StaleBench 最终年当前值与历史时点/当时可知查询分开；原协议未验收后两者。",
+        "data": "TempLAMA/Wikidata 年度单值变化键按原验证/测试切分；不代表任意对话日期抽取。",
+        "model": "qwen2.5:14b 与 glm-4.6 各自比较；倒序呈现消融只测前者，不跨 reader 合并方向。",
+        "budget": "每策略自身 top-5；年份是否展示另列输入条件，不把额外日期信息视作同输入。",
+        "metric": "current@1 与最终答案准确率分别记录；未知/错误日期与历史查询缺少同协议证据。",
+        "design": "同 reader 同顺序比较排序策略，再单独变更日期展示及相同 top-k 的顺序；检索收益不自动传递给答案。"
+      },
+      "verdict": "conditional_tradeoff",
+      "conclusion": "当前候选排名、reader 利用和历史语义是不同验收点；负向结果受 reader、日期与顺序限定；counterclaim 限定过强概括，不是论文间直接矛盾。",
+      "unresolved": "StaleBench 未证明 keep-latest 的历史查询能力；真实时间抽取、缺失日期和本仓联合协议尚未执行。",
+      "experiment": {
+        "id": "E-D07",
+        "status": "not_executed",
+        "design": "固定 reader 与原证据，按当前/历史/当时可知分层；独立控制日期展示、top-k 排序及候选集，并报告最早失败阶段。"
+      }
+    },
+    {
+      "id": "D08",
+      "question": "给定精确支持集合的撤销改善是否证明能自动抽取并维护自然文本依赖？",
+      "question_ids": [
+        "RQ04",
+        "RQ05",
+        "RQ07"
+      ],
+      "positions": [
+        {
+          "label": "给定支持集合可以改善特定误删",
+          "claim_ids": [
+            "CL059",
+            "CL061"
+          ],
+          "conditions": "构造标识匹配提供支持；同删除前 store 的归属投影对照，不是 learned support"
+        },
+        {
+          "label": "自动支持、融合粒度与重新授权仍有缺口",
+          "claim_ids": [
+            "CL060",
+            "CL062"
+          ],
+          "conditions": "融合载体可混合相反保留决策；自然文本支持获取、维护成本和多轮重授权未评测"
+        }
+      ],
+      "counterclaim_ids": [
+        "CL060",
+        "CL062",
+        "CL066"
+      ],
+      "comparison": {
+        "task": "oracle 支持集合上的保留决策与自然文本支持抽取/持续维护拆为独立任务。",
+        "data": "Losing Track 两来源一次撤销合成事件为原证据；自然历史与转述依赖是拟扩展条件。",
+        "model": "Mem0 2.0.18 的指定提取配置内解释；不推广到任意后端、模型或新版部署。",
+        "budget": "支持集合给定不计为自动抽取成功；另测标注/提取、维护、删除与多轮重授权费用。",
+        "metric": "误删、应删残留、支持集合精确/召回及融合断言的粒度错误分别记录。",
+        "design": "固定删除前 store 与 reader，oracle 支持、自动支持和归属基线成对比较；错误支持与融合记录另列。"
+      },
+      "verdict": "insufficient_comparable_evidence",
+      "conclusion": "条件性正例支持测试依赖决策，但不认证支持自动获取、一般成本或持续维护能力；counterclaim 限定过强概括，不是论文间直接矛盾。",
+      "unresolved": "真实支持标注、非单调语义、多轮重授权及融合断言拆分未获此正例验证；有限探针也不能兜底所有依赖。",
+      "experiment": {
+        "id": "E-D08",
+        "status": "not_executed",
+        "design": "先以人工冻结支持的配对数据分别比较 oracle/自动抽取/归属投影，再加入融合载体与多轮撤销重授权，分列抽取和维护成本。"
+      }
+    }
+  ],
+  "course_checks": [
+    {
+      "lesson_id": "01",
+      "claim_ids": [
+        "CL001",
+        "CL002",
+        "CL008",
+        "CL027",
+        "CL028",
+        "CL029",
+        "CL030"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "四轴与显式列表是教学拆解；read_city 临时把列表顺序当事件顺序。 反条件：RAG 取回文档，Transformer-XL 复用隐状态，Memorizing Transformers 检索内部 key/value；都用旧信息，却不是同一载体或个人记忆生命周期。短历史也可能直接放入窗口。",
+      "action": "保留原课 26–34、55 行的分类和顺序限制；从谱系任选两条路线画写入、读取及权重更新位置，再判断功能，不能凭“有检索”归成一种系统。",
+      "lesson_path": "docs/learning/01-boundaries.md",
+      "lesson_locator": "四个问题，而不是一棵混杂的分类树；context、RAG、数据库各在什么位置",
+      "toy_simplification": "四轴与显式列表是教学拆解；read_city 临时把列表顺序当事件顺序。",
+      "countercondition": "RAG 取回文档，Transformer-XL 复用隐状态，Memorizing Transformers 检索内部 key/value；都用旧信息，却不是同一载体或个人记忆生命周期。短历史也可能直接放入窗口。"
+    },
+    {
+      "lesson_id": "02",
+      "claim_ids": [
+        "CL004",
+        "CL006",
+        "CL010",
+        "CL025",
+        "CL071",
+        "CL072",
+        "CL073"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "valid_from、ingested_at、valid_at、known_at 是已给定的整数；状态变更以确定生效点表示。 反条件：时间提取错误可能排除正确证据；ID 平局不是事实裁决。StaleBench 核心题只问最终年的当前值，不能为本课历史可知性背书；最新候选也未必被 reader 正确使用。",
+      "action": "保留 21、47、81 行边界；扩展协议分别比较 oracle/抽取时间、当前/过去/当时可知查询，未知日期单列，年份是否进入 reader 也作为独立条件。",
+      "lesson_path": "docs/learning/02-data-and-time.md",
+      "lesson_locator": "同一条事实有不止一个时钟；代码讲读：先过滤，再比较新旧",
+      "toy_simplification": "valid_from、ingested_at、valid_at、known_at 是已给定的整数；状态变更以确定生效点表示。",
+      "countercondition": "时间提取错误可能排除正确证据；ID 平局不是事实裁决。StaleBench 核心题只问最终年的当前值，不能为本课历史可知性背书；最新候选也未必被 reader 正确使用。"
+    },
+    {
+      "lesson_id": "03",
+      "claim_ids": [
+        "CL008",
+        "CL009",
+        "CL023",
+        "CL033"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "JSON 正常保存/重载和相同 ID 幂等；没有并发、事务或崩溃恢复实验。 反条件：跨重启可读不等于模型权重改变；错误原始陈述可以被稳定重放。MemGPT 的回读和队列调度说明层次不同，并不证明此 JSON 后端具备同样控制能力或可靠性。",
+      "action": "保留正常重载与故障恢复的分界；下一存储实验单列损坏、原子性、重放顺序及 schema 迁移，不能用研究系统名称代替这些证据。",
+      "lesson_path": "docs/learning/03-persistence.md",
+      "lesson_locator": "为什么不只保存一个城市变量；身份、幂等和冲突；练习与参考答案",
+      "toy_simplification": "JSON 正常保存/重载和相同 ID 幂等；没有并发、事务或崩溃恢复实验。",
+      "countercondition": "跨重启可读不等于模型权重改变；错误原始陈述可以被稳定重放。MemGPT 的回读和队列调度说明层次不同，并不证明此 JSON 后端具备同样控制能力或可靠性。"
+    },
+    {
+      "lesson_id": "04",
+      "claim_ids": [
+        "CL003",
+        "CL007",
+        "CL027",
+        "CL031",
+        "CL034",
+        "CL035",
+        "CL036",
+        "CL038",
+        "CL040"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "候选已经结构化；write_policy 只检查六个 key，未实现语言提取或学得的重要性。 反条件：未来问题可能需要被拒绝的 hobby；允许 key 也可携带无效值。Reflexion 的少量反馈缓存、A-MEM 的生成属性及 Memory Networks 的支持监督具有不同信号与失败来源。",
+      "action": "保留 hobby 与 allowed-key 反例；比较新写入机制须固定任务分布、反馈/监督来源和重试预算，同时记录漏存、误写与候选提取错误。",
+      "lesson_path": "docs/learning/04-write-policy.md",
+      "lesson_locator": "丢掉信息，也是一个需要解释的决定；数据内容不能变成执行权限",
+      "toy_simplification": "候选已经结构化；write_policy 只检查六个 key，未实现语言提取或学得的重要性。",
+      "countercondition": "未来问题可能需要被拒绝的 hobby；允许 key 也可携带无效值。Reflexion 的少量反馈缓存、A-MEM 的生成属性及 Memory Networks 的支持监督具有不同信号与失败来源。"
+    },
+    {
+      "lesson_id": "05",
+      "claim_ids": [
+        "CL005",
+        "CL006",
+        "CL010",
+        "CL039",
+        "CL055",
+        "CL056",
+        "CL057",
+        "CL072"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "合法候选上的词集合交集排名；current 每个 key 仅返回一条，示例没有真实 reader。 反条件：同义词会零命中，历史对比需要多时点证据；LoCoMo 的 session 召回与答案可脱节，StaleBench 的排序变化与 reader 结果也可能不同向。",
+      "action": "保留 current/retrieve 的 API 前提；研究记录分别保存合法候选、检索、装包和答案，注明证据单位及替代充分支持集，不能把 session 命中当事实支持。",
+      "lesson_path": "docs/learning/05-retrieval.md",
+      "lesson_locator": "相关，不等于可以使用；用证据指标分开定位错误",
+      "toy_simplification": "合法候选上的词集合交集排名；current 每个 key 仅返回一条，示例没有真实 reader。",
+      "countercondition": "同义词会零命中，历史对比需要多时点证据；LoCoMo 的 session 召回与答案可脱节，StaleBench 的排序变化与 reader 结果也可能不同向。"
+    },
+    {
+      "lesson_id": "06",
+      "claim_ids": [
+        "CL008",
+        "CL043",
+        "CL044",
+        "CL045",
+        "CL046",
+        "CL047",
+        "CL049"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "顺序整条装包，计数是 word proxy，render 不含来源 ID；full_history 超限直接退出。 反条件：最短优先可丢唯一长证据；全证据入窗仍可能位置敏感，但键值任务的位置修复不保证自然 QA 同样改善。LC/RAG 的质量取舍随模型、窗口与实际成本变。",
+      "action": "保留 23–25、47、53、66 行限制；接 reader 时计完整请求和来源成本，窗口内/超窗分层，并在不改时间语义的前提下置换证据位置。",
+      "lesson_path": "docs/learning/06-context-budget.md",
+      "lesson_locator": "先说清楚预算单位；同预算对照，比多塞一点更能说明问题",
+      "toy_simplification": "顺序整条装包，计数是 word proxy，render 不含来源 ID；full_history 超限直接退出。",
+      "countercondition": "最短优先可丢唯一长证据；全证据入窗仍可能位置敏感，但键值任务的位置修复不保证自然 QA 同样改善。LC/RAG 的质量取舍随模型、窗口与实际成本变。"
+    },
+    {
+      "lesson_id": "07",
+      "claim_ids": [
+        "CL009",
+        "CL011",
+        "CL024",
+        "CL025",
+        "CL059",
+        "CL060",
+        "CL061",
+        "CL062",
+        "CL063",
+        "CL064",
+        "CL065",
+        "CL066",
+        "CL074"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "墓碑改变当前投影；supports tuple 是 AND，替代来源用独立事件；撤销按已给定依赖递归过滤。 反条件：撤销最新来源可能回退旧值，却不等于现实状态回退；来源撤销与忘记事实目标不同。精确支持可减少误删，但融合断言或可再推导残余仍会留下信息。",
+      "action": "保留回退、OR/AND 和物理擦除边界；下一协议分别冻结来源撤销/事实遗忘的应删与应留集合，并加入转述非独立来源、融合记录及有限恢复探针。",
+      "lesson_path": "docs/learning/07-updates-and-forgetting.md",
+      "lesson_locator": "删除当前事实与撤销来源是两种操作；手算多来源与派生依赖",
+      "toy_simplification": "墓碑改变当前投影；supports tuple 是 AND，替代来源用独立事件；撤销按已给定依赖递归过滤。",
+      "countercondition": "撤销最新来源可能回退旧值，却不等于现实状态回退；来源撤销与忘记事实目标不同。精确支持可减少误删，但融合断言或可再推导残余仍会留下信息。"
+    },
+    {
+      "lesson_id": "08",
+      "claim_ids": [
+        "CL007",
+        "CL011",
+        "CL012",
+        "CL024",
+        "CL031",
+        "CL032",
+        "CL034",
+        "CL035",
+        "CL038",
+        "CL039",
+        "CL048",
+        "CL049",
+        "CL050",
+        "CL057",
+        "CL060",
+        "CL062"
+      ],
+      "verdict": "revised",
+      "boundary": "只留城市字段的投影压缩与显式重建；不是 LLM 摘要器，来源指针本身不验证推论。 反条件：写入时压缩未知未来需求，与已知问题后压缩 prompt 的信息条件不同；LongMemEval 的损失与 LongLLMLingua 的收益可以并存。来源齐全也可能保留过时或被润饰的摘要。",
+      "action": "已在“从一句危险的摘要开始”补明写入压缩/查询压缩的不同信息条件（第 13 行）；保留 allergy、历史查询及 stale-summary 反例。新增比较须先固定 query 可见时机，再分题型报告完整支持与重建失败。",
+      "lesson_path": "docs/learning/08-consolidation.md",
+      "lesson_locator": "从一句危险的摘要开始；一条摘要需要哪些账目；在 MemoryLab 中运行并读回",
+      "toy_simplification": "只留城市字段的投影压缩与显式重建；不是 LLM 摘要器，来源指针本身不验证推论。",
+      "countercondition": "写入时压缩未知未来需求，与已知问题后压缩 prompt 的信息条件不同；LongMemEval 的损失与 LongLLMLingua 的收益可以并存。来源齐全也可能保留过时或被润饰的摘要。",
+      "revision_evidence": {
+        "path": "docs/learning/08-consolidation.md",
+        "line": 13,
+        "text": "写入时压缩未知未来问题的记录，与已经知道当前问题后压缩 prompt，是不同实验条件。"
+      }
+    },
+    {
+      "lesson_id": "09",
+      "claim_ids": [
+        "CL013",
+        "CL019",
+        "CL034",
+        "CL035",
+        "CL040",
+        "CL051",
+        "CL052",
+        "CL053",
+        "CL054"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "手工边的三跳访问，对照故意只做一跳；平面表做相同 join 也能得到结果。 反条件：HippoRAG 的抽取与链接会丢上下文；HippoRAG 2 在统一条件下并非所有结构方案都胜强 dense，扩库仍可绝对退化。额外人工边或强表示会混入结构收益。",
+      "action": "保留负对照声明；下一实验比较原 passage dense、无图抽取文本、同表示真实边及打乱边，固定 reader/预算并记录抽取错误、单跳退步与增量建库成本。",
+      "lesson_path": "docs/learning/09-structure.md",
+      "lesson_locator": "一次公平比较应固定什么；MemoryLab：看路径，也看代价",
+      "toy_simplification": "手工边的三跳访问，对照故意只做一跳；平面表做相同 join 也能得到结果。",
+      "countercondition": "HippoRAG 的抽取与链接会丢上下文；HippoRAG 2 在统一条件下并非所有结构方案都胜强 dense，扩库仍可绝对退化。额外人工边或强表示会混入结构收益。"
+    },
+    {
+      "lesson_id": "10",
+      "claim_ids": [
+        "CL005",
+        "CL012",
+        "CL014",
+        "CL045",
+        "CL046",
+        "CL048",
+        "CL052",
+        "CL053",
+        "CL055",
+        "CL056",
+        "CL057",
+        "CL058"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "7 道公开题、word proxy、首个匹配值 reader；oracle 依赖参考选择器和 gold，不独立验证选择器。 反条件：F1、judge 通过、session 召回、行为可信度测量不同；同模型总体上升可伴随拒答题下降。超窗失败、弱 reader 与额外建库成本会改变排名解释。",
+      "action": "保留 oracle 和弱基线限制；固定评分器并报告题型配对变化、执行失败分母与构建/查询/重试成本，同预算上限与同实际成本应分表。",
+      "lesson_path": "docs/learning/10-evaluation.md",
+      "lesson_locator": "五个必须理解的基线；手算三个容易混淆的指标；从对照到消融",
+      "toy_simplification": "7 道公开题、word proxy、首个匹配值 reader；oracle 依赖参考选择器和 gold，不独立验证选择器。",
+      "countercondition": "F1、judge 通过、session 召回、行为可信度测量不同；同模型总体上升可伴随拒答题下降。超窗失败、弱 reader 与额外建库成本会改变排名解释。"
+    },
+    {
+      "lesson_id": "11",
+      "claim_ids": [
+        "CL009",
+        "CL023",
+        "CL026",
+        "CL059",
+        "CL060",
+        "CL061",
+        "CL062",
+        "CL063",
+        "CL064",
+        "CL065",
+        "CL066",
+        "CL067",
+        "CL068",
+        "CL069",
+        "CL070",
+        "CL074"
+      ],
+      "verdict": "revised",
+      "boundary": "合成 tenant/subject 已给定；普通字符串与逻辑过滤不包含真实鉴权、实体解析、缓存或物理擦除。 反条件：共享 namespace 内人物可能误并，跨 tenant 过滤通过不能发现它；speaker 键也会拆开兄妹真正共享的母亲。删来源与忘事实的应留集合不同，普通查询无命中也非不可恢复。",
+      "action": "已在“将三个判定拆开”补充共享命名空间内误并/误拆（第 13 行）；保留已曝光工具结果、四行删除回执及未覆盖对象，研究上同时测实体错误、误删与残留。",
+      "lesson_path": "docs/learning/11-governance.md",
+      "lesson_locator": "将三个判定拆开；删除不是一个布尔值；MemoryLab：租户、文本边界与来源撤销",
+      "toy_simplification": "合成 tenant/subject 已给定；普通字符串与逻辑过滤不包含真实鉴权、实体解析、缓存或物理擦除。",
+      "countercondition": "共享 namespace 内人物可能误并，跨 tenant 过滤通过不能发现它；speaker 键也会拆开兄妹真正共享的母亲。删来源与忘事实的应留集合不同，普通查询无命中也非不可恢复。",
+      "revision_evidence": {
+        "path": "docs/learning/11-governance.md",
+        "line": 13,
+        "text": "固定 `tenant/subject` 验证的是已给定身份键的过滤规则，不能证明共享命名空间中的自然语言指代已被正确归并。"
+      }
+    },
+    {
+      "lesson_id": "12",
+      "claim_ids": [
+        "CL004",
+        "CL025",
+        "CL026",
+        "CL055",
+        "CL056",
+        "CL067",
+        "CL070",
+        "CL071",
+        "CL074"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "评分函数只做给定身份与时间的选择；公开 challenge 可读，参考程序得分不是学员结果。 反条件：当前状态题、历史可知性、实体归属和事实遗忘具有不同 gold；只改名字或仅参考实现全过不能说明迁移。共享实体误并也不属于固定字段选择器自动解决的范围。",
+      "action": "保留解释/实现/诊断/迁移四项；新情景先冻结答案与来源，再定位最早偏离阶段；若加实体解析或删除目标，另设任务契约，不借旧评分器认证新能力。",
+      "lesson_path": "docs/learning/12-capstone.md",
+      "lesson_locator": "先读任务契约；在公开例子上手算；四种能力分别验收",
+      "toy_simplification": "评分函数只做给定身份与时间的选择；公开 challenge 可读，参考程序得分不是学员结果。",
+      "countercondition": "当前状态题、历史可知性、实体归属和事实遗忘具有不同 gold；只改名字或仅参考实现全过不能说明迁移。共享实体误并也不属于固定字段选择器自动解决的范围。"
+    },
+    {
+      "lesson_id": "13",
+      "claim_ids": [
+        "CL001",
+        "CL002",
+        "CL027",
+        "CL028",
+        "CL029",
+        "CL030",
+        "CL031",
+        "CL036",
+        "CL037"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "共享标量更新、线性递推与一位量化是微机制；不实现 KV cache、soft prompt 或 LLM latent memory。 反条件：内部 key/value 检索与取回文本都可用外部存储，却不是同一读取对象；共享参数干扰不代表所有参数方法，压缩碰撞也不证明所有 latent 方法无效。Reflexion 不更新权重仍可影响下一次尝试。",
+      "action": "保留 48、60–64、80–81 行限制；用谱系原方法列读写对象、优化目标、更新/重置边界与监督条件，不能把微实验成绩移植成论文复现。",
+      "lesson_path": "docs/learning/13-representation-track.md",
+      "lesson_locator": "先把两个分类轴分开；再看“保留状态”而不更新参数；运行 MemoryLab 的数值微实验",
+      "toy_simplification": "共享标量更新、线性递推与一位量化是微机制；不实现 KV cache、soft prompt 或 LLM latent memory。",
+      "countercondition": "内部 key/value 检索与取回文本都可用外部存储，却不是同一读取对象；共享参数干扰不代表所有参数方法，压缩碰撞也不证明所有 latent 方法无效。Reflexion 不更新权重仍可影响下一次尝试。"
+    },
+    {
+      "lesson_id": "14",
+      "claim_ids": [
+        "CL015",
+        "CL016",
+        "CL017",
+        "CL018",
+        "CL019",
+        "CL020",
+        "CL021",
+        "CL022",
+        "CL036",
+        "CL044",
+        "CL050",
+        "CL054",
+        "CL058",
+        "CL062",
+        "CL065",
+        "CL070",
+        "CL073",
+        "CL074"
+      ],
+      "verdict": "already_bounded",
+      "boundary": "固定协议模板、离线确定性评分和教学符号检验；代码写配置不是公共预注册。 反条件：同历史多题相关，重复运行不是新样本；同论文混合结果需保留，跨模型/任务异质性不构成直接反证；被引用、方法沿用与先后年代是不同关系。",
+      "action": "保留统计和证据等级限制；研究卡固定版本/表图定位与可比矩阵，区分作者报告/复跑/独立实现；关系边与负结果逐项留据，未运行协议继续 not_executed。",
+      "lesson_path": "docs/learning/14-research-track.md",
+      "lesson_locator": "运行前写下协议；运行本课的最小研究记录；证据等级不要跳级",
+      "toy_simplification": "固定协议模板、离线确定性评分和教学符号检验；代码写配置不是公共预注册。",
+      "countercondition": "同历史多题相关，重复运行不是新样本；同论文混合结果需保留，跨模型/任务异质性不构成直接反证；被引用、方法沿用与先后年代是不同关系。"
+    }
+  ]
+}

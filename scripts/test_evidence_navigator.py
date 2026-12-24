@@ -160,6 +160,54 @@ class NavigatorTests(unittest.TestCase):
                     self.assertEqual(result.stdout, '')
                     self.assertEqual(json.loads(result.stderr), {'error': 'curriculum: expected object'})
 
+    def test_map_preserves_status_scope_and_explicit_links_only(self):
+        from test_verify_research_map import fixture
+        document = fixture()
+        claims = list(self.nav.claims.values())[:2]
+        source = next(iter(self.nav.sources))
+        for row in document['milestones']:
+            row['claim_ids'] = [claims[0]['id']]
+            row['source_ids'] = [source]
+        document['debates'][0]['positions'][0]['claim_ids'] = [claims[0]['id']]
+        document['debates'][0]['counterclaim_ids'] = [claims[1]['id']]
+        self.nav.research_map = document
+        result = self.nav.map(debate='d')
+        self.assertEqual(result['research_map']['debates'], document['debates'])
+        self.assertEqual(result['research_map']['milestones'], [])
+        self.assertEqual(result['research_map']['lineage_edges'], [])
+        self.assertEqual(result['relations'], [])
+        self.assertEqual(result['context_claims'], [])
+        self.assertEqual(result['claims'], sorted(claims, key=lambda row: row['id']))
+        for row in result['claims']:
+            self.assertEqual(row, self.nav.claims[row['id']])
+        for row in result['sources']:
+            self.assertEqual(row, self.nav.sources[row['id']])
+        milestone = self.nav.map(milestone='m1')
+        self.assertEqual(milestone['research_map']['milestones'], [document['milestones'][0]])
+        self.assertEqual(milestone['claims'], [claims[0]])
+        for kwargs in ({'debate': 'missing'}, {'milestone': 'missing'}, {'debate': 'd', 'milestone': 'm1'}):
+            with self.subTest(kwargs=kwargs), self.assertRaises(ValueError):
+                self.nav.map(**kwargs)
+
+    def test_map_validation_is_opt_in_and_rejects_malformed_document(self):
+        # Existing commands must work even when a fixture has no map file.
+        original = Path.read_text
+        def missing_map(path, *args, **kwargs):
+            if path.name == 'research-map.json':
+                raise FileNotFoundError('map intentionally absent')
+            return original(path, *args, **kwargs)
+        with patch.object(Path, 'read_text', missing_map):
+            self.assertTrue(load().claims)
+            with self.assertRaises(FileNotFoundError):
+                load(include_map=True)
+        def invalid_map(path, *args, **kwargs):
+            if path.name == 'research-map.json':
+                return '[]'
+            return original(path, *args, **kwargs)
+        with patch.object(Path, 'read_text', invalid_map):
+            with self.assertRaisesRegex(ValueError, 'invalid research map'):
+                load(include_map=True)
+
     def test_validation_failure_prevents_navigation(self):
         with patch('evidence_navigator.validate', return_value=['fixture invalid']), self.assertRaises(ValueError):
             load()

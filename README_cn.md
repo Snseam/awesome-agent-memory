@@ -25,10 +25,10 @@
 ## 学习与研究
 
 - **[完整中文教程](docs/learning/README.md)**：适合会基础 Python 的初学者，包含环境准备、12 章核心课程、2 章进阶和 14 个可运行实验。
-- **[研究地图](docs/research-atlas/README.md)**：沿问题、原文证据和主张关系阅读，查看争议、假说与尚未执行的检验。
+- **[研究地图](docs/research-atlas/README.md)**：沿[研究脉络](docs/research-atlas/research-lineage.md)理解机制变化，核对设计争议、生命周期反例及其与教程的关系。[离线证据导航](evidence/README.md)让研究者和 AI 查询同一份证据。
 - **[建设方案](docs/repository-upgrade-plan.md)**：课程、文献综合与机器可读证据共享概念，并通过交叉审阅维护。
 
-[后续建设清单](docs/next-steps.md)列出试学、真实模型实验、文献覆盖与发布形式的剩余工作及验收条件。
+[后续建设清单](docs/next-steps.md)优先推进文献覆盖；真实试学后续安排。真实模型实验与外部独立复现尚未执行。
 
 教程实验使用标准库和合成数据，无需 API key。[验证记录](docs/learning/verification.md)区分代码运行、真实模型评测和学员试学。
 

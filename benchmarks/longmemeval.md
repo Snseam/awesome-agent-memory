@@ -42,7 +42,7 @@ memory_modules:
   - evaluator-benchmark
   - retriever-reranker
   - dream-consolidator
-last_revised: 2026-11-18
+last_revised: 2026-12-25
 ---
 
 # LongMemEval
@@ -57,8 +57,9 @@ knowledge update, temporal reasoning, and abstention.
 ## Dataset / Scale
 
 The local full note records 500 human-annotated QA items, two context scales,
-and seven question types. LongMemEval_S covers a single-session scale around
-115k tokens; LongMemEval_M covers 500 sessions at roughly 1.5M tokens.
+and seven question types. LongMemEval_S has multi-session histories of approximately 115k tokens per
+question (about 50 sessions in v2 §3.4); M has 500 sessions at roughly 1.5M tokens.
+See [v2 §3.2–3.4](https://arxiv.org/html/2410.10813v2).
 
 ## Protocol
 
@@ -68,7 +69,7 @@ points for value, key, query, and reading. This makes it a direct input for
 
 ## Metrics and Judging
 
-The benchmark uses ground-truth answers and LLM-as-judge scoring. Any reuse
+The benchmark uses ground-truth answers and LLM-as-judge scoring (v2 §3.3: gpt-4o-2024-08-06). Any reuse
 should keep the judge model, subset, and question type visible.
 
 ## Baselines and Reported Results
@@ -80,8 +81,8 @@ size and filler-conversation leakage risk.
 
 ## Validity / Contamination / License Caveats
 
-The local note flags subgroup error bars, LLM-as-judge bias, and possible
-training contamination as the main caveats. Do not use small subgroup deltas as
+Subgroup uncertainty, judge bias and possible training contamination require
+separate checks; this note supplies no measured error bars or confirmed contamination. Do not use small subgroup deltas as
 strong evidence without independent reruns.
 
 ## Comparability Notes

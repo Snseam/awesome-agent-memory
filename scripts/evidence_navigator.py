@@ -15,7 +15,7 @@ BOUNDARY = ('Navigation only: source checks are not truth certification; author 
             'Relations do not establish causal proof or transitive support. No input is modified.')
 
 
-def load(root=ROOT):
+def load(root=ROOT, include_map=False):
     """Read fixed repository inputs only; reject symlinks escaping the repository."""
     root = Path(root).resolve()
 
@@ -36,12 +36,19 @@ def load(root=ROOT):
     errors = validate(concepts, ledger, root) + validate_manifest(curriculum, root)
     if errors:
         raise ValueError('invalid repository inputs: ' + '; '.join(errors))
-    return Navigator(concepts, ledger, curriculum)
+    research_map = None
+    if include_map:
+        from verify_research_map import validate_research_map
+        research_map = read('evidence/research-map.json')
+        errors = validate_research_map(research_map, ledger, curriculum)
+        if errors:
+            raise ValueError('invalid research map: ' + '; '.join(errors))
+    return Navigator(concepts, ledger, curriculum, research_map)
 
 
 class Navigator:
     """Navigate validated documents; callers must validate before constructing directly."""
-    def __init__(self, concepts, ledger, curriculum):
+    def __init__(self, concepts, ledger, curriculum, research_map=None):
         self.concepts = {row['id']: row for row in concepts['concepts']}
         self.sources = {row['id']: row for row in ledger['sources']}
         self.claims = {row['id']: row for row in ledger['claims']}
@@ -49,6 +56,7 @@ class Navigator:
         self.lessons = curriculum['lessons']
         self.snapshot = ledger['snapshot_date']
         self.review_scope = ledger['review_scope']
+        self.research_map = research_map
 
     @staticmethod
     def require(values, allowed, label):
@@ -77,6 +85,50 @@ class Navigator:
             'sources': [self.sources[sid] for sid in sorted(source_ids)],
             'concepts': [self.concepts[cid] for cid in sorted(concept_ids)], **details,
         }
+
+    def map(self, *, debate=None, milestone=None):
+        """Return explicit links only, preserving every linked evidence record."""
+        if self.research_map is None:
+            raise ValueError('research map has not been loaded')
+        if debate is not None and milestone is not None:
+            raise ValueError('debate and milestone filters are mutually exclusive')
+        document = self.research_map
+        milestones = {row['id']: row for row in document['milestones']}
+        debates = {row['id']: row for row in document['debates']}
+        if debate is not None:
+            self.require([debate], debates, 'debate')
+        if milestone is not None:
+            self.require([milestone], milestones, 'milestone')
+        sections = {name: list(document[name]) for name in
+                    ('selection', 'milestones', 'lineage_edges', 'debates', 'course_checks')}
+        if debate is not None or milestone is not None:
+            sections = {name: [] for name in sections}
+            sections['debates' if debate is not None else 'milestones'] = [
+                debates[debate] if debate is not None else milestones[milestone]]
+        claim_ids, source_ids = set(), set()
+        for row in sections['milestones']:
+            claim_ids.update(row['claim_ids'])
+            source_ids.update(row['source_ids'])
+        for row in sections['debates']:
+            claim_ids.update(row['counterclaim_ids'])
+            for position in row['positions']:
+                claim_ids.update(position['claim_ids'])
+        for row in sections['course_checks']:
+            claim_ids.update(row['claim_ids'])
+        for row in sections['selection']:
+            if row['source_id'] is not None:
+                source_ids.add(row['source_id'])
+        for row in sections['lineage_edges']:
+            source_ids.update(self.refs(row))
+        result = self.response('map', claim_ids, [],
+                               filters={'debate': debate, 'milestone': milestone},
+                               research_map={'schema_version': document['schema_version'],
+                                             'snapshot_date': document['snapshot_date'],
+                                             'scope': document['scope'], **sections},
+                               traversal='explicit selected-record links only; no inferred closure')
+        source_ids.update(row['id'] for row in result['sources'])
+        result['sources'] = [self.sources[sid] for sid in sorted(source_ids)]
+        return result
 
     def query(self, *, question=(), concept=(), source=(), status=()):
         filters = {'question': sorted(set(question)), 'concept': sorted(set(concept)),
@@ -138,10 +190,14 @@ def main(argv=None):
         query.add_argument('--' + field, action='append', default=[])
     commands.add_parser('show', help='claim and its one-hop relation context').add_argument('claim_id')
     commands.add_parser('impact', help='bounded review candidates for a source').add_argument('source_id')
+    map_command = commands.add_parser('map', help='explicit research map links; no inferred closure')
+    filters = map_command.add_mutually_exclusive_group()
+    filters.add_argument('--debate')
+    filters.add_argument('--milestone')
     args = vars(parser.parse_args(argv))
     command = args.pop('command')
     try:
-        navigator = load()
+        navigator = load(include_map=command == 'map')
         result = getattr(navigator, command)(**args)
     except (OSError, ValueError, TypeError, KeyError) as exc:
         print(json.dumps({'error': str(exc)}, ensure_ascii=False, sort_keys=True), file=sys.stderr)
