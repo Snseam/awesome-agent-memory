@@ -12,7 +12,7 @@ memory_modules:
   - parser-chunker
   - memorydiff-generator
 status: full
-last_revised: 2026-12-21
+last_revised: 2026-12-28
 archive: archives/graphiti-overview.md
 ---
 
@@ -160,3 +160,9 @@ introduces a breaking migration: non-empty `group_id`, dedicated node/edge
 namespaces and one search API. It also documents record updates, edge operations
 and MCP/REST 1.0 transports. These are maintainer-reported release behaviors,
 not independent quality or performance evidence. [Release](https://github.com/getzep/graphiti/releases/tag/v1.0.1)
+
+## 2026-12-27 · MCP Server 2.0.0
+
+This is an MCP-server release using **Graphiti Core 1.0.1**, not Core 2.0. Data-reading and data-changing tools require explicit per-call groups; community summaries are rebuilt through a separate operation. Supported transports are HTTP and stdio. Explicit group selection does not establish caller authorization. Migration and deployed behavior were not tested locally.
+
+Sources: [release](https://github.com/getzep/graphiti/releases/tag/mcp-v2.0.0), [pinned migration guide](https://github.com/getzep/graphiti/blob/e7f2d977168703674f27f09adf8c5a496b19148f/MIGRATION.md). Published December 27 at 23:00 UTC (December 28 in Asia/Shanghai).

@@ -1,5 +1,5 @@
 ---
-date: 2026-11-22
+date: 2026-12-28
 title: Products landscape — agent memory by domain × audience
 status: working-spec
 language: zh-CN
@@ -16,6 +16,18 @@ language: zh-CN
 
 入库/拒绝理由见 [`product-discovery-log.md`](product-discovery-log.md),跨产品
 架构模式见 [`product-memory-architectures.md`](product-memory-architectures.md)。
+
+## 2026-12-28 official-source refresh
+
+Five existing notes updated; counts remain **46 product notes and 45 source archives**:
+
+- [Hindsight](../products/hindsight.md#2026-12-2122--sessions-retention-and-sweep-repair): Sessions retention/hooks and the follow-up sweep fix.
+- [Cognee](../products/cognee.md#2026-12-2224--file-lessons-and-review-controls): file lessons and review controls, with the planning-memory limitation.
+- [Graphiti](../products/graphiti.md#2026-12-27--mcp-server-200): MCP 2.0 over Core 1.0.1; group selection is not authorization.
+- [Oracle](../products/oracle-ai-agent-memory.md#2026-12-21--database-agent-memory-2611): filtering/index controls; no scale or latency conclusion.
+- [Zep](../products/zep.md#2026-12-2122--v4-deletion-and-connector-behavior): announced v4 behavior, subject to rollout.
+
+All remain vendor/maintainer `product_behavior`. [Source decisions and review limits](memory-radar-2026-12-28.md).
 
 ## 2026-12-14 official-source refresh
 

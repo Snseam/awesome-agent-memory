@@ -19,6 +19,19 @@ removed.
 - By year: 2026=388, 2025=309, 2024=129, 2023=72, 2022=6, 2021=4, 2020=3, 2018=2, 2017=1, undated=75
 - By source-count: 6 sources=6, 5 sources=18, 4 sources=32, 3 sources=66, 2 sources=127, 1 sources=740
 
+## 2026-12-28 weekly radar
+
+Five new papers and one prior-watchlist backfill; dates are first arXiv submissions.
+Evidence remains paper-origin, with the reading scope recorded in each seed.
+
+- [Super-Mem: A Structure-Preserving Agent Memory Framework for Long-Term Large Language Model Agents](super-mem.md) — 2026-12-21 · [arXiv](https://arxiv.org/abs/2612.34056)
+- [Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents](memorax-w1.md) — 2026-12-22 · [arXiv](https://arxiv.org/abs/2612.37536)
+- [CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration](comate.md) — 2026-12-23 · [arXiv](https://arxiv.org/abs/2612.38711)
+- [Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory](auth2state.md) — 2026-12-24 · [arXiv](https://arxiv.org/abs/2612.40465)
+- [Decomposing the Residue of Deletion Requests in Agent Memory](remnant-deletion-residue.md) — 2026-12-24 · [arXiv](https://arxiv.org/abs/2612.41075)
+- [Build on Recall: Query-reusable Just-in-Time Construction for On-Device Agent Memory](build-on-recall.md) — 2026-12-14 · [arXiv](https://arxiv.org/abs/2612.21580) · backfill
+- [Auth2State](../benchmarks/auth2state.md) and [Remnant](../benchmarks/remnant.md) — origin-only protocol seeds; artifact release/audit remains open.
+
 ## 2026-12-21 weekly radar
 
 These abstract-level seeds use first arXiv submission dates. Results remain

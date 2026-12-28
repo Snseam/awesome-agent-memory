@@ -13,7 +13,7 @@ memory_modules:
   - retriever-reranker
   - dream-consolidator
 status: full
-last_revised: 2026-12-21
+last_revised: 2026-12-28
 archive: archives/cognee-overview.md
 ---
 
@@ -104,3 +104,9 @@ The official release adds MCP session tools intended for Claude Code memory
 loops and a quality gate for lesson storage. It also fixes empty-graph recall
 and refuses session writes when the session owner is unknown. These are vendor-affiliated release
 behaviors; no independent benchmark conclusion follows. [Release](https://github.com/topoteretes/cognee/releases/tag/v1.6.14)
+
+## 2026-12-22/24 · File lessons and review controls
+
+v1.6.18 documents file-stamped lessons and file-specific lookup. v1.6.19 adds per-call session-distillation selection, passes that mode through automatic improvement, and adds review configuration/batching and conflict-review preservation fixes. Batching bounds loaded facts, **not total planning memory**; the latter can scale with the dataset. These are maintainer release and documentation claims, not measured quality or memory-footprint improvements.
+
+Sources: [v1.6.18](https://github.com/topoteretes/cognee/releases/tag/v1.6.18), [v1.6.19](https://github.com/topoteretes/cognee/releases/tag/v1.6.19), [planning-memory clarification](https://github.com/topoteretes/cognee/commit/daaf9f52d1275714cb4f0054c7b785e318de2f92).

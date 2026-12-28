@@ -1,6 +1,6 @@
 ---
 title: Benchmark catalog — agent-memory evaluation protocols
-date: 2026-12-21
+date: 2026-12-28
 status: seed
 language: zh-CN
 ---
@@ -28,6 +28,8 @@ official repository, dataset card, or independent reproduction.
 
 | Benchmark | Status | Origin | Task family | Capabilities | Primary local anchor | Claim coverage |
 |---|---|---|---|---|---|---|
+| Auth2State | seed | paper-origin | personalized authorization | decisions / state / use / expiry | [`auth2state.md`](auth2state.md) | origin only |
+| Remnant | seed | paper-origin | controlled deletion residue | copies / lineage / independent support | [`remnant.md`](remnant.md) | origin only; artifacts promised |
 | LongMemEval | full | paper-origin | long-term chat memory | retrieval / update / temporal / abstention | [`longmemeval.md`](longmemeval.md) | yes |
 | LongMemEval-V2 | seed | paper-origin | customized environment experience | state / workflow / gotchas / premise awareness | [`longmemeval-v2.md`](longmemeval-v2.md) | origin and derived factual-recall study |
 | LoCoMo | seed | paper-origin | very long-term conversational memory | retrieval / temporal / causal | [`locomo.md`](locomo.md) | yes |

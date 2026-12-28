@@ -13,7 +13,7 @@ memory_modules:
   - dream-consolidator
   - evaluator-benchmark
 status: seed
-last_revised: 2026-11-30
+last_revised: 2026-12-28
 archive: archives/hindsight-overview.md
 ---
 
@@ -181,3 +181,9 @@ and [same-content retain overlap fix, PR #6433](https://github.com/vectorize-io/
 ## 2026-11-24 · v1.3.0
 
 维护方称重提取保留事实最初的 retain 日期，MCP 客户端初始化时收到各 bank 的说明。（product_behavior）[发布记录](https://github.com/vectorize-io/hindsight/releases/tag/v1.3.0)
+
+## 2026-12-21/22 · Sessions retention and sweep repair
+
+The official v1.4.0 release expands Sessions API integration across coding-agent harnesses and adds bank-specific session retention and hooks. Retention does not delete unsaved turns; post-append/search hooks are best-effort rather than rollback guarantees. v1.4.1 fixes the session-sweep crash in v1.4.0 and Hermes session routing/tool-result isolation. These are maintainer-documented behaviors, not independently tested durability or privacy guarantees.
+
+Sources: [v1.4.0](https://github.com/hindsightai/hindsight/releases/tag/v1.4.0), [v1.4.1](https://github.com/hindsightai/hindsight/releases/tag/v1.4.1), [retention/hooks PR](https://github.com/hindsightai/hindsight/pull/7734). The former `vectorize-io` repository redirects to `hindsightai`; this is the same product.

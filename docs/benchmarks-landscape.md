@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21
+date: 2026-12-28
 title: Benchmarks landscape — agent memory evaluation by capability and evidence
 status: seed
 language: zh-CN
@@ -19,6 +19,8 @@ language: zh-CN
 
 | 基准 | 观测对象 | 证据边界 |
 |---|---|---|
+| [Auth2State](../benchmarks/auth2state.md) | 授权决策、存储状态与后续使用 | origin-only；模拟时钟与模型子集，artifact 待审计 |
+| [Remnant](../benchmarks/remnant.md) | 删除后的副本、派生链与独立支持残留 | origin-only；合成强提示场景，代码与结果待发布核验 |
 | [DejaVuBench](../benchmarks/dejavubench.md) | 跨任务经验迁移与同任务重试 | 摘要级协议；代码和任务仍标为待发布 |
 | [DC-Bench](../benchmarks/dc-bench.md) | 同一观察下，历史差异是否改变正确动作 | 配对恢复/决策指标；作者评测，未独立复现 |
 | [Uproot](../benchmarks/uproot.md) | 忘却后是否仍可沿其他路径重新推导事实 | origin-only；泄漏与附带删除，后端控制待复核 |

@@ -1430,3 +1430,39 @@ events:
     comparability_notes: "Cases, outputs and offline verifier announced without a direct URL; experiment code on author request. Artifacts/licenses unverified; English reader."
     evidence_refs: ["benchmarks/langstate.md", "https://arxiv.org/abs/2612.21429", "https://arxiv.org/pdf/2612.21429"]
     extract_confidence: "medium"
+  - event_id: "auth2state-origin-2026"
+    benchmark_id: "auth2state"
+    source_kind: "paper"
+    source_id: "benchmarks/auth2state.md"
+    source_date: "2026-12-24"
+    actor: "Auth2State authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "Decision, state and use are audited against personal authorization across controlled write paths."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "Mem0 2.2.1, simulated expiry clock; five models use only ten personas; artifacts unaudited."
+    evidence_refs: ["benchmarks/auth2state.md", "https://arxiv.org/abs/2612.40465", "https://arxiv.org/html/2612.40465v1"]
+    extract_confidence: "medium"
+  - event_id: "remnant-origin-2026"
+    benchmark_id: "remnant"
+    source_kind: "paper"
+    source_id: "benchmarks/remnant.md"
+    source_date: "2026-12-24"
+    actor: "Remnant authors"
+    actor_type: "paper_authors"
+    usage_type: "originates_benchmark"
+    claim_direction: "methodological_only"
+    compared_systems: []
+    reported_metrics: []
+    experimental_setup: "Synthetic audit controls independent support and compares deletion policies with full and empty stores."
+    reproduction_status: "not_reproduced"
+    evidence_level: "primary_abstract"
+    independence_class: "survey_only"
+    comparability_notes: "One model and deliberately revealing landmark evidence; not a deployed-product failure rate. Artifacts promised."
+    evidence_refs: ["benchmarks/remnant.md", "https://arxiv.org/abs/2612.41075", "https://arxiv.org/html/2612.41075v1"]
+    extract_confidence: "medium"
