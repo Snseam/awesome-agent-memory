@@ -12,7 +12,7 @@ memory_modules:
   - dream-consolidator
   - memorydiff-generator
 status: full
-last_revised: 2026-12-14
+last_revised: 2026-12-28
 archive: archives/zep-overview.md
 ---
 
@@ -175,3 +175,9 @@ December 14 review, not a December release or independent evidence of policy
 effectiveness. The general changelog warns that some announced features may
 still be rolling out. [Zep changelog,
 November 30](https://help.getzep.com/v4/changelog/2026/11/30)
+
+## 2026-12-21/22 · v4 deletion and connector behavior
+
+The December 21 v4 changelog documents rebuilding affected entity summaries after episode deletion and retaining earlier same-thread context during large-batch ingestion. December 22 records multiple graph bindings for supported connector sources. This update records the **v4 API** scope alongside the earlier deletion-summary notes; it does not prove complete forgetting.
+
+The general changelog warns that some features may still be rolling out. These are vendor-announced behaviors, not confirmed availability for every tenant or independent correctness results. [December 21](https://help.getzep.com/v4/changelog/2026/12/21) · [December 22](https://help.getzep.com/v4/changelog/2026/12/22) · [Rollout notice](https://help.getzep.com/v4/changelog).

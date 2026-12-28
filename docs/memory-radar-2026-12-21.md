@@ -18,7 +18,7 @@ language: zh-CN
 ## Watchlist, adjacent and rejected
 
 - **Watchlist:** [Hindsight AMB](https://github.com/hindsightai/agent-memory-benchmark), [OAMB](https://github.com/rocke2020/open-agent-memory-benchmark), [Meshpoint memory-bench](https://github.com/meshpoint-dev/memory-bench), agentmemory self-evaluations and [learning-harness](https://github.com/iamsamyiok/learning-harness). Executable protocols, controls and affiliation need further review before promotion; discovery alone cannot support a performance conclusion. Independent reproduction is not a prerequisite for a clearly attributed origin-protocol seed.
-- **Watchlist:** [Build on Recall](https://arxiv.org/abs/2612.21580) describes query-triggered long-term memory construction retained for reuse. Its on-device and KV-reuse components do not make it cache-only; method and protocol review remain pending.
+- **Watchlist:** [Build on Recall](https://arxiv.org/abs/2612.21580) describes query-triggered long-term memory construction retained for reuse. Its on-device and KV-reuse components do not make it cache-only; method and protocol review remained pending at that snapshot. [December 28 follow-up](memory-radar-2026-12-28.md) promotes a seed after selected-section review.
 - **Adjacent:** generic MCP tooling, KV/cache-only work, context compression and inference infrastructure without a verified first-class memory capability. [MisakaNet](https://github.com/Ikalus1988/MisakaNet) stays a product discovery lead pending capability review.
 - **No update promoted:** the scanned Alibaba, AWS, Microsoft, Google and OpenAI pages did not establish a dated new delta for this batch. This is a bounded search outcome, not a claim that these vendors shipped no memory changes.
 

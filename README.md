@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="papers/index.md"><img alt="May 2026 scrape, 989 entries" src="https://img.shields.io/badge/papers-989-85DDC5?style=flat-square&amp;label=Papers%2005%2F26&amp;labelColor=173D43"></a> <a href="papers/pdfs/"><img alt="534 local PDFs" src="https://img.shields.io/badge/local_PDFs-534-FFCB72?style=flat-square&amp;label=PDFs&amp;labelColor=173D43"></a>
-  <a href="docs/products-landscape.md"><img alt="Memory products, 46 notes" src="https://img.shields.io/badge/memory%20products-46-FF9874?style=flat-square&amp;label=Products&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="Benchmarks, 51 catalog rows" src="https://img.shields.io/badge/benchmarks-51-85DDC5?style=flat-square&amp;label=Evals&amp;labelColor=173D43"></a>
+  <a href="docs/products-landscape.md"><img alt="Memory products, 46 notes" src="https://img.shields.io/badge/memory%20products-46-FF9874?style=flat-square&amp;label=Products&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="Benchmarks, 53 catalog rows" src="https://img.shields.io/badge/benchmarks-53-85DDC5?style=flat-square&amp;label=Evals&amp;labelColor=173D43"></a>
 </p>
 
 <a name="how-to-use-it"></a>
@@ -39,7 +39,7 @@
 | 🧩 Compare products | [Use cases](docs/products-landscape.md) | [Architecture patterns](docs/product-memory-architectures.md) · [Diagrams](docs/product-architecture-diagrams.md) |
 | 🧪 Choose a test | [Capability map](docs/benchmarks-landscape.md) | [Protocols](benchmarks/index.md) · [Claims ledger](benchmarks/claims/claims.yaml) |
 | ⏱️ Estimate cost | [Tokens and latency](docs/cost-savings-landscape.md) | [Fact retrieval vs. long context](benchmarks/fact-based-memory-vs-long-context.md) |
-| 🗓️ Catch up | [December 14 radar](docs/memory-radar-2026-12-14.md) | [Timeline](docs/signals.md) · [November 22 intake](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) |
+| 🗓️ Catch up | [December 28 radar](docs/memory-radar-2026-12-28.md) | [Timeline](docs/signals.md) · [November 22 intake](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) |
 
 [Catalog counts](#at-a-glance) · [Lightweight checkout](#read-locally-without-the-pdfs) · [Contribute](#contributing)
 
@@ -60,14 +60,14 @@
 
 ## At A Glance
 
-**December 14, 2026** · The same paper can appear in several rows. Counts overlap.
+**December 28, 2026** · The same paper can appear in several rows. Counts overlap.
 
 | Collection | Coverage |
 | --- | --- |
-| [Paper index](papers/index.md) | **989** entries deduplicated across nine lists on May 19, 2026, plus manual additions through December 21. |
-| [Reading notes](papers/) | **7 full + 134 seed**, alongside [988 stubs](papers/stubs/) and [534 archived PDFs](papers/pdfs/). |
+| [Paper index](papers/index.md) | **989** entries deduplicated across nine lists on May 19, 2026, plus manual additions through December 28. |
+| [Reading notes](papers/) | **7 full + 140 seed**, alongside [988 stubs](papers/stubs/) and [534 archived PDFs](papers/pdfs/). |
 | [Products](products/) | **46 notes** and [45 source records](products/archives/) with dated summaries and snapshots. |
-| [Benchmarks](benchmarks/index.md) | **51 catalog rows** including preliminary candidates. The [claims ledger](benchmarks/claims/claims.yaml) tracks reported results and critiques. |
+| [Benchmarks](benchmarks/index.md) | **53 catalog rows** including preliminary candidates. The [claims ledger](benchmarks/claims/claims.yaml) tracks reported results and critiques. |
 
 ## Read Locally Without The PDFs
 
@@ -217,9 +217,9 @@ flowchart LR
 
 | Directory | Contents |
 | --- | --- |
-| [`papers/`](papers/) | 7 full paper notes, 134 seed notes and the [scripts and data behind the May scrape](papers/_scrape/). |
+| [`papers/`](papers/) | 7 full paper notes, 140 seed notes and the [scripts and data behind the May scrape](papers/_scrape/). |
 | [`products/`](products/) | Product notes and 45 Markdown product source records. The [discovery log](docs/product-discovery-log.md) explains inclusions and deferrals. |
-| [`benchmarks/`](benchmarks/) | 51 benchmark catalog rows, plus a [claims ledger guide](benchmarks/claims/index.md) and [source archives](benchmarks/archives/). |
+| [`benchmarks/`](benchmarks/) | 53 benchmark catalog rows, plus a [claims ledger guide](benchmarks/claims/index.md) and [source archives](benchmarks/archives/). |
 | [`docs/`](docs/README.md) | The documentation index links [research updates](docs/README.md#research-workflow), [source channels](docs/information-sources.md) and the [workflow for architecture decisions](docs/research-radar.md). |
 | [`impact-reports/`](impact-reports/README.md) | Template for documenting how a finding affects a design decision. |
 

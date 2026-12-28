@@ -1,5 +1,5 @@
 ---
-date: 2026-11-22
+date: 2026-12-28
 title: Product discovery log — agent memory products
 status: working-log
 language: zh-CN
@@ -465,3 +465,18 @@ On November 22 all four issues had zero comments. The review covered raw issue t
 - [agentmemory v0.9.39](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) updates the existing note with import previews, Skills transports, replay/session/graph viewers and queue/scoping fixes.
 
 All three are vendor/maintainer-affiliated product behavior evidence; no independent performance claim is promoted.
+
+
+## 2026-12-28 official-source refresh
+
+Five existing notes updated; counts remain **46 product notes and 45 source archives**:
+
+- [Hindsight](../products/hindsight.md#2026-12-2122--sessions-retention-and-sweep-repair): Sessions retention/hooks and the follow-up sweep fix.
+- [Cognee](../products/cognee.md#2026-12-2224--file-lessons-and-review-controls): file lessons and review controls, with the planning-memory limitation.
+- [Graphiti](../products/graphiti.md#2026-12-27--mcp-server-200): MCP 2.0 over Core 1.0.1; group selection is not authorization.
+- [Oracle](../products/oracle-ai-agent-memory.md#2026-12-21--database-agent-memory-2611): filtering/index controls; no scale or latency conclusion.
+- [Zep](../products/zep.md#2026-12-2122--v4-deletion-and-connector-behavior): announced v4 behavior, subject to rollout.
+
+All remain vendor/maintainer `product_behavior`. [Source decisions and review limits](memory-radar-2026-12-28.md).
+
+Letta Code's dated display/metadata fixes remain a follow-up item. The bounded scan did not verify another new memory behavior from AWS, Google, Microsoft, Cloudflare, OpenAI, Anthropic, Mem0, LangMem/LangGraph, Redis, Tencent or Alibaba. This is not an assertion that those publishers shipped nothing. GitHub/catalog discovery and vendor benchmarks do not establish independent performance.

@@ -11,7 +11,7 @@ memory_modules:
   - retriever-reranker
   - policy-privacy
 status: seed
-last_revised: 2026-12-14
+last_revised: 2026-12-28
 archive: archives/oracle-ai-agent-memory-overview.md
 ---
 
@@ -111,3 +111,9 @@ December 9](https://blogs.oracle.com/database/private-ai-agents-end-to-end-new-w
 
 > *Ymem 项目对本笔记决策相关性的具体绑定见
 > [`../docs/ymem-binding/relevance-index.md`](../docs/ymem-binding/relevance-index.md)。*
+
+## 2026-12-21 · Database Agent Memory 26.11
+
+Oracle documents SODA metadata filtering, managed scope indexes, filtered deletion, FLOAT32 vectors for new stores and optional hash partitioning. SDK similarity scoring remains exact COSINE; partitioning does not itself guarantee lower latency. Metadata predicates do not replace application authorization. This concerns Database Agent Memory, separately from the Private Agent Factory workflow discussed above.
+
+The article's billion-record performance figures remain vendor claims and are not promoted here. [Official article](https://blogs.oracle.com/developers/whats-new-in-oracle-ai-agent-memory-26-11-scaling-to-billions-of-memories) · [26.11 API docs](https://docs.oracle.com/en/database/oracle/agent-memory/26.11/guide/api/index.html). No runtime or independent benchmark verification was performed.

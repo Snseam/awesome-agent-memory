@@ -1,6 +1,6 @@
 ---
 title: Agent-memory cost-savings landscape
-date: 2026-11-18
+date: 2026-12-28
 status: seed
 language: zh-CN
 ---
@@ -25,6 +25,10 @@ language: zh-CN
 | 每个成本 claim 都要同时看质量指标 | 省 token 但丢 recall、temporal reasoning 或 provenance,不是可直接采用的设计。 |
 | API/pricing 相关结论必须带日期 | 模型价格、prompt caching、context-window 价格和输入/输出倍率会变。 |
 | 进入 ImpactReport 前优先升级本页的 stub-only 条目 | stub 只证明发现覆盖,不能支撑架构决策。 |
+
+## 2026-12-28 research follow-up
+
+[Build on Recall](../papers/build-on-recall.md) adds demand-triggered persistent construction; [MemoraX W1](../papers/memorax-w1.md) adds specialized writer training. Both remain seeds. Evaluate total workload cost and answer quality, not only construction tokens; deployment and independent reproduction are open.
 
 ## Cost levers
 
