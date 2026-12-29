@@ -364,6 +364,58 @@ events:
       - products/mem0.md
       - products/archives/mem0-blog-state-of-2026.md
     extract_confidence: medium
+  - event_id: past-dev-beam-2026-09
+    benchmark_id: beam
+    source_kind: product_note
+    source_id: products/past-dev.md
+    source_date: 2026-09-29
+    actor: past.dev
+    actor_type: vendor
+    usage_type: vendor_claim
+    claim_direction: mixed
+    compared_systems: [past.dev]
+    reported_metrics:
+      - {metric: micro_average_100k, value: 92.08, unit: percent}
+      - {metric: micro_average_500k, value: 89.63, unit: percent}
+      - {metric: micro_average_1m, value: 90.65, unit: percent}
+      - {metric: micro_average_10m, value: 85.03, unit: percent}
+    experimental_setup: "Four BEAM splits with 400, 700, 700 and 200 questions respectively. The saved summaries use openai/gpt-5.6-luna for both answering and judging."
+    reproduction_status: vendor_self_report
+    evidence_level: primary_product_page
+    independence_class: self_claim
+    comparability_notes: "One published results document. Category-weighted arithmetic checked within each split only. Dataset revision differs at 10M. No shared judge or protocol alignment with other vendors established."
+    evidence_refs:
+      - products/past-dev.md
+      - products/archives/past-dev-overview.md
+      - https://github.com/pastdotdev/benchmarks/blob/6c754d56ea9dea3669b15fbc620c0be15887a62b/beam/README.md
+    extract_confidence: high
+  - event_id: adaptive-agent-memory-alfworld-2026-12
+    benchmark_id: alfworld
+    source_kind: repository
+    source_id: https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/data/lab/alfworld-confirm-285-qwen35-9b/README.md
+    source_date: 2026-12-18
+    actor: Adaptive Agent Memory Research
+    actor_type: affiliated_authors
+    usage_type: uses_for_eval
+    claim_direction: mixed
+    compared_systems: [none, placebo, random_same_type, retrieved_task]
+    reported_metrics:
+      - {metric: retrieved_minus_none_20_steps, value: 29.12, unit: percentage_points}
+      - {metric: retrieved_minus_placebo_20_steps, value: 27.25, unit: percentage_points}
+      - {metric: retrieved_minus_random_same_type_20_steps, value: 8.07, unit: percentage_points}
+      - {metric: retrieved_minus_none_50_steps, value: 21.40, unit: percentage_points}
+      - {metric: descriptive_retrieved_minus_random_same_type_50_steps, value: 1.64, unit: percentage_points}
+    experimental_setup: "Qwen3.5-9B on 285 ALFWorld training games in 91 rooms. Four conditions, three repeats per game. Paired game means with 98.75% intervals for four confirmatory comparisons."
+    reproduction_status: not_reproduced
+    evidence_level: affiliated_evaluation
+    independence_class: affiliated_evaluation
+    comparability_notes: "Fixed examples. Approximate length matching. The planned descriptive 50-step contrast against random examples has a 95% interval spanning zero. Published rows were recalculated without rerunning the model or environment."
+    evidence_refs:
+      - benchmarks/archives/adaptive-agent-memory-alfworld.md
+      - https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/tools/alfworld_ladder/rule_v2/CONFIRM_PLAN.md
+      - https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/data/lab/alfworld-confirm-285-qwen35-9b/per_episode.csv
+      - https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/data/lab/alfworld-confirm-285-qwen35-9b/report.json
+    extract_confidence: high
   - event_id: convomem-critiques-longmemeval-2025
     benchmark_id: longmemeval
     source_kind: paper

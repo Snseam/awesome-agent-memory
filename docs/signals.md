@@ -1,6 +1,6 @@
 ---
 title: Signals — agent memory news, releases, comparisons (reverse chrono)
-date: 2026-12-21
+date: 2026-12-29
 status: living-log
 language: zh-CN
 ---
@@ -20,6 +20,12 @@ Radar 动作 enum:`stub` `seed-note` `deep-note` `impact-report` `archive-only`
 
 | 日期 | 来源 | 类型 | 一句话 | Radar 动作 |
 |---|---|---|---|---|
+| 2026-12-29（复核） | [ValorBrain](../products/archives/valorbrain-overview.md) | product | 团队事实按日期与来源权威等级读取，强制核验人工原话取决于工作区配置。 | [`seed-note`](../products/valorbrain.md) |
+| 2026-12-29（复核） | [past.dev](../products/archives/past-dev-overview.md) | product | 重发同一来源时，省略受众会恢复项目可见。四档 BEAM 分数归入一份厂商报告。 | [`seed-note`](../products/past-dev.md) |
+| 2026-12-29（复核） | [Adaptive Agent Memory Research](information-sources.md#adaptive-agent-memory-research) | comparison | ALFWorld 关联方评测采用同类随机示例作对照，按目标挑选示例的增益随步数预算变化。 | [`archive-only`](../benchmarks/archives/adaptive-agent-memory-alfworld.md) |
+| 2026-12-29（复核） | [Remembrance](../products/archives/remembrance-overview.md) | product | 区分共享技能审核、个人偏好写入和私有经验草稿的提交授权。 | [`seed-note`](../products/remembrance.md) |
+| 2026-12-29（复核） | [Selvedge](../products/archives/selvedge-overview.md) | product | 本地记忆把代码实体与决策、否决理由、替代关系和复查条件关联。 | [`seed-note`](../products/selvedge.md) |
+| 2026-12-29（复核） | [QuoteMem](../products/archives/quotemem-overview.md) | product | 个人记忆可回查原文和修订历史。遗忘一条事实后，共用引文仍可能保留。 | [`seed-note`](../products/quotemem.md) |
 | 2026-12-21 | [每周雷达](memory-radar-2026-12-21.md) | paper / product / benchmark | 五篇 primary seed、四项 origin-only 协议与 Graphiti、Cognee、agentmemory 的发布行为更新；GitHub-only 评测仍留 watchlist | `seed-note` / `deep-note` |
 | 2026-12-14（复核；原始日期见雷达） | [每周雷达](memory-radar-2026-12-14.md) | paper | 五篇 seed 与 DejaVuBench / DC-Bench 两项 origin-only 协议 | `seed-note` |
 | 2026-12-14（复核；事件为 11-30 至 12-09） | [官方产品来源](product-discovery-log.md#2026-12-14-官方来源复核) | release | Google、Mem0 Platform、Oracle、Zep 的权限、检索和提取行为 | `deep-note` 更新 |

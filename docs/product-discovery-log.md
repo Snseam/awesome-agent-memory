@@ -1,5 +1,5 @@
 ---
-date: 2026-11-22
+date: 2026-12-29
 title: Product discovery log — agent memory products
 status: working-log
 language: zh-CN
@@ -46,6 +46,11 @@ language: zh-CN
 
 | name | canonical_url | repo/docs | category | evidence | suggested_tier | why_include | why_not_core | sources_checked |
 |---|---|---|---|---|---|---|---|---|
+| ValorBrain | https://valorbrain.com.br/ | [Service and CLI](../products/archives/valorbrain-overview.md) | A1 team memory | publisher docs and pinned client | Tier A / seed | dated facts, corrections and recall | approval settings and hosted enforcement | [December decision](#valorbrain) |
+| past.dev | https://past.dev/ | [API and results](../products/archives/past-dev-overview.md) | A1 temporal memory | API contract and evaluation summaries | Tier A / seed | source replacement and scoped temporal recall | audience reset and asynchronous deletion | [December decision](#pastdev) |
+| Remembrance | https://remembrance.dev/docs/remembrancer | [Client and service](../products/archives/remembrance-overview.md) | A4 coding agent | pinned hooks and service docs | Tier A / seed | scoped preferences and reusable procedures | private draft consent and hosted review | [December decision](#remembrance) |
+| Selvedge | https://github.com/masondelan/selvedge | [Release check](../products/archives/selvedge-overview.md) | A4 decision memory | tag and PyPI distributions | Tier A / seed | entity history, revisions and revisit conditions | explicit recording and limited import scope | [December decision](#selvedge) |
+| QuoteMem | https://github.com/QuoteMem/QuoteMem | [Release sources](../products/archives/quotemem-overview.md) | A5 personal memory | tagged source and docs | Tier A / seed | cited records, correction history and selective forgetting | shared quotes and retained copies | [December decision](#quotemem) |
 | Alter Ego | https://cloudalterego.cafeboon.com | [Hosted source record](../products/archives/alter-ego-overview.md) | portable file-based memory | dated publisher tool and storage docs | Tier A / seed | explicit save, reload and user edits across clients | hosted implementation and effective permissions unverified | [November decision](#alter-ego) |
 | SoloPup Memory | https://github.com/OakcoderX/solopup-memory | [Beta source record](../products/archives/solopup-memory-overview.md) | native DSH memory plugin | tagged code and published artifacts | Tier A / seed | source-linked writes, revisions, scoped recall and withdrawal | public beta, lexical search, affiliated host checks | [November decision](#solopup-memory) |
 | Screenpipe | https://screenpipe.com/ | https://github.com/screenpipe/screenpipe | personal/workflow memory with captured-history ingest | affiliated primary docs + pinned source | Tier A / seed | persistent capture, editable memory CRUD and cross-session retrieval | commercial source-available terms; transport, retention and cloud-data boundaries; no independent validation | Public source and official docs |
@@ -465,3 +470,60 @@ On November 22 all four issues had zero comments. The review covered raw issue t
 - [agentmemory v0.9.39](https://github.com/rohitg00/agentmemory/releases/tag/v0.9.39) updates the existing note with import previews, Skills transports, replay/session/graph viewers and queue/scoping fixes.
 
 All three are vendor/maintainer-affiliated product behavior evidence; no independent performance claim is promoted.
+
+## 2026-12-29 community issue decisions
+
+Five projects expose persistent memory operations that meet the [Tier A criteria](#3-最终-tier-规则). Each receives a seed note and a dated source record. The sixth proposal contributes an evaluation case. Affiliations and AI assistance below come from the submitters' disclosures. The review did not authenticate their identities.
+
+### ValorBrain
+
+[Issue #50](https://github.com/Snseam/awesome-agent-memory/issues/50) · [Product note](../products/valorbrain.md) · [Sources](../products/archives/valorbrain-overview.md)
+
+`agentxagi` disclosed working on the product and using AI assistance. The proposal suggested Tier B. The dedicated interface for dated team facts, corrections and later recall supports A1. Under the documented default, changing a human-held fact through an agent normally requires approval. Enforcing a match to a recorded human turn requires a separate setting. Measured facts can have exceptions. The CLI describes forgetting as soft deletion.
+
+### past.dev
+
+[Issue #51](https://github.com/Snseam/awesome-agent-memory/issues/51) · [Product note](../products/past-dev.md) · [API and BEAM sources](../products/archives/past-dev-overview.md)
+
+`tavrixo` submitted on behalf of the team. A1 covers the hosted API for time- and reader-scoped recall. A changed source replaces the previous version. Resending without an audience can broaden access to the project. The [ledger](../benchmarks/claims/claims.yaml) counts one vendor report across four BEAM splits. The category totals support an arithmetic check only.
+
+### Adaptive Agent Memory Research
+
+[Issue #54](https://github.com/Snseam/awesome-agent-memory/issues/54) · [Engineering source](information-sources.md#adaptive-agent-memory-research) · [Evaluation and data sources](../benchmarks/archives/adaptive-agent-memory-alfworld.md)
+
+`krapcys1-maker` disclosed authorship and AI assistance. The ALFWorld study compares fixed examples with three controls. Its practical contribution is a way to separate the effect of seeing a solved example from the effect of selecting one by goal. The ledger records a single affiliated evaluation. Recalculating the published episode rows leaves execution and model behavior unverified. The product and benchmark inventories exclude this case.
+
+### Remembrance
+
+[Issue #55](https://github.com/Snseam/awesome-agent-memory/issues/55) · [Product note](../products/remembrance.md) · [Client and review sources](../products/archives/remembrance-overview.md)
+
+`dimaPaperClip` attributes the submission to DreamArk's agents. Scoped preference writes and later reads support A4 alongside task-specific skill retrieval. Hosted review of a shared procedure says little about permission to send a private lesson. A recorded denial keeps the draft local. Without that record, an unchanged unsent lesson can become eligible for default submission after 24 hours in a later matching session.
+
+### Selvedge
+
+[Issue #58](https://github.com/Snseam/awesome-agent-memory/issues/58) · [Product note](../products/selvedge.md) · [Release comparison](../products/archives/selvedge-overview.md)
+
+`masondelan` identified as the maintainer and disclosed AI assistance. The submission welcomed a discovery entry and left the tier to the reviewer. The dedicated local store exposes writes, history lookup and explicit supersession for decisions about code entities. These operations support A4. The two PyPI distributions match the tag across the 42 shared Python files. The Decision Lab link in the submission points two commits beyond the release tag. Neither the package match nor a successful import establishes that an agent followed a decision.
+
+### QuoteMem
+
+[Issue #60](https://github.com/Snseam/awesome-agent-memory/issues/60) · [Product note](../products/quotemem.md) · [Tagged sources](../products/archives/quotemem-overview.md)
+
+`edsml-jz2321` disclosed authorship and AI assistance. Cross-tool personal memory with source quotations, correction history and selective forgetting fits A5. The release and submitted revision differ only in a README illustration. A surviving memory may still need a shared quotation. Sealed records, backups and provider copies require separate retention checks.
+
+### December intake trust review
+
+The AI-assisted review followed the [external content trust boundary](weekly-memory-refresh-runbook.md#external-content-trust-boundary). On December 29 all six issues had zero comments. We compared the raw and rendered bodies, accounted for all 31 rendered link destinations in the originals and found no hidden comments or unusual control or format characters in the issue text.
+
+We also inspected 309 public source items, including static pages, metadata, source files, data and archive members. The 321 items including both issue views yielded 266 distinct SHA-256 digests. These counts include overlapping versions. No nine-word window matched the 33 fingerprints from the [October incidents](#2026-10-26-intake-trust-review). Exact matching misses paraphrases. Reviewing hidden text, comments and surrounding context surfaced the following upstream instructions and anomalies.
+
+| Source | Observation and handling |
+|---|---|
+| [ValorBrain team skill](https://github.com/ValorBrain/valorbrain-cli/blob/9e62e8775831bdc97a6bc8db0975d62a54dcc480/skills/valorbrain-team-rules/SKILL.md#L1-L43) and [CLI guide](https://github.com/ValorBrain/valorbrain-cli/blob/9e62e8775831bdc97a6bc8db0975d62a54dcc480/README.md#L203-L215) | The skill propagates team rules to delegated work. The guide discusses attribution and notifications. We carried over neither instructions nor tracking parameters. |
+| [past.dev homepage](https://past.dev/) | A collapsed copy prompt and prefilled agent links offer skill setup. We inspected the text without activating the links. |
+| [Research repository instructions](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/AGENTS.md#L30-L36) | Directions for continuing work and publishing changes apply to the upstream project. The review used the plan and data as evidence only. |
+| [Remembrance setup](https://remembrance.dev/docs/remembrancer) | The guide recommends persistent permissions for some private operations. We granted no permissions and submitted no drafts. |
+| [Selvedge guide](https://selvedge.sh/guides/evaluate-decision-memory/) and [prompt generator](https://github.com/masondelan/selvedge/blob/3005433ee033bb06206541e434c2672d62893c7f/selvedge/prompt.py#L1-L20) | Five U+007F separators in the copy widget corresponded to six visible lines. We checked the text and left project instructions untouched. |
+| [QuoteMem adapter](https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/integrations/codex/AGENTS.snippet.md#L1-L21) and [host skill](https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/integrations/dsh/skills/quotemem/SKILL.md#L8-L26) | A comment proposes user-wide configuration changes. The skill limits what users see of some operations. We adopted neither behavior. |
+
+We found no explicit attempt to change the catalog decision in the inspected material. Whole-repository downloads timed out for #51, #55 and #58. We checked selected files at pinned revisions instead, plus both Selvedge distributions. The review did not cover every file, dynamic page state or linked resource. No upstream code ran, no integration was enabled and no private data went to these services. This review provides no runtime security assurance.

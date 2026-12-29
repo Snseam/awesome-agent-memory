@@ -1,6 +1,6 @@
 ---
 title: Product memory architectures — cross-product patterns
-date: 2026-11-22
+date: 2026-12-29
 status: working-note
 language: zh-CN
 ---
@@ -143,6 +143,10 @@ flowchart TB
     Governance --- TemporalGraph
 ```
 
+### Dated facts and source replacement
+
+[ValorBrain](../products/valorbrain.md) resolves a fact key by date and authority. Its [approval policy](https://github.com/ValorBrain/valorbrain-docs/blob/09a768923d6703ba19d1652f9f3a49132797d341/content/docs/en/guides/agent-governance-checklist.mdx#L55-L72) can leave a proposed value pending while readers still see the old one. [past.dev](../products/past-dev.md) derives memories from dated data points. A [same-source correction](https://past.dev/docs/memory-api/how-it-works) replaces prior evidence, and a resend without the previous [audience](https://past.dev/docs/memory-api/access-control) can expand access. A temporal query therefore needs two checks. Which version is still available, and who can read it? These API contracts leave the underlying storage model open.
+
 ## 4. MCP / local-first / coding-agent memory
 
 | Field | Synthesis |
@@ -181,6 +185,12 @@ flowchart LR
     Artifacts --> Audit
     DB --> Audit
 ```
+
+### Procedures, preferences and code decisions
+
+[Remembrance](../products/remembrance.md) can query a hosted skill registry at prompt time. A [preference correction](https://github.com/DreamArkInc/remembrance-skills/blob/093eaa45e92799e52e2018ed5f1323e2b83c8cef/packages/claude-code-plugin/scripts/hook-core.mjs#L14857-L14965) has its own scope. A private draft has its own submission state. A skill's published version cannot answer whether the client sent a particular draft.
+
+[Selvedge](../products/selvedge.md) keeps an explicit decision against a code entity in local SQLite. The [write interface](https://github.com/masondelan/selvedge/blob/3005433ee033bb06206541e434c2672d62893c7f/selvedge/server.py#L339-L391) can identify the earlier decision it replaces and the condition for revisiting it. Testing reuse means checking both the history a client read and the code change it made afterward.
 
 ### Native DeepSeek Harness memory
 
@@ -258,6 +268,10 @@ flowchart TB
     Controls --- Store
     Controls --- Retrieve
 ```
+
+### Shared quotations and selective forgetting
+
+[QuoteMem](../products/quotemem.md) links personal memories to message spans. Its [history reader](https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/src/quotemem/publication/history.py#L1-L24) follows revisions and replacements within the reader's scope. If two facts share one sentence, removing a fact from recall can leave the [quotation supporting the other fact](https://github.com/QuoteMem/QuoteMem/blob/32ac2d8c44694619792badbc325e277f3f600e90/docs/forgetting.md#L72-L83) intact. A deletion check needs to inspect both records, their source text and any separate host copies.
 
 ## 7. 对比表
 
