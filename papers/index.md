@@ -19,6 +19,13 @@ removed.
 - By year: 2026=388, 2025=309, 2024=129, 2023=72, 2022=6, 2021=4, 2020=3, 2018=2, 2017=1, undated=75
 - By source-count: 6 sources=6, 5 sources=18, 4 sources=32, 3 sources=66, 2 sources=127, 1 sources=740
 
+## 2026-12-28 community addition
+
+Author-submitted abstract-level seed; results remain paper-origin evidence
+and the linked code was not independently audited.
+
+- [Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents](learned-behavior-ambient-authority.md) — 2026-12-04 · [arXiv](https://arxiv.org/abs/2612.07857)
+
 ## 2026-12-21 weekly radar
 
 These abstract-level seeds use first arXiv submission dates. Results remain
