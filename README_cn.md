@@ -64,8 +64,8 @@
 
 | 资料 | 收录情况 |
 | --- | --- |
-| [论文索引](papers/index.md) | 2026 年 5 月 19 日从九份清单抓取并去重，得到 **989 条**。另有截至 12 月 21 日的手工增补。 |
-| [阅读笔记](papers/) | **7 个 full + 134 个 seed**，另有 [988 个 stub](papers/stubs/) 和 [534 份 PDF](papers/pdfs/)。 |
+| [论文索引](papers/index.md) | 2026 年 5 月 19 日从九份清单抓取并去重，得到 **989 条**。另有截至 12 月 28 日的手工增补。 |
+| [阅读笔记](papers/) | **7 个 full + 135 个 seed**，另有 [988 个 stub](papers/stubs/) 和 [534 份 PDF](papers/pdfs/)。 |
 | [记忆产品](products/) | **46 个笔记**，配套 [45 份来源记录](products/archives/)，包括注明日期的摘要和快照。 |
 | [评测基准](benchmarks/index.md) | **51 个 catalog 行**，含初步候选项。[评测记录](benchmarks/claims/claims.yaml)可追溯分数来源和方法争议。 |
 
@@ -206,7 +206,7 @@ flowchart LR
 
 | 目录 | 内容 |
 | --- | --- |
-| [`papers/`](papers/) | 7 个 full 论文笔记、134 个 seed 笔记，以及 [5 月抓取脚本和去重数据](papers/_scrape/)。 |
+| [`papers/`](papers/) | 7 个 full 论文笔记、135 个 seed 笔记，以及 [5 月抓取脚本和去重数据](papers/_scrape/)。 |
 | [`products/`](products/) | 产品笔记和 45 份 Markdown 产品来源记录。[发现日志](docs/product-discovery-log.md)记录了各项收录或暂缓的理由。 |
 | [`benchmarks/`](benchmarks/) | 51 个 benchmark catalog 行，另附[评测记录的字段说明](benchmarks/claims/index.md)和[来源存档](benchmarks/archives/)。 |
 | [`docs/`](docs/README.md) | 文档索引，可查[历次研究更新](docs/README.md#research-workflow)、[信息源](docs/information-sources.md)和[从研究到架构决策的工作流](docs/research-radar.md)。 |
