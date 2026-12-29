@@ -15,7 +15,7 @@
 
 <p align="center">
   <a href="papers/index.md"><img alt="2026 年 5 月抓取基线，989 条" src="https://img.shields.io/badge/papers-989-85DDC5?style=flat-square&amp;label=26%E5%B9%B45%E6%9C%88%E8%AE%BA%E6%96%87&amp;labelColor=173D43"></a> <a href="papers/pdfs/"><img alt="534 份本地 PDF" src="https://img.shields.io/badge/local_PDFs-534-FFCB72?style=flat-square&amp;label=PDF&amp;labelColor=173D43"></a>
-  <a href="docs/products-landscape.md"><img alt="记忆产品，46 个笔记" src="https://img.shields.io/badge/memory%20products-46-FF9874?style=flat-square&amp;label=%E4%BA%A7%E5%93%81&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="评测目录，51 个 catalog 行" src="https://img.shields.io/badge/benchmarks-51-85DDC5?style=flat-square&amp;label=%E8%AF%84%E6%B5%8B&amp;labelColor=173D43"></a>
+  <a href="docs/products-landscape.md"><img alt="记忆产品，51 个笔记" src="https://img.shields.io/badge/memory%20products-51-FF9874?style=flat-square&amp;label=%E4%BA%A7%E5%93%81&amp;labelColor=173D43"></a> <a href="benchmarks/index.md"><img alt="评测目录，51 个 catalog 行" src="https://img.shields.io/badge/benchmarks-51-85DDC5?style=flat-square&amp;label=%E8%AF%84%E6%B5%8B&amp;labelColor=173D43"></a>
 </p>
 
 <a name="怎么使用"></a>
@@ -39,7 +39,7 @@
 | 🧩 比较产品 | [按场景选产品](docs/products-landscape.md) | [架构模式](docs/product-memory-architectures.md) · [单个产品架构图](docs/product-architecture-diagrams.md) |
 | 🧪 选择评测 | [按能力找基准](docs/benchmarks-landscape.md) | [评测协议](benchmarks/index.md) · [成绩来源](benchmarks/claims/claims.yaml) |
 | ⏱️ 估算成本 | [Token 与延迟](docs/cost-savings-landscape.md) | [事实检索与长上下文对比](benchmarks/fact-based-memory-vs-long-context.md) |
-| 🗓️ 追踪动态 | [12 月 14 日雷达](docs/memory-radar-2026-12-14.md) | [时间线](docs/signals.md) · [11 月 22 日投稿审查](docs/product-discovery-log.md#2026-11-22-community-issue-decisions) |
+| 🗓️ 追踪动态 | [12 月 21 日雷达](docs/memory-radar-2026-12-21.md) | [时间线](docs/signals.md) · [12 月 29 日投稿审查](docs/product-discovery-log.md#2026-12-29-community-issue-decisions) |
 
 [收录数量](#一眼总览) · [轻量检出](#只下载文档和笔记) · [参与贡献](#贡献)
 
@@ -60,13 +60,13 @@
 
 ## 一眼总览
 
-**2026 年 12 月 14 日** · 同一篇论文可能同时出现在索引、笔记和归档中，各项数量不能直接相加。
+**2026 年 12 月 29 日** · 同一篇论文可能同时出现在索引、笔记和归档中，各项数量不能直接相加。
 
 | 资料 | 收录情况 |
 | --- | --- |
 | [论文索引](papers/index.md) | 2026 年 5 月 19 日从九份清单抓取并去重，得到 **989 条**。另有截至 12 月 21 日的手工增补。 |
 | [阅读笔记](papers/) | **7 个 full + 134 个 seed**，另有 [988 个 stub](papers/stubs/) 和 [534 份 PDF](papers/pdfs/)。 |
-| [记忆产品](products/) | **46 个笔记**，配套 [45 份来源记录](products/archives/)，包括注明日期的摘要和快照。 |
+| [记忆产品](products/) | **51 个笔记**，配套 [50 份来源记录](products/archives/)，包括注明日期的摘要和快照。 |
 | [评测基准](benchmarks/index.md) | **51 个 catalog 行**，含初步候选项。[评测记录](benchmarks/claims/claims.yaml)可追溯分数来源和方法争议。 |
 
 ## 只下载文档和笔记
@@ -207,7 +207,7 @@ flowchart LR
 | 目录 | 内容 |
 | --- | --- |
 | [`papers/`](papers/) | 7 个 full 论文笔记、134 个 seed 笔记，以及 [5 月抓取脚本和去重数据](papers/_scrape/)。 |
-| [`products/`](products/) | 产品笔记和 45 份 Markdown 产品来源记录。[发现日志](docs/product-discovery-log.md)记录了各项收录或暂缓的理由。 |
+| [`products/`](products/) | 产品笔记和 50 份 Markdown 产品来源记录。[发现日志](docs/product-discovery-log.md)记录了各项收录或暂缓的理由。 |
 | [`benchmarks/`](benchmarks/) | 51 个 benchmark catalog 行，另附[评测记录的字段说明](benchmarks/claims/index.md)和[来源存档](benchmarks/archives/)。 |
 | [`docs/`](docs/README.md) | 文档索引，可查[历次研究更新](docs/README.md#research-workflow)、[信息源](docs/information-sources.md)和[从研究到架构决策的工作流](docs/research-radar.md)。 |
 | [`impact-reports/`](impact-reports/README.md) | 记录一项研究发现如何影响设计决策的模板。 |

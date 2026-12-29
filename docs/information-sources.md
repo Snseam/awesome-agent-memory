@@ -1,6 +1,6 @@
 ---
 title: Information sources for the agent-memory Research Radar
-date: 2026-11-22
+date: 2026-12-29
 status: working-spec
 language: zh-CN
 ---
@@ -108,6 +108,12 @@ memory、coding-agent memory、MCP memory server 和国内云平台。后续产�
   往往最先出现在这里。
 - **LMArena / 记忆专项 leaderboards**(LongMemEval 官方 leaderboard、
   MemoryAgentBench leaderboard):基线移动信号。
+
+### Adaptive Agent Memory Research
+
+2026-12-29 复核。[投稿 #54](https://github.com/Snseam/awesome-agent-memory/issues/54) 的作者在 ALFWorld 中比较无记忆、近等长填充、同类随机示例和按目标检索的示例。随机组也看到同类任务的解法，因此可以单独估计按目标挑选示例带来的增益。与随机组相比，检索组在 20 步内完成任务的比例较高。放宽到 50 步后，差值的描述性置信区间包含零。
+
+本次用[逐局数据](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/data/lab/alfworld-confirm-285-qwen35-9b/per_episode.csv)复算 3,420 行记录，按实验计划区分[四项确认性比较](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/tools/alfworld_ladder/rule_v2/CONFIRM_PLAN.md#L21-L42)和[预先列出的描述性比较](https://github.com/krapcys1-maker/adaptive-agent-memory-research/blob/4d0401eddb40d6917959c79d6eeeb8f72d78f52d/tools/alfworld_ladder/rule_v2/CONFIRM_PLAN.md#L110-L111)。示例固定，未公开逐步动作和回答，无法据此判断持续学习效果。按关联方评测记录一次，未独立重跑。[复算结果与局限](../benchmarks/archives/adaptive-agent-memory-alfworld.md)
 
 ### Memory Poison Lab
 

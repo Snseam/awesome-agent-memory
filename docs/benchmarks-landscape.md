@@ -1,5 +1,5 @@
 ---
-date: 2026-12-21
+date: 2026-12-29
 title: Benchmarks landscape — agent memory evaluation by capability and evidence
 status: seed
 language: zh-CN
@@ -14,6 +14,10 @@ language: zh-CN
 [`../benchmarks/claims/claims.yaml`](../benchmarks/claims/claims.yaml)。本页不
 做混合总榜,因为 LoCoMo、LongMemEval、ConvoMem、BEAM 等 benchmark 的任务、
 模型、judge 和样本量不可直接平均。
+
+## 12 月 29 日社区评测记录
+
+BEAM 台账有三行，来自两份厂商报告。历史记录把 [Mem0 同一篇文章](../products/archives/mem0-blog-state-of-2026.md)的 1M 和 10M 分列两行。本次按[计数规则](../benchmarks/claims/index.md#counting-rules)将 [past.dev 的四档结果](../products/archives/past-dev-overview.md#beam-evidence)合记一行。[ALFWorld 案例](../benchmarks/archives/adaptive-agent-memory-alfworld.md)使用已有环境，单列一条关联方评测。两者都只复算了发布数据，未独立重跑。[评测目录](../benchmarks/index.md#seed-inventory)仍为 51 行。
 
 ## 12 月新增协议
 
@@ -39,7 +43,7 @@ language: zh-CN
 | agent 记忆能力维度 | [`MemoryAgentBench`](../benchmarks/memoryagentbench.md) | retrieval / test-time learning / long-range / forgetting | seed,适合定义能力轴 |
 | shared-memory governance | [`GateMem`](../benchmarks/gatemem.md) | utility / access control / active forgetting | seed,6 月新增治理 benchmark |
 | 结构化记忆组织 | [`StructMemEval`](../benchmarks/structmemeval.md) | structure selection / state tracking / task-specific organization | seed,FeishuLuo survey 查漏后新增;primary arXiv + working-paper repo |
-| 百万 token 规模 | [`BEAM`](../benchmarks/beam.md) | 1M/10M 长尺度记忆退化 | candidate,目前主要来自 Mem0 自报 |
+| 长上下文规模 | [`BEAM`](../benchmarks/beam.md) | 100K 至 10M 的记忆表现 | candidate，Mem0 与 past.dev 各自报告，未对齐协议 |
 | memory evaluator | [`MemoryRewardBench`](../benchmarks/memoryrewardbench.md) | reward model judging for long-term memory management | candidate,评估 reward models 而非 end-agent memory |
 | memory vs long-context economics | [`Fact-based memory vs long-context`](../benchmarks/fact-based-memory-vs-long-context.md) | cost / accuracy / break-even turns | candidate,meta-protocol/成本分析,不是独立新数据集 |
 | 真实交互 / persona | RealMem / CloneMem / KnowMe-Bench / PersonaMem-v2 | real-world memory, identity continuity, companion personalization | candidate,先列入 backlog |
@@ -102,7 +106,8 @@ evaluation surface without adding independent score evidence:
 | MINTEval | 1 | origin protocol only; no independent result normalized |
 | InMind | 1 | origin diagnostic only; artifact/license caveats remain |
 | ConvoMem | 2 | origin + baseline comparison |
-| BEAM | 2 | Mem0 BEAM 1M / 10M vendor claims |
+| BEAM | 3 | Two Mem0 claims and one past.dev report covering four splits |
+| ALFWorld | 1 | Affiliated evaluation outside the seed inventory |
 | MemoryAgentBench | 2 | origin + survey mention |
 | GateMem | 1 | origin paper logged; metrics/results not yet normalized |
 | StructMemEval | 1 | origin paper logged; protocol/results not yet normalized |
@@ -141,6 +146,7 @@ evaluation surface without adding independent score evidence:
 | LoCoMo | 4 | Mem0, Becos, MEMOIR and AgentMemRec authors’ evaluations |
 | LongMemEval | 2 | MEMOIR and AgentMemRec authors’ evaluations |
 | LongMemEval-V2 | 1 | Task-conditioned utility authors’ evaluation on derived tasks |
+| ALFWorld | 1 | Adaptive Agent Memory Research, fixed examples with three controls |
 | ConvoMem | 1 | Origin paper baseline comparison against Mem0-style RAG; useful for protocol/crossover analysis |
 | Fact-based memory vs long-context | 1 | Source-paper comparison of fact-based memory against long-context inference; useful for cost/accuracy trade-off analysis, not independent reproduction |
 
@@ -150,7 +156,7 @@ evaluation surface without adding independent score evidence:
 |---|---:|---|
 | LoCoMo | 3 | Mem0 blog, Zep, MemoryOS |
 | LongMemEval | 3 | Mem0 blog, Hindsight, Hy-Memory |
-| BEAM | 2 | Mem0 BEAM 1M and 10M self-reports |
+| BEAM | 3 rows / 2 reports | Mem0 (two splits), past.dev (one four-split report) |
 | PersonaMem-v2 | 2 | Hy-Memory, TencentDB Agent Memory |
 
 ### B4. Independent reproductions
@@ -159,6 +165,7 @@ evaluation surface without adding independent score evidence:
 |---|---:|---|
 | LongMemEval / LoCoMo / BEAM / PersonaMem-v2 | 0 | Hindsight claims external reproduction, but no normalized independent source is in this repo yet |
 | ConvoMem | 0 | Current rows are origin-paper protocol and baseline comparison, not third-party reruns |
+| ALFWorld | 0 | The arithmetic check used published rows from the same run |
 
 ### B5. Product-used benchmarks
 
@@ -166,7 +173,7 @@ evaluation surface without adding independent score evidence:
 |---|---|---|
 | LoCoMo | Mem0, Zep, MemoryOS and Becos (research configuration), plus a Graphiti foundation mention | Vendor reports and affiliated paper evaluations |
 | LongMemEval | Mem0, Hindsight, Hy-Memory | vendor claims, Hindsight claims external reproduction but source not normalized |
-| BEAM | Mem0 | vendor self-claim only |
+| BEAM | Mem0, past.dev | vendor self-reports only |
 | PersonaMem-v2 | Hy-Memory, TencentDB Agent Memory | vendor self-claim only |
 
 ### B6. Paper-origin reuse
@@ -177,7 +184,7 @@ evaluation surface without adding independent score evidence:
 | LongMemEval | 6 | Four earlier uses plus MEMOIR and AgentMemRec |
 | LongMemEval-V2 | 1 | Web-agent trajectories used to derive paired factual-recall tasks |
 | MINTEval / InMind | 0 each | Origin protocols only |
-| BEAM | 2 | Mem0 vendor claims, source note still candidate |
+| BEAM | 3 rows / 2 reports | Mem0 and past.dev vendor claims, source note still candidate |
 | PersonaMem-v2 | 2 | Hy-Memory and TencentDB Agent Memory vendor claims |
 | MemoryAgentBench | 1 | Survey mention only |
 | DynamicMem | 0 | Origin protocol only |
@@ -203,6 +210,7 @@ evaluation surface without adding independent score evidence:
 | LongMemEval | ConvoMem critique | sample-size and filler-source critique, not a rerun |
 | LoCoMo | ConvoMem critique and the Becos authors’ matched runs | Small sample, prompt sensitivity, judge sensitivity and tuning on the evaluation conversations |
 | ConvoMem | own baseline comparison | strong protocol for cost/accuracy crossover, but synthetic data and Mem0-only RAG baseline caveat |
+| ALFWorld | [Affiliated four-condition study](../benchmarks/archives/adaptive-agent-memory-alfworld.md) | Compare retrieval with examples of the same task type at both early and final step budgets |
 
 ## C. What Counts As Evidence
 
@@ -210,6 +218,7 @@ evaluation surface without adding independent score evidence:
 |---|---|
 | `primary_pdf` | Can support benchmark protocol claims when the local note is full or source is directly cited. |
 | `primary_product_page` | Can support "vendor claims X"; cannot support independent performance conclusions. |
+| `affiliated_evaluation` | Results from a team evaluating its own method, system or protocol. Recomputing its summaries leaves the evaluation affiliated. |
 | `archived_page` | Audit mirror for a product claim; not an independent source. |
 | `independent_report` | Needed before a claim becomes independent reproduction. |
 | `survey_mention` | Useful for discovery and prioritization, not score/ranking evidence. |
@@ -236,7 +245,7 @@ enters the catalog.
    structure selection and organization.
 2. Upgrade LoCoMo from seed to full because it is the most product-used
    benchmark in current notes.
-3. Upgrade BEAM source before using Mem0's 1M/10M claims in any decision.
+3. Review the BEAM protocol, split revisions and judging setups before using the Mem0 or past.dev claims in any decision.
 4. Upgrade PersonaMem-v2 because TencentDB Agent Memory and Hy-Memory both cite
    PersonaMem-style claims.
 5. Upgrade MemoryRewardBench only when reward-model judging becomes an evaluator

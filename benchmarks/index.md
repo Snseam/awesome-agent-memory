@@ -1,6 +1,6 @@
 ---
 title: Benchmark catalog — agent-memory evaluation protocols
-date: 2026-12-21
+date: 2026-12-29
 status: seed
 language: zh-CN
 ---
@@ -79,6 +79,10 @@ official repository, dataset card, or independent reproduction.
 | My Mom Is Not Your Mom | seed | paper-origin | context-dependent reference | scope / speaker isolation / false merge | [`mymom-not-your-mom.md`](mymom-not-your-mom.md) | origin only |
 | Losing Track of Sources | seed | paper-origin | source revocation | revocation / over-retention / support sets | [`losing-track-of-sources.md`](losing-track-of-sources.md) | origin only |
 | LangState | seed | paper-origin | multilingual correction retention | correction / unchanged facts / temporal branches | [`langstate.md`](langstate.md) | origin only |
+
+## Evaluation cases outside the inventory
+
+**ALFWorld** (`benchmark_id: alfworld`) · [Adaptive Agent Memory Research](archives/adaptive-agent-memory-alfworld.md) uses an existing environment to compare goal retrieval with no memory, neutral filler and random same-type examples. This affiliated study contributes one evaluation event. It does not introduce a new memory benchmark.
 
 ## Evidence Ledgers
 

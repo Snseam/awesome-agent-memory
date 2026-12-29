@@ -1,5 +1,5 @@
 ---
-date: 2026-11-22
+date: 2026-12-29
 title: Products landscape — agent memory by domain × audience
 status: working-spec
 language: zh-CN
@@ -17,13 +17,17 @@ language: zh-CN
 入库/拒绝理由见 [`product-discovery-log.md`](product-discovery-log.md),跨产品
 架构模式见 [`product-memory-architectures.md`](product-memory-architectures.md)。
 
+## 2026-12-29 community intake
+
+The [six decisions](product-discovery-log.md#2026-12-29-community-issue-decisions) add two dedicated memory services, two coding-agent tools and one personal memory store. The catalog has **51 product notes and 50 source records**. The [ALFWorld case](../benchmarks/archives/adaptive-agent-memory-alfworld.md) is an affiliated evaluation, counted separately.
+
 ## 2026-12-14 official-source refresh
 
 Four existing notes now record scoped changes: [Google](../products/google-memory-bank.md) IAM permissions, [Mem0 Platform](../products/mem0.md) search defaults, [Oracle](../products/oracle-ai-agent-memory.md) enabled-workflow extraction, and [Zep](../products/zep.md) Enterprise policies and SDK fields. These are vendor-documented behaviors, not independent quality or security results. Counts remain **46 product notes and 45 source archives**. [Dated decisions and review limits](product-discovery-log.md#2026-12-14-官方来源复核).
 
 ## 2026-11-22 community intake
 
-SoloPup Memory adds source-linked corrections and withdrawal in DeepSeek Harness. Alter Ego adds user-owned file memory for connected assistants. The catalog now has **46 product notes and 45 source archives**. [SoloPup Memory](../products/solopup-memory.md) · [Alter Ego](../products/alter-ego.md) · [Four community issue decisions](product-discovery-log.md#2026-11-22-community-issue-decisions)
+SoloPup Memory adds source-linked corrections and withdrawal in DeepSeek Harness. Alter Ego adds user-owned file memory for connected assistants. The catalog then had **46 product notes and 45 source archives**. [SoloPup Memory](../products/solopup-memory.md) · [Alter Ego](../products/alter-ego.md) · [Four community issue decisions](product-discovery-log.md#2026-11-22-community-issue-decisions)
 
 ## 2026-11-18 consolidated refresh
 
@@ -122,6 +126,8 @@ behavior 或 release signal,不写成独立 benchmark / superiority claim。
 | Graphiti | [`../products/graphiti.md`](../products/graphiti.md) | OSS | 个人开发者 / 研究者 | Zep 的开源底座,纯库形态 |
 | Cognee | [`../products/cognee.md`](../products/cognee.md) | OSS+SaaS | 个人开发者 / 中小团队 | 记忆 + ontology + KG;偏 PKM/研究方向 |
 | GoodMem | [产品笔记](../products/goodmem.md) | 专有自托管 / 托管云 | agent 应用开发者与团队 | 应用选择内容写入持久化空间，工作负载按权限跨会话召回 |
+| ValorBrain | [产品笔记](../products/valorbrain.md) | 托管服务，开源 CLI | 多 Agent 协作团队 | 按日期和来源权威等级读取团队事实，区分事实更正与使用反馈 |
+| past.dev | [产品笔记](../products/past-dev.md) | 托管 API | 应用开发团队 | 按发生时间、来源和读取者检索证据，重发同一来源可改变可见范围 |
 | Letta(原 MemGPT)| [`../products/letta.md`](../products/letta.md) | OSS+SaaS | 研究者 / 个人开发者 | agent runtime 内置分层记忆 |
 | LangMem | [`../products/langmem.md`](../products/langmem.md) | OSS | LangChain 用户 | LangChain/LangGraph 系的 memory primitive |
 | Supermemory | [`../products/supermemory.md`](../products/supermemory.md) | OSS+SaaS | SaaS 团队 / 企业 / 个人 | context cloud:memory、RAG、profiles、connectors 一体化 |
@@ -181,6 +187,8 @@ behavior 或 release signal,不写成独立 benchmark / superiority claim。
 | GitHub Copilot Workspace | SaaS | 团队 / 企业 | repository-level context;memory 形态较弱但在演进 |
 | Claude Code | SaaS | 个人开发者 / 团队 | CLAUDE.md + memory hooks |
 | [SoloPup Memory](../products/solopup-memory.md) | MIT 插件，公开 beta | DeepSeek Harness 用户 | 全局和项目文本记忆，支持按来源修订和撤回。词法检索对跨语言查询有限 |
+| [Remembrance](../products/remembrance.md) | 开源客户端，托管技能库 | 编程 Agent 团队 | 按任务召回技能，分别处理个人偏好、私有经验和共享技能修订 |
+| [Selvedge](../products/selvedge.md) | 开源 CLI 和本地 MCP | 个人开发者 / 团队 | 按代码实体记录决策、否决理由、替代关系与复查条件 |
 | Supermemory plugins / MCP | OSS+SaaS | 个人开发者 / 团队 | Claude、Cursor、Codex、OpenCode 等 agent 插件入口 |
 | TencentDB Agent Memory OpenClaw plugin | OSS+SaaS | OpenClaw 用户 | 自动 capture / recall,并保留 Mermaid task canvas |
 | Hy-Memory OpenClaw plugin | Plugin | OpenClaw 用户 | 多 agent 共享 userId namespace 的长期记忆 |
@@ -199,6 +207,7 @@ behavior 或 release signal,不写成独立 benchmark / superiority claim。
 | 名称 | 笔记 | Mode | Audience |
 |---|---|---|---|
 | Mem.ai | — | SaaS | 个人 |
+| QuoteMem | [产品笔记](../products/quotemem.md) | 开源本地服务，可调用外部模型 | 跨工具复用个人记忆的用户 |
 | Reflect | — | SaaS | 个人 |
 | Mymind | — | SaaS | 个人 |
 | Notion AI memory | — | SaaS | 团队 |
@@ -275,13 +284,14 @@ Letta self-host / Mem0 self-host / Zep self-host / Graphiti / Cognee /
 Obsidian + 插件 / LangMem / Hindsight / TencentDB Agent Memory /
 EverOS / MemOS / Redis Agent Memory Server (OSS reference) / PowerMem / Basic Memory /
 ByteRover / Honcho / agentmemory / Memori / memU / memsearch / SoloPup Memory /
-OpenViking / MemoryOS / A-MEM / MemX /
+OpenViking / MemoryOS / A-MEM / MemX / Selvedge / QuoteMem /
 Supermemory self-host。
 
 ### B2. 中小团队 / SaaS startup
 Mem0 cloud / Zep cloud / Supermemory API / Hindsight cloud / Basic Memory
 Cloud / Honcho API / Redis Agent Memory / agentmemory / Memori / memU /
-memsearch / OpenAI Assistants / Pinecone / Cursor for Teams。
+memsearch / OpenAI Assistants / Pinecone / Cursor for Teams /
+ValorBrain / past.dev / Remembrance / Selvedge。
 
 ### B3. 大企业
 Glean / Mem0 Enterprise / Notion / Slack AI / Anthropic for Enterprise /
@@ -295,7 +305,7 @@ Personal AI Memory Core。
 ### B4. C 端最终用户
 ChatGPT memory / Claude memory / Gemini personal context /
 Character.AI / Replika / Mem.ai / Mymind / Personal AI / Anuma / Kinic / Alter Ego /
-Personal Supermemory / Gemini personal context。
+Personal Supermemory / QuoteMem。
 
 ### B5. 研究者 / 学术
 Letta(LeStar 学界出身) / MemGPT 论文复现 / Mem0 OSS / Graphiti OSS /
